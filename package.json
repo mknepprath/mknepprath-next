@@ -89,7 +89,7 @@
     "typescript": "~6.0.3"
   },
   "overrides": {
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.10",
     "@eslint/eslintrc": {
       "minimatch": "^3.1.5"
     }
