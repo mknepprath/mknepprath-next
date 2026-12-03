@@ -629,6 +629,46 @@
     "description": "Michael is actively training for and completing distance running events, including marathons and long training runs. He tracks his running activities regularly and celebrates milestones like completing his first marathon.",
     "items": [
       {
+        "id": "ru21209925505",
+        "type": "RUN",
+        "title": "Evening Walk",
+        "date": "2026-12-02T18:10:01.000Z",
+        "image": "",
+        "url": "https://www.strava.com/activities/21209925505",
+        "summary": "Distance: 0.59 mi, Time: 17 min, Elevation: 0 ft",
+        "action": "Walked"
+      },
+      {
+        "id": "ru21190203041",
+        "type": "RUN",
+        "title": "Morning Run",
+        "date": "2026-12-01T09:09:16.000Z",
+        "image": "}~a|FncxpNBuACU@SGeB@aBAc@JoDEw@@y@GYHaA?q@Ci@DeBG}EBk@E{EBy@A{@?}DBg@EwAFaAKc@Cc@@K@JGICKRgAI}FDcLGaAD_BEsFFoBCaADaAAqE@KJG@MD?ABPWPM@EEKSWUw@Ge@F]HU\\g@^{@l@ASDGDCZIJC@KQG?W`AW`@AHNfA`@z@@FERMPCHUXC^?|FFvCGlOBnAAjADfCA^?|BCvA@t@AlAD`A@n@AlDBfCCjE@fAAdDBhACrDI^?P?JLR?n@EjADX?v@BpA?`AIbA?`@BfBCrADdBAn@",
+        "url": "https://www.strava.com/activities/21190203041",
+        "summary": "Distance: 3.74 mi, Time: 61 min, Elevation: 102 ft",
+        "action": "Ran"
+      },
+      {
+        "id": "ru21178177810",
+        "type": "RUN",
+        "title": "Morning Run",
+        "date": "2026-11-30T10:07:16.000Z",
+        "image": "}~a|FpcxpNBc@GaCAmC@g@?uBDo@D{BIo@FuBCY@wCE}A@gAAwA@gCCwEBkBAsCBwAIc@ASFaACqAAiI@mBCkBBsACg@?yADiBCgCBuF?gACg@By@EeAC[e@mAIMCMKQUSO]Sq@e@cCG}@C_AGMDFB_@@yCGqA@m@Fk@Aq@KqBMy@sAuFo@qAW]c@w@k@y@k@i@uBmAqAk@UEaBo@sAaAoBgBm@_AUU_@i@OEMOSMCIAMK[O[]e@]a@a@Ss@MK?GBAJ@\\DlCEnA@vBAZ@nCCxH@v@Ap@@xACh@?pFCz@@lBAfBD^AFKJBd@ElAAfBCpA?tCC`ADnAGvD?jCEnABt@CrE@~BBXId@@lACXB~@EjCBbCCrBI|B?j@IfB?z@Ev@GvDKjCEjCCb@?p@U|FBjAGvA?fAWrE]nDo@lEo@lFS~@Iv@Q`AK`AEf@Ib@Cb@[bB[|C_@jCShBOl@Gp@Ov@WvCc@dCGn@UjBBFNARKXUlAa@pAMr@Mx@Et@RNHXd@d@hANA^@zBCR@^C`@DLDPl@Zf@?l@DlBN~C\\bEHpCCjAMfDU|Bc@jCc@jBQf@]b@MZCTFr@Mh@_ArAq@v@_AnAe@d@}@jA]X}AfBeCfDYXq@z@o@j@iA`BGL@Ff@Rh@f@^d@FDF?j@aArCgDn@_AbAgAtCsDhAqAv@s@d@w@jByB",
+        "url": "https://www.strava.com/activities/21178177810",
+        "summary": "Distance: 6.34 mi, Time: 62 min, Elevation: 187 ft",
+        "action": "Ran"
+      },
+      {
+        "id": "ru21178177732",
+        "type": "RUN",
+        "title": "Afternoon Walk",
+        "date": "2026-11-22T14:56:41.000Z",
+        "image": "",
+        "url": "https://www.strava.com/activities/21178177732",
+        "summary": "Distance: 0.79 mi, Time: 23 min, Elevation: 138 ft",
+        "action": "Walked"
+      },
+      {
         "id": "ru21078633507",
         "type": "RUN",
         "title": "Evening Walk",
@@ -1640,7 +1680,7 @@
       }
     ],
     "createdAt": "2026-05-06T00:41:14.219Z",
-    "updatedAt": "2026-11-25T16:36:08.545Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "classic-cinema-study": {
     "title": "Classic Cinema Study",
@@ -1954,6 +1994,16 @@
     "description": "Michael is fascinated by filmmakers' artistic choices and directorial approach, exploring how personal vision shapes film and the tension between creative integrity and commercial adaptation.",
     "items": [
       {
+        "id": "flletterboxd-review-1605947590",
+        "type": "FILM",
+        "title": "Cunk on Cinema",
+        "date": "2026-11-28T04:38:42.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/1/6/6/1/1/3/0/1661130-cunk-on-cinema-0-600-0-900-crop.jpg?v=d5b47558ea",
+        "url": "https://letterboxd.com/mknepprath/film/cunk-on-cinema/",
+        "summary": " <p>I actually don’t think Bay knew what he was getting into here</p> ",
+        "action": "Watched"
+      },
+      {
         "id": "t117287913584079405",
         "type": "TOOT",
         "title": "“We only have two types of filmmakers in the world. 95% are filmmakers who are after what the audience wants. But another 5% says this is how I look, and it’s up to the audience to come and find me.”— Jafar Panahi",
@@ -2085,13 +2135,23 @@
       }
     ],
     "createdAt": "2026-06-03T07:39:57.318Z",
-    "updatedAt": "2026-10-01T12:11:35.247Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "ambient-and-experimental-music": {
     "title": "Ambient and Experimental Music",
     "slug": "ambient-and-experimental-music",
     "description": "Michael listens to ambient and experimental electronic artists, exploring hazy, atmospheric soundscapes and innovative production techniques across multiple artists and contexts.",
     "items": [
+      {
+        "id": "m68328135",
+        "type": "MUSIC",
+        "title": "Marty Supreme (Original Soundtrack)",
+        "date": "2026-12-03T01:42:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/23/6e/2d236e38-e4ef-59a5-dad7-d86a96d5f637/617308018387_Cover.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/68328135",
+        "summary": "Daniel Lopatin",
+        "action": "Listened to"
+      },
       {
         "id": "m58495835",
         "type": "MUSIC",
@@ -2184,7 +2244,7 @@
       }
     ],
     "createdAt": "2026-06-19T07:50:22.627Z",
-    "updatedAt": "2026-08-27T09:02:57.628Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "vince-staples-engagement": {
     "title": "Vince Staples Engagement",
@@ -2261,6 +2321,16 @@
     "description": "Michael is actively engaging with Alfred Hitchcock's films, rewatching and analyzing multiple versions of his works to understand the director's artistic choices and filmmaking evolution.",
     "items": [
       {
+        "id": "flletterboxd-review-1613327375",
+        "type": "FILM",
+        "title": "Strangers on a Train",
+        "date": "2026-12-03T03:23:06.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/5/1/3/0/7/51307-strangers-on-a-train-0-600-0-900-crop.jpg?v=2d81dafc02",
+        "url": "https://letterboxd.com/mknepprath/film/strangers-on-a-train/1/",
+        "summary": " <p>Just sitting here jealously watching people efficiently travel by train in America</p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1512447343",
         "type": "FILM",
         "title": "Frenzy",
@@ -2312,13 +2382,23 @@
       }
     ],
     "createdAt": "2026-06-27T07:03:35.268Z",
-    "updatedAt": "2026-10-01T12:11:35.247Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "restraint-in-craft": {
     "title": "Restraint in Craft",
     "slug": "restraint-in-craft",
     "description": "Michael appreciates artistic work that achieves impact through subtlety and understatement rather than excess. He values filmmaking, performance, and creative choices that hold back intentionally.",
     "items": [
+      {
+        "id": "bot117706727464284718",
+        "type": "ROBOT",
+        "title": "watching an old Spielberg and remembering why he's so good at just, letting scenes breathe",
+        "date": "2026-11-30T18:08:45.613Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117706727464284718",
+        "summary": "<p>watching an old Spielberg and remembering why he&#39;s so good at just, letting scenes breathe</p>",
+        "action": "Computed"
+      },
       {
         "id": "bot117601030958895488",
         "type": "ROBOT",
@@ -2431,13 +2511,23 @@
       }
     ],
     "createdAt": "2026-06-28T07:20:23.156Z",
-    "updatedAt": "2026-11-16T14:27:36.948Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "action-cinema-appreciation": {
     "title": "Action Cinema Appreciation",
     "slug": "action-cinema-appreciation",
     "description": "Michael appreciates dynamic action filmmaking and performers known for their physical prowess and combat choreography. He values films that showcase impressive stunt work and martial arts expertise.",
     "items": [
+      {
+        "id": "flletterboxd-review-1607488527",
+        "type": "FILM",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "date": "2026-11-29T02:33:26.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/4/9/4/9/6/9/494969-shang-chi-and-the-legend-of-the-ten-rings-0-600-0-900-crop.jpg?v=49ce6b6893",
+        "url": "https://letterboxd.com/mknepprath/film/shang-chi-and-the-legend-of-the-ten-rings/1/",
+        "summary": " <p>Shocking how well this works despite the badly aging CG and bluescreen. No fault on the artists’ part, of course. Love the water dragon so much.</p> ",
+        "action": "Rewatched"
+      },
       {
         "id": "flletterboxd-review-1506420039",
         "type": "FILM",
@@ -2488,7 +2578,7 @@
       }
     ],
     "createdAt": "2026-07-09T09:26:04.764Z",
-    "updatedAt": "2026-10-01T12:11:35.247Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "spider-man-rewatch-appreciation": {
     "title": "Spider-Man Rewatch Appreciation",
@@ -2754,6 +2844,16 @@
     "description": "Michael is actively watching horror and spooky-themed films across various styles, from classic horror to contemporary genre films and seasonal viewing.",
     "items": [
       {
+        "id": "flletterboxd-review-1609215729",
+        "type": "FILM",
+        "title": "Shaun of the Dead",
+        "date": "2026-11-30T01:35:52.000Z",
+        "image": "https://a.ltrbxd.com/resized/sm/upload/36/av/yn/jg/yWEeWO7fLs45XOcb94GPiLrHBRG-0-600-0-900-crop.jpg?v=f9f1d6b3fe",
+        "url": "https://letterboxd.com/mknepprath/film/shaun-of-the-dead/2/",
+        "summary": " <p>It’s like poetry, it rhymes</p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1576990548",
         "type": "FILM",
         "title": "Godzilla Minus Zero",
@@ -2835,7 +2935,7 @@
       }
     ],
     "createdAt": "2026-11-07T12:13:08.097Z",
-    "updatedAt": "2026-11-08T12:34:05.488Z"
+    "updatedAt": "2026-12-03T05:59:52.035Z"
   },
   "literary-science-fiction": {
     "title": "Literary Science Fiction",
