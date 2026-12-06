@@ -28,7 +28,7 @@ describe("Guidebook", () => {
     cy.contains("th", "Token")
       .parents("table")
       .within(() => {
-        cy.contains("code", "--primaryColor")
+        cy.contains("code", "--color-accent")
           .parents("tr")
           .find("code")
           .should(($codes) => {
@@ -39,6 +39,26 @@ describe("Guidebook", () => {
             expect(hexes[0]).to.not.equal(hexes[1]);
           });
       });
+  });
+
+  // The scale tables print measured values too. A blank cell would mean the
+  // token was deleted from global.css and the page is documenting nothing.
+  it("should print resolved values for the spacing, radius and type scales", () => {
+    // Scoped to the scale tables: these token names also appear in the prose
+    // and in the ruler below them.
+    const resolved = (token) =>
+      cy
+        .get('[data-cy="scale-table"]')
+        .contains("code", token)
+        .parents("tr")
+        .find("td")
+        .eq(1)
+        .invoke("text")
+        .then((text) => text.trim());
+
+    resolved("--space-2").should("equal", "8px");
+    resolved("--radius-md").should("equal", "8px");
+    resolved("--text-chrome").should("equal", "13px");
   });
 
   it("should link every table-of-contents entry to a section on the page", () => {

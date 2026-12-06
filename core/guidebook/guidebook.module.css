@@ -3,7 +3,7 @@
    to borrow, which the Spacing section says out loud. */
 
 .main {
-  --gb-gap: 16px;
+  --gb-gap: var(--space-3);
   --gb-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
@@ -13,7 +13,7 @@
 }
 
 .toc {
-  border-left: 2px solid var(--primaryColor);
+  border-left: 2px solid var(--color-accent);
   columns: 2;
   font-size: 0.85em;
   line-height: 1.9;
@@ -28,11 +28,11 @@
   margin-block-start: 0;
 }
 .toc a {
-  color: var(--black);
+  color: var(--color-text);
   text-decoration: none;
 }
 .toc a:hover {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 
 .section {
@@ -69,10 +69,10 @@
 }
 
 .pane {
-  background: var(--white);
-  border: 1px solid var(--grey);
-  border-radius: 8px;
-  color: var(--black);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
   display: flex;
   flex-direction: column;
   gap: var(--gb-gap);
@@ -117,13 +117,13 @@
 
 .table {
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: var(--text-chrome);
   line-height: 1.4;
   width: 100%;
 }
 .table th,
 .table td {
-  border-bottom: 1px solid var(--grey);
+  border-bottom: 1px solid var(--color-border);
   padding: 0.55rem 0.7rem;
   text-align: left;
   vertical-align: middle;
@@ -147,7 +147,7 @@
 }
 
 .chip {
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
   /* Keeps a swatch visible when it matches the cell behind it. */
   box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, transparent);
   display: inline-block;
@@ -166,8 +166,8 @@
 }
 
 .themeCard {
-  border: 1px solid var(--grey);
-  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 
@@ -179,11 +179,11 @@
 }
 .themeSample strong {
   display: block;
-  font-size: 13px;
+  font-size: var(--text-chrome);
 }
 
 .themeMeta {
-  border-top: 1px solid var(--grey);
+  border-top: 1px solid var(--color-border);
   display: block;
   font-family: var(--gb-mono);
   font-size: 10px;
@@ -194,7 +194,7 @@
 /* Foundations */
 
 .typeSample {
-  border-bottom: 1px solid var(--grey);
+  border-bottom: 1px solid var(--color-border);
   padding-bottom: 1rem;
 }
 .typeSample:last-child {
@@ -224,7 +224,7 @@
 
 .shape {
   align-items: flex-end;
-  background: var(--white);
+  background: var(--color-bg);
   display: flex;
   font-family: var(--gb-mono);
   font-size: 10px;
@@ -234,14 +234,14 @@
   text-align: center;
 }
 .shapeRadius {
-  border: 1px solid var(--grey);
-  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 .shapeSquare {
-  border: 1px solid var(--grey);
+  border: 1px solid var(--color-border);
 }
 .shapeBordered {
-  border: 1px solid var(--grey);
+  border: 1px solid var(--color-border);
   border-radius: 2px;
 }
 
@@ -254,7 +254,7 @@
   margin-bottom: 0.4rem;
 }
 .rulerBar {
-  background: var(--primaryColor);
+  background: var(--color-accent);
   border-radius: 2px;
   height: 0.6rem;
 }
@@ -269,22 +269,22 @@
   white-space: nowrap;
 }
 .yes {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 .no {
   opacity: 0.5;
 }
 .partial {
-  color: var(--selectedColor);
+  color: var(--color-selection);
 }
 
 .selectionDemo::selection {
-  background-color: var(--selectedColor);
-  color: var(--white);
+  background-color: var(--color-selection);
+  color: var(--color-bg);
 }
 .selectionDemo span::selection {
-  background-color: var(--selectedColor);
-  color: var(--white);
+  background-color: var(--color-selection);
+  color: var(--color-bg);
 }
 
 /* Scopes a token's theme to a table cell's contents without re-theming the

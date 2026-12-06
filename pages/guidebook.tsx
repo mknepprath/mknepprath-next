@@ -13,12 +13,35 @@ import TokenTable, { type Token } from "@core/guidebook/token-table";
 import styles from "@core/guidebook/guidebook.module.css";
 
 const COLOR_TOKENS: Token[] = [
-  { name: "--black", usage: "Body text, headings, nav and footer links" },
-  { name: "--white", usage: "Page and card background" },
-  { name: "--grey", usage: "Hairlines, image and video borders" },
-  { name: "--primaryColor", usage: "Links, hovered card titles, progress bar" },
-  { name: "--hoverColor", usage: "Link hover" },
-  { name: "--selectedColor", usage: "Text selection background" },
+  { name: "--color-text", usage: "Body text, headings, nav and footer links" },
+  { name: "--color-bg", usage: "Page and card background" },
+  { name: "--color-border", usage: "Hairlines, image and video borders" },
+  { name: "--color-accent", usage: "Links, hovered card titles, progress bar" },
+  { name: "--color-accent-hover", usage: "Link hover" },
+  { name: "--color-selection", usage: "Text selection background" },
+];
+
+const SPACE_TOKENS: Token[] = [
+  { name: "--space-1", usage: "Card title to description" },
+  { name: "--space-2", usage: "Nav and toggle padding, inline gaps" },
+  { name: "--space-3", usage: "Card padding, container gutter" },
+  { name: "--space-4", usage: "Footer columns, meta blocks" },
+  { name: "--space-5", usage: "Footer rows, section breaks" },
+  { name: "--space-6", usage: "Footer top and bottom" },
+];
+
+const RADIUS_TOKENS: Token[] = [
+  { name: "--radius-sm", usage: "Small chrome, inner thumbnails" },
+  { name: "--radius-md", usage: "The default: cards, images, pre" },
+  { name: "--radius-lg", usage: "Large panels" },
+  { name: "--radius-round", usage: "Circles" },
+];
+
+const TYPE_TOKENS: Token[] = [
+  { name: "--text-chrome", usage: "Nav links, theme toggle" },
+  { name: "--text-caption", usage: "Datelines and meta" },
+  { name: "--text-body", usage: "Body copy, set on <body>" },
+  { name: "--text-title", usage: "h1" },
 ];
 
 const LAYOUT_TOKENS: Token[] = [
@@ -39,28 +62,35 @@ const PAGE_THEMES = [
   ["grid", "Grid home", "#0e0e0e", "#e8e8e8", "Background only; tokens untouched"],
   ["video", "Screening room", "#111110", "#e0dcd6", "Near-black, slightly warm"],
   ["films", "Velvet lobby", "#1a0f0f", "#e0d6c8", "The only themed page with a hue"],
-  ["blog", "Newsprint", "#f4f1eb", "#333333", "Dark mode swaps to #2a2820"],
+  ["blog", "Newsprint", "#f4f1eb", "#333333", "light-dark() to #2a2820, so the toggle reaches it"],
 ] as const;
 
-/** Which components take their colors from tokens, and so follow the theme. */
+/**
+ * How each component gets its colors. Counted off the stylesheets.
+ *
+ * "tokens" reads the six color tokens and nothing else. "themed" keeps a
+ * palette of its own — newsprint, polaroid, acrylic — but writes it through
+ * light-dark(), so it still follows the theme. "fixed" is painted onto
+ * something that isn't the page and must not follow it.
+ */
 const COVERAGE = [
-  ["Card", "yes", "4 tokens, no literals"],
-  ["Footer", "yes", "5 tokens, no literals"],
-  ["Nav", "yes", "3 tokens, no literals"],
-  ["Now playing", "yes", "3 tokens, no literals"],
-  ["Theme toggle", "yes", "2 tokens, no literals"],
-  ["Reading progress", "yes", "1 token, no literals"],
-  ["Shot", "partial", "4 tokens alongside 16 literal colors"],
-  ["Lightbox", "no", "9 literal colors"],
-  ["Hero", "no", "2 literal colors"],
-  ["Blog page", "no", "24 literals behind a media query"],
-  ["Post cards", "no", "Per-theme literals across ~1,600 lines"],
+  ["Card", "tokens", "4 tokens, no literals"],
+  ["Footer", "tokens", "5 tokens, no literals"],
+  ["Nav", "tokens", "3 tokens, no literals"],
+  ["Now playing", "tokens", "3 tokens, no literals"],
+  ["Theme toggle", "tokens", "2 tokens, no literals"],
+  ["Reading progress", "tokens", "1 token, no literals"],
+  ["Post cards", "themed", "8 tokens and 65 light-dark() pairs"],
+  ["Blog page", "themed", "14 light-dark() pairs"],
+  ["Hero", "fixed", "Sits on the parallax sky, which isn't themed"],
+  ["Lightbox", "fixed", "Sits on its own opaque scrim"],
+  ["Shot", "fixed", "Holographic foil, plus 4 tokens for the card itself"],
 ] as const;
 
 const COVERAGE_STYLE = {
-  yes: styles.yes,
-  no: styles.no,
-  partial: styles.partial,
+  tokens: styles.yes,
+  themed: styles.partial,
+  fixed: styles.no,
 } as const;
 
 const SECTIONS = [
@@ -72,6 +102,7 @@ const SECTIONS = [
   ["shape", "Shape"],
   ["spacing", "Spacing"],
   ["coverage", "Token coverage"],
+  ["enforcement", "Enforcement"],
   ["nav", "Nav"],
   ["theme-toggle", "Theme toggle"],
   ["card", "Card"],
@@ -93,10 +124,10 @@ export default function Guidebook(): React.JSX.Element {
         </header>
 
         <p className={styles.lede}>
-          The design system this site is built from. Six color tokens, one
-          reading column, and an 8px corner. Every value below is read out of
-          the running CSS rather than written down here, so the page is wrong
-          the moment the stylesheet disagrees with it.
+          The design system this site is built from: six color tokens, a 4px
+          spacing scale, four corner radii, one reading column. Every value
+          below is read out of the running CSS rather than written down here,
+          so the page is wrong the moment the stylesheet disagrees with it.
         </p>
 
         <nav aria-label="Guidebook sections">
@@ -148,9 +179,22 @@ export default function Guidebook(): React.JSX.Element {
               operating system.
             </li>
             <li>
-              Non-color values can&apos;t use <code>light-dark()</code>. The one
-              that needs a theme is the bottom parallax layer, which trades its
-              artwork for a flat fade and so is written out per theme.
+              <code>light-dark()</code> is a color, so it goes anywhere a color
+              goes: a gradient stop, a shadow&apos;s color, a{" "}
+              <code>border</code> shorthand. What it can&apos;t be is a whole
+              non-color value. Measured with <code>CSS.supports()</code> in
+              Chrome 146: <code>box-shadow: 0 2px 8px light-dark(…)</code>{" "}
+              parses, <code>opacity: light-dark(0.5, 0.3)</code> does not.
+            </li>
+            <li>
+              Three values on the site are therefore not expressible as tokens
+              &mdash; two overlay opacities and the parallax layer that swaps
+              artwork for a flat fade. Each is written twice instead, once for{" "}
+              <code>[data-theme=&quot;dark&quot;]</code> and once inside{" "}
+              <code>@media (prefers-color-scheme: dark)</code> guarded by{" "}
+              <code>:root:not([data-theme=&quot;light&quot;])</code>, so a pinned theme
+              and an unpinned page both land correctly. If you need a fourth,
+              copy that pattern rather than inventing one.
             </li>
           </ul>
         </section>
@@ -165,15 +209,15 @@ export default function Guidebook(): React.JSX.Element {
           <TokenTable tokens={COLOR_TOKENS} />
           <p>
             A naming wart worth knowing before you reach for one:{" "}
-            <code>--black</code> and <code>--white</code> are named for their
+            <code>--color-text</code> and <code>--color-bg</code> are named for their
             light-mode values and invert in the dark, so{" "}
-            <code>--black</code> is a <em>light</em> grey whenever the theme is
+            <code>--color-text</code> is a <em>light</em> grey whenever the theme is
             dark. They mean &ldquo;text&rdquo; and &ldquo;background&rdquo;.
             Reading them literally is how you end up with black text on a black
             card.
           </p>
           <p>
-            <code>--hoverColor</code> is the one token that does not change
+            <code>--color-accent-hover</code> is the one token that does not change
             between themes.
           </p>
         </section>
@@ -216,7 +260,7 @@ export default function Guidebook(): React.JSX.Element {
           <p>
             One system stack for everything, set on <code>body</code> at
             1.2em/1.6em. Hierarchy comes from size alone; color stays{" "}
-            <code>--black</code> throughout.
+            <code>--color-text</code> throughout.
           </p>
           <Specimen wide>
             <div className={styles.typeSample}>
@@ -241,6 +285,12 @@ export default function Guidebook(): React.JSX.Element {
               </blockquote>
             </div>
           </Specimen>
+          <TokenTable kind="scale" tokens={TYPE_TOKENS} />
+          <p>
+            The body scale is relative, so it follows the browser&apos;s font
+            size. The chrome sizes are absolute on purpose: nav links and the
+            toggle should not grow with the reading text.
+          </p>
           <p>
             Four display faces load from Google Fonts in{" "}
             <code>_document.tsx</code> &mdash; Special Elite, Courier Prime,
@@ -263,10 +313,11 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="shape">
           <h2>Shape</h2>
           <p>
-            An 8px corner on anything that holds content, a 1px{" "}
-            <code>--grey</code> hairline where an edge is needed, and no
+            <code>--radius-md</code> on anything that holds content, a 1px{" "}
+            <code>--color-border</code> hairline where an edge is needed, and no
             shadows. Thumbnails inside a card drop to a 2px corner.
           </p>
+          <TokenTable kind="scale" tokens={RADIUS_TOKENS} />
           <Specimen>
             <div className={styles.shapes}>
               <div className={`${styles.shape} ${styles.shapeRadius}`}>
@@ -285,34 +336,44 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="spacing">
           <h2>Spacing</h2>
           <p>
-            There is no spacing scale. Components set margins and padding in
-            literal pixels, and the values that recur are the ones below &mdash;
-            a convention rather than a system. Worth knowing before you add a
-            seventh number.
+            A 4px grid. The steps weren&apos;t invented for this page: they are
+            the values the stylesheets already clustered on, counted across{" "}
+            <code>core/</code>, where 4px and 8px alone accounted for most of
+            the padding. The outliers that didn&apos;t fit &mdash; 6px, 20px,
+            90px &mdash; live in decorative page styles and were left alone.
           </p>
-          {[
-            ["4px", "Card title to description"],
-            ["8px", "Nav link padding, token gaps"],
-            ["16px", "Card padding, container gutter"],
-            ["2.4rem", "Space above every heading"],
-          ].map(([size, where]) => (
-            <div className={styles.ruler} key={size}>
+          <TokenTable kind="scale" tokens={SPACE_TOKENS} />
+          {SPACE_TOKENS.map(({ name, usage }) => (
+            <div className={styles.ruler} key={name}>
               <span>
-                <code>{size}</code> {where}
+                <code>{name}</code> {usage}
               </span>
-              <span className={styles.rulerBar} style={{ width: size }} />
+              <span
+                className={styles.rulerBar}
+                style={{ width: `var(${name})` }}
+              />
             </div>
           ))}
+          <p>
+            Headings keep their own <code>2.4rem</code> top margin in{" "}
+            <code>global.css</code>, which is off the grid and deliberately so:
+            it is a typographic measure, not a layout step.
+          </p>
         </section>
 
         <section className={styles.section} id="coverage">
           <h2>Token coverage</h2>
           <p>
-            Theming only reaches a component if its colors come from tokens. The
-            specimens below are honest about this: a component in the{" "}
-            <strong>no</strong> row looks identical in both panes, because it
-            hardcodes its own colors and answers to the system preference rather
-            than to the pane around it.
+            Three different things, often conflated. A{" "}
+            <strong>tokens</strong> component reads the palette and nothing
+            else. A <strong>themed</strong> component keeps a palette of its own
+            &mdash; newsprint, polaroid, acrylic &mdash; but writes it through{" "}
+            <code>light-dark()</code>, so it still turns over with the theme. A{" "}
+            <strong>fixed</strong> component is painted onto something that
+            isn&apos;t the page, so following the theme would be the bug: the
+            hero&apos;s dark text sits on a bright parallax sky, and the
+            lightbox&apos;s greys sit on its own opaque scrim. Only the last
+            group looks the same in both panes, and it should.
           </p>
           <div className={styles.tableWrapper}>
             <table className={styles.table}>
@@ -340,12 +401,43 @@ export default function Guidebook(): React.JSX.Element {
           </div>
         </section>
 
+        <section className={styles.section} id="enforcement">
+          <h2>Enforcement</h2>
+          <p>
+            A design system that is only a document drifts. Two things keep
+            this one honest, and neither is a convention:
+          </p>
+          <ul className={styles.notes}>
+            <li>
+              Every value on this page is measured, not transcribed. A swatch
+              applies the token to a throwaway probe and reads the used color
+              back out, so if a token changes in <code>global.css</code>, the
+              page changes with it &mdash; and if one is deleted, the cell goes
+              blank rather than lying. The one exception is the page-themes
+              grid, which is labelled as copied because{" "}
+              <code>html:has([data-page])</code> can only ever match the
+              document element and so cannot be sampled.
+            </li>
+            <li>
+              <code>scripts/lint-tokens.mjs</code> fails the build if a
+              stylesheet under <code>core/</code> writes a color literal, or
+              reads one of the retired token names. Components that genuinely
+              need their own colors are listed in the script by name with the
+              reason, and the script also fails if one of those exceptions
+              stops being needed &mdash; so the list can only shrink. It runs
+              in <code>npm run lint</code> and in its own GitHub Actions job,
+              because the existing CI only runs Cypress after a deploy and
+              would never have caught it.
+            </li>
+          </ul>
+        </section>
+
         <section className={styles.section} id="nav">
           <h2>Nav</h2>
           <p>
             The site header: logo on the left, links and the theme toggle on
             the right. Each link lifts 2px and turns{" "}
-            <code>--primaryColor</code> on hover.
+            <code>--color-accent</code> on hover.
           </p>
           <Specimen wide>
             <Nav />
@@ -399,8 +491,8 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="links">
           <h2>Links</h2>
           <p>
-            Links inside an <code>article</code> are <code>--primaryColor</code>{" "}
-            with no underline, going to <code>--hoverColor</code> on hover.{" "}
+            Links inside an <code>article</code> are <code>--color-accent</code>{" "}
+            with no underline, going to <code>--color-accent-hover</code> on hover.{" "}
             <code>A</code> is the external flavor and sets{" "}
             <code>rel=&quot;noopener noreferrer&quot;</code> with{" "}
             <code>target=&quot;_blank&quot;</code>; internal links use{" "}
@@ -417,8 +509,8 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="selection">
           <h2>Selection</h2>
           <p>
-            Selected text takes <code>--selectedColor</code> behind{" "}
-            <code>--white</code>, the one place the purple shows up. Drag across
+            Selected text takes <code>--color-selection</code> behind{" "}
+            <code>--color-bg</code>, the one place the purple shows up. Drag across
             the line in each pane.
           </p>
           <Specimen>
@@ -431,7 +523,7 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="footer">
           <h2>Footer</h2>
           <p>
-            Three columns over a <code>--grey</code> rule: where to go next,
+            Three columns over a <code>--color-border</code> rule: where to go next,
             where else to find me, and the boring links.
           </p>
           <Specimen wide>
@@ -441,34 +533,52 @@ export default function Guidebook(): React.JSX.Element {
 
         <section className={styles.section} id="gaps">
           <h2>Known gaps</h2>
-          <p>Things this page documents but the system doesn&apos;t do yet.</p>
+          <p>
+            What this page documents but the system doesn&apos;t do. Five
+            entries used to live here; these are what survived closing them.
+          </p>
           <ul className={styles.notes}>
             <li>
-              The token names describe light mode (<code>--black</code>,{" "}
-              <code>--white</code>) rather than the job they do, so they read
-              backwards in the dark. Semantic names would be{" "}
-              <code>--color-text</code> and <code>--color-bg</code>.
+              <strong>The four fixed pages.</strong> Photography, the grid
+              home, video and films pin <code>--color-text</code> and{" "}
+              <code>--color-bg</code> outright, so the toggle can&apos;t move
+              them. That is deliberate &mdash; a light gallery wall isn&apos;t
+              a thing &mdash; but it is still a hole in the abstraction: the
+              honest version would be a second named palette per page rather
+              than an override that happens to outrank the theme. Blog used to
+              be in this list and no longer is, because it had a real pair of
+              values to put in <code>light-dark()</code>.
             </li>
             <li>
-              Post cards, the lightbox, the hero and the blog pages hold their
-              own per-theme colors behind{" "}
-              <code>prefers-color-scheme</code> rather than reading tokens. They
-              answer to the system preference, which means the theme toggle does
-              not reach them.
+              <strong>The scales are defined but not fully adopted.</strong>{" "}
+              Spacing, radius and type now exist as tokens and the shared
+              chrome uses them, but the decorative pages &mdash;{" "}
+              <code>index</code>, <code>who-goes-there</code>,{" "}
+              <code>chess</code>, some 3,100 lines between them &mdash; still
+              set their own numbers. Nothing enforces the scale outside{" "}
+              <code>core/</code>, and converting page art to a six-step grid
+              would flatten it, so this one may be correct as it stands.
             </li>
             <li>
-              The per-page palettes outrank <code>[data-theme]</code> on
-              specificity, so the toggle is inert on the photography, films,
-              video, grid and blog pages. Moving those palettes behind the same
-              token block would fix it.
+              <strong>No shadow or motion tokens.</strong> Shadows are written
+              inline wherever a card needs one, and transitions are each
+              component&apos;s own <code>0.2s</code>. Both recur often enough
+              to be a scale; neither is one.
             </li>
             <li>
-              Nothing stops a new component from hardcoding a color. A lint rule
-              banning literal colors outside <code>css/global.css</code> would.
+              <strong>Nothing checks contrast.</strong> Every color pair here
+              is a judgement call, including the ones this page just moved into{" "}
+              <code>light-dark()</code>. A contrast assertion over the token
+              table would turn that into a measurement.
             </li>
             <li>
-              There is no spacing, radius or type scale to point a new component
-              at.
+              <strong>Dead code the conversion turned up.</strong>{" "}
+              <code>core/blog-nav.tsx</code> returns <code>null</code> before
+              its real markup, so the component renders nothing;{" "}
+              <code>.articleTitle</code> and <code>.articleRule</code> in{" "}
+              <code>blog-page.module.css</code> match no element; and{" "}
+              <code>.robotCard</code> carried a dark override that set the
+              border to the color it already had.
             </li>
           </ul>
         </section>
