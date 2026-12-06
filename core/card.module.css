@@ -1,8 +1,8 @@
 .card {
   --card-spacing: 16px;
 
-  background: var(--white);
-  border-radius: 8px;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
   display: flex;
   line-height: normal;
   padding: var(--card-spacing);
@@ -28,15 +28,15 @@
 }
 
 .card h3 {
-  color: var(--black);
+  color: var(--color-text);
   font-size: 18px;
   margin: 0;
-  margin-bottom: 4px;
+  margin-bottom: var(--space-1);
 }
 
 .card p {
-  color: var(--black);
-  font-size: 13px;
+  color: var(--color-text);
+  font-size: var(--text-chrome);
   margin: 0;
 }
 
@@ -53,5 +53,5 @@
 }
 
 .card:hover h3 {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }

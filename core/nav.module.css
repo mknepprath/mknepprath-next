@@ -17,17 +17,17 @@
   transform: translate(0, -2px);
 }
 .nav li:hover a {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 .nav li:hover a {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 .nav a,
 .siteLogo {
-  color: var(--black);
-  padding: 0 8px;
+  color: var(--color-text);
+  padding: 0 var(--space-2);
   text-decoration: none;
-  font-size: 13px;
+  font-size: var(--text-chrome);
 }
 
 .siteLogo {

@@ -4,7 +4,7 @@
   left: 0;
   height: 3px;
   width: 0%;
-  background: var(--primaryColor);
+  background: var(--color-accent);
   z-index: 9999;
   pointer-events: none;
 }

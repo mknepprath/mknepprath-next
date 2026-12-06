@@ -1,6 +1,28 @@
 :root {
   --pageContentWidth: 632px;
   --mainPadding: calc((100% - var(--pageContentWidth)) / 2);
+
+  /* Spacing, on a 4px grid. These are the steps the stylesheets already
+     cluster on; 8px and 4px alone account for most of the padding in core/. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+
+  /* Corners. 8px is the site's default; 4px is for small chrome. */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-round: 50%;
+
+  /* Type. The body scale is relative so it follows the browser's font size;
+     the chrome sizes are absolute because they must not grow with it. */
+  --text-chrome: 13px;
+  --text-caption: 0.8em;
+  --text-body: 1.2em;
+  --text-title: 2em;
 }
 
 /* The palette, written once.
@@ -12,12 +34,12 @@
  * element itself, which is what lets a subtree hold its own theme. */
 :root,
 [data-theme] {
-  --black: light-dark(#333333, #e8e8e8);
-  --grey: light-dark(#eceff1, #2a2a2a);
-  --white: light-dark(#ffffff, #1a1a1a);
-  --hoverColor: #6cd48f;
-  --primaryColor: light-dark(#62bf9b, #6ec9a5);
-  --selectedColor: light-dark(#b984c8, #c49bd3);
+  --color-text: light-dark(#333333, #e8e8e8);
+  --color-border: light-dark(#eceff1, #2a2a2a);
+  --color-bg: light-dark(#ffffff, #1a1a1a);
+  --color-accent-hover: #6cd48f;
+  --color-accent: light-dark(#62bf9b, #6ec9a5);
+  --color-selection: light-dark(#b984c8, #c49bd3);
 }
 
 /* Unpinned, the page follows the system. The theme toggle pins <html>; a
@@ -36,37 +58,42 @@
 /* The bottom parallax layer trades its artwork for a flat fade in the dark,
    which light-dark() can't express because it is an image, not a color. */
 [data-theme="dark"] #keyart-6 {
-  background-image: linear-gradient(185deg, transparent 88%, var(--white) 88%) !important;
+  background-image: linear-gradient(185deg, transparent 88%, var(--color-bg) 88%) !important;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) #keyart-6 {
-    background-image: linear-gradient(185deg, transparent 88%, var(--white) 88%) !important;
+    background-image: linear-gradient(185deg, transparent 88%, var(--color-bg) 88%) !important;
   }
 }
 
 
 ::selection {
-  background-color: var(--selectedColor);
-  color: var(--white);
+  background-color: var(--color-selection);
+  color: var(--color-bg);
 }
 
 body {
-  background-color: var(--white);
-  color: var(--black);
+  background-color: var(--color-bg);
+  color: var(--color-text);
   font-family: -apple-system, BlinkMacSystemFont, Avenir Next, Avenir, Helvetica,
     sans-serif;
-  font-size: 1.2em;
+  font-size: var(--text-body);
   line-height: 1.6em;
   margin: 0;
   overflow-x: hidden;
   transition: background-color 0.3s, color 0.3s;
 }
 
+/* Four pages pin --color-text and --color-bg outright rather than taking a
+   theme: the look is the point, and a light gallery wall or theater lobby
+   isn't a thing. They override only those tokens, so everything on the page
+   that reads any other token still answers to the theme toggle. */
+
 /* Photography page — dark gallery walls */
 html:has([data-page="photography"]) {
-  --black: #e0dcd6;
-  --white: #141210;
-  --grey: #242220;
+  --color-text: #e0dcd6;
+  --color-bg: #141210;
+  --color-border: #242220;
 }
 html:has([data-page="photography"]),
 html:has([data-page="photography"]) body {
@@ -84,9 +111,9 @@ html:has([data-page="grid"]) body {
 
 /* Video page — screening room */
 html:has([data-page="video"]) {
-  --black: #e0dcd6;
-  --white: #111110;
-  --grey: #222220;
+  --color-text: #e0dcd6;
+  --color-bg: #111110;
+  --color-border: #222220;
 }
 html:has([data-page="video"]),
 html:has([data-page="video"]) body {
@@ -106,31 +133,21 @@ body:has([data-page="films"]) {
 }
 /* Nav + links need light text on dark background */
 html:has([data-page="films"]) {
-  --black: #e0d6c8;
-  --white: #1a0f0f;
-  --grey: #2a1f1f;
+  --color-text: #e0d6c8;
+  --color-bg: #1a0f0f;
+  --color-border: #2a1f1f;
 }
 
-/* Blog/writing pages — newsprint background everywhere */
+/* Blog/writing pages — newsprint, which unlike the four above has a dark
+   counterpart, so it goes through light-dark() and follows the toggle. */
 [data-page="blog"],
 [data-page="blog"] ~ *,
 main:has([data-page="blog"]) {
-  background-color: #f4f1eb;
+  background-color: light-dark(#f4f1eb, #2a2820);
 }
 html:has([data-page="blog"]),
 body:has([data-page="blog"]) {
-  background-color: #f4f1eb !important;
-}
-@media (prefers-color-scheme: dark) {
-  [data-page="blog"],
-  [data-page="blog"] ~ *,
-  main:has([data-page="blog"]) {
-    background-color: #2a2820;
-  }
-  html:has([data-page="blog"]),
-  body:has([data-page="blog"]) {
-    background-color: #2a2820 !important;
-  }
+  background-color: light-dark(#f4f1eb, #2a2820) !important;
 }
 
 h1,
@@ -144,17 +161,17 @@ h6 {
 }
 
 h1 {
-  font-size: 2em;
+  font-size: var(--text-title);
 }
 
 hr {
   border: none;
-  border-top: 1px solid var(--black);
+  border-top: 1px solid var(--color-text);
   opacity: 0.2;
 }
 
 blockquote {
-  border-left: 2px solid var(--black);
+  border-left: 2px solid var(--color-text);
   font-style: italic;
   font-weight: 300;
   margin: 2em 0;
@@ -166,11 +183,11 @@ article {
 }
 
 article a {
-  color: var(--primaryColor);
+  color: var(--color-accent);
   text-decoration: none;
 }
 article a:hover {
-  color: var(--hoverColor);
+  color: var(--color-accent-hover);
   text-decoration: none;
 }
 
@@ -182,12 +199,12 @@ article li {
 }
 
 pre {
-  border-radius: 8px;
+  border-radius: var(--radius-md);
 }
 
 .container {
-  padding-left: 16px;
-  padding-right: 16px;
+  padding-left: var(--space-3);
+  padding-right: var(--space-3);
 }
 @media (min-width: 632px) {
   .container {
@@ -199,36 +216,36 @@ pre {
 .fill-image {
   position: relative;
 
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   width: 100%;
 }
 
 .blog-video {
   position: relative;
 
-  border: 1px solid var(--grey);
-  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
   box-sizing: border-box;
   width: 100%;
 }
 
 .corner-radius-8 {
-  border-radius: 8px;
+  border-radius: var(--radius-md);
 }
 
 /* Must be !important to override next/image */
 .bordered-image {
-  border: 1px solid var(--grey) !important;
+  border: 1px solid var(--color-border) !important;
   box-sizing: border-box !important;
 }
 
 .blog-meta {
   color: #aaa;
-  font-size: 0.8em;
+  font-size: var(--text-caption);
 }
 .blog-meta > time,
 .blog-meta > a {
-  margin-right: 16px;
+  margin-right: var(--space-3);
 }
 
 .keyartLayer {

@@ -23,7 +23,7 @@
   line-height: 1;
   margin: 0;
   filter: url(#distort);
-  color: var(--black);
+  color: var(--color-text);
   opacity: 0.15;
 }
 
@@ -31,14 +31,14 @@
   font-size: 1.25rem;
   font-weight: 300;
   margin: 0 0 1.5rem;
-  color: var(--black);
+  color: var(--color-text);
 }
 
 .link {
   font-size: 1rem;
-  color: var(--primaryColor);
+  color: var(--color-accent);
   text-decoration: none;
 }
 .link:hover {
-  color: var(--hoverColor);
+  color: var(--color-accent-hover);
 }

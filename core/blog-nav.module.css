@@ -5,11 +5,11 @@
 }
 
 .container a {
-  color: var(--primaryColor);
+  color: var(--color-accent);
   text-decoration: none;
-  font-size: 0.8em;
+  font-size: var(--text-caption);
 }
 
 .container a:hover {
-  color: var(--hoverColor);
+  color: var(--color-accent-hover);
 }

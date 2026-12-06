@@ -12,12 +12,12 @@
 }
 .nav a,
 .nav span {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 
 /* Accommodate for the absolutely positioned hero. */
 .container {
-  background: var(--white);
+  background: var(--color-bg);
   /*padding-top: 2.4rem;*/
   position: relative;
   z-index: 200;
@@ -55,12 +55,12 @@
 /* ── Section heading links ─────────────────────── */
 
 .sectionLink {
-  color: var(--black) !important;
+  color: var(--color-text) !important;
   text-decoration: none;
   transition: color 0.15s;
 }
 .sectionLink:hover {
-  color: var(--primaryColor) !important;
+  color: var(--color-accent) !important;
 }
 
 /* ── Photography grid ─────────────────────────── */

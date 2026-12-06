@@ -5,7 +5,7 @@
   --rx: 0deg;
   --ry: 0deg;
 
-  background: var(--white);
+  background: var(--color-bg);
   border-radius: 8px;
   box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
   line-height: normal;
@@ -36,14 +36,14 @@
 }
 
 .card h3 {
-  color: var(--black);
+  color: var(--color-text);
   font-size: 18px;
   margin: 0;
   margin-bottom: 4px;
 }
 
 .card p {
-  color: var(--black);
+  color: var(--color-text);
   font-size: 13px;
   margin: 0;
 }
@@ -113,5 +113,5 @@
 }
 
 .card:hover h3 {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }

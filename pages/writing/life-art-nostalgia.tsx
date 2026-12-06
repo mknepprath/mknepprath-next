@@ -80,16 +80,16 @@ export default function Life(): React.ReactNode {
       {centerpoint && (
         <PxBrush
           colors={[
-            ...new Array(32).fill("var(--black)"),
-            ...new Array(32).fill("var(--primaryColor)"),
-            "var(--selectedColor)",
+            ...new Array(32).fill("var(--color-text)"),
+            ...new Array(32).fill("var(--color-accent)"),
+            "var(--color-selection)",
           ]}
           coordinates={centerpoint}
           increment={GRID_SCALE}
           length={5000}
           style={{
-            borderBottom: `${GRID_SCALE * 2}px solid var(--black)`,
-            borderLeft: `${GRID_SCALE * 2}px solid var(--black)`,
+            borderBottom: `${GRID_SCALE * 2}px solid var(--color-text)`,
+            borderLeft: `${GRID_SCALE * 2}px solid var(--color-text)`,
           }}
         />
       )}
@@ -133,8 +133,8 @@ export default function Life(): React.ReactNode {
       {centerpoint2 && (
         <PxBrush
           colors={[
-            ...new Array(95).fill("var(--black)"),
-            "var(--selectedColor)",
+            ...new Array(95).fill("var(--color-text)"),
+            "var(--color-selection)",
           ]}
           coordinates={centerpoint2}
           increment={GRID_SCALE * 4}

@@ -35,7 +35,7 @@
 }
 
 .move {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 
 .move::before {
@@ -44,7 +44,7 @@
 }
 
 .response {
-  color: var(--black);
+  color: var(--color-text);
 }
 
 .inputRow {
@@ -59,7 +59,7 @@
 }
 
 .prompt {
-  color: var(--primaryColor);
+  color: var(--color-accent);
   user-select: none;
   flex-shrink: 0;
 }
@@ -71,7 +71,7 @@
   outline: none;
   font-family: inherit;
   font-size: 16px;
-  color: var(--black);
+  color: var(--color-text);
   padding: 0;
   line-height: 1.5;
 }
@@ -83,7 +83,7 @@
 .sendButton {
   background: none;
   border: none;
-  color: var(--primaryColor);
+  color: var(--color-accent);
   font-family: "Courier Prime", "Courier New", Courier, monospace;
   font-size: 1.25rem;
   padding: 0.25rem 0.5rem;

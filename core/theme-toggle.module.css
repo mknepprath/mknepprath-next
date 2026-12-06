@@ -1,15 +1,15 @@
 .toggle {
   background: none;
   border: none;
-  color: var(--black);
+  color: var(--color-text);
   cursor: pointer;
-  font-size: 13px;
+  font-size: var(--text-chrome);
   font-weight: bold;
-  padding: 0 8px;
+  padding: 0 var(--space-2);
   transition: color 0.2s, transform 0.2s;
 }
 
 .toggle:hover {
-  color: var(--primaryColor);
+  color: var(--color-accent);
   transform: translate(0, -2px);
 }
