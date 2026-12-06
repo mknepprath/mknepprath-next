@@ -53,3 +53,8 @@
 .siteLogo span {
   white-space: nowrap;
 }
+
+/* The button lifts itself on hover; without this it would lift twice. */
+.nav li.toggleItem:hover {
+  transform: none;
+}

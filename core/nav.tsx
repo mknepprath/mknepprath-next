@@ -3,6 +3,7 @@ import classnames from "classnames";
 import Image from "next/image";
 import Link from "next/link";
 
+import ThemeToggle from "./theme-toggle";
 import styles from "./nav.module.css";
 
 interface Props {
@@ -28,6 +29,9 @@ export default function Nav({ className }: Props): React.JSX.Element {
         </li>
         <li>
           <Link href="/about">About</Link>
+        </li>
+        <li className={styles.toggleItem}>
+          <ThemeToggle />
         </li>
       </ul>
     </nav>

@@ -25,4 +25,28 @@ describe("About", () => {
   feedSection("Recent Books", "/api/v1/books");
   feedSection("Recent Films", "/api/v1/films?min_rating=2");
   feedSection("Recent Music", "/api/v1/music?limit=6");
+
+  // The toggle lives in Nav, so it reaches every page with a header. Kept
+  // last: it leaves a stored preference behind and testIsolation is off.
+  it("should re-theme the page from the toggle in the nav", () => {
+    cy.window().then((win) => {
+      win.localStorage.removeItem("theme-preference");
+      win.document.documentElement.removeAttribute("data-theme");
+    });
+    cy.reload();
+
+    cy.get("nav button").click(); // system -> light
+    cy.get("nav button").click(); // light -> dark
+    cy.get("html").should("have.attr", "data-theme", "dark");
+    cy.get("body").should(($body) => {
+      expect(getComputedStyle($body[0]).backgroundColor).to.equal(
+        "rgb(26, 26, 26)",
+      );
+    });
+
+    cy.window().then((win) => {
+      win.localStorage.removeItem("theme-preference");
+      win.document.documentElement.removeAttribute("data-theme");
+    });
+  });
 });
