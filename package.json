@@ -11,11 +11,12 @@
     "build:posts": "tsx ./data/gen-post-list.ts",
     "commit:posts": "git add ./data/posts.ts ./public/feed.json",
     "start": "next start",
-    "lint": "eslint ./pages/* ./core/* ./data/* --fix",
-    "lint:quiet": "eslint --quiet ./pages/* ./core/* ./data/* --fix",
+    "lint": "eslint ./pages/* ./core/* ./data/* --fix && npm run lint:tokens",
+    "lint:quiet": "eslint --quiet ./pages/* ./core/* ./data/* --fix && npm run lint:tokens",
     "test": "npm run cypress:run",
     "cypress:open": "cypress open",
-    "cypress:run": "cypress run"
+    "cypress:run": "cypress run",
+    "lint:tokens": "node ./scripts/lint-tokens.mjs"
   },
   "pre-commit": [
     "build:feed",
