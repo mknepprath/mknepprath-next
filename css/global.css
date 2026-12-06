@@ -1,29 +1,46 @@
 :root {
   --pageContentWidth: 632px;
   --mainPadding: calc((100% - var(--pageContentWidth)) / 2);
-
-  --black: #333333;
-  --grey: #eceff1;
-  --white: #ffffff;
-  --hoverColor: #6cd48f;
-  --primaryColor: #62bf9b;
-  --selectedColor: #b984c8;
-
-  color-scheme: light dark;
 }
 
-/* System preference: dark */
+/* The palette, written once.
+ *
+ * light-dark() picks a branch using the color-scheme of the element the
+ * custom property is DECLARED on, not the one using it, so a token inherited
+ * from :root always carries :root's scheme no matter what a descendant does.
+ * Repeating the block for [data-theme] re-declares the tokens on the themed
+ * element itself, which is what lets a subtree hold its own theme. */
+:root,
+[data-theme] {
+  --black: light-dark(#333333, #e8e8e8);
+  --grey: light-dark(#eceff1, #2a2a2a);
+  --white: light-dark(#ffffff, #1a1a1a);
+  --hoverColor: #6cd48f;
+  --primaryColor: light-dark(#62bf9b, #6ec9a5);
+  --selectedColor: light-dark(#b984c8, #c49bd3);
+}
+
+/* Unpinned, the page follows the system. The theme toggle pins <html>; a
+   guidebook specimen pane pins itself, which is how a light and a dark pane
+   sit side by side on one page. */
+:root {
+  color-scheme: light dark;
+}
+[data-theme="light"] {
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* The bottom parallax layer trades its artwork for a flat fade in the dark,
+   which light-dark() can't express because it is an image, not a color. */
+[data-theme="dark"] #keyart-6 {
+  background-image: linear-gradient(185deg, transparent 88%, var(--white) 88%) !important;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
-    --black: #e8e8e8;
-    --grey: #2a2a2a;
-    --white: #1a1a1a;
-    --hoverColor: #6cd48f;
-    --primaryColor: #6ec9a5;
-    --selectedColor: #c49bd3;
-  }
-  #keyart-6 {
-    background-image: linear-gradient(185deg, transparent 88%, #1a1a1a 88%) !important;
+  :root:not([data-theme="light"]) #keyart-6 {
+    background-image: linear-gradient(185deg, transparent 88%, var(--white) 88%) !important;
   }
 }
 

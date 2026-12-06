@@ -1,0 +1,294 @@
+/* The page leans on the site's own tokens so it restyles with the site. Only
+   the scaffolding below is local: the site has no spacing or mono-font token
+   to borrow, which the Spacing section says out loud. */
+
+.main {
+  --gb-gap: 16px;
+  --gb-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.lede {
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.toc {
+  border-left: 2px solid var(--primaryColor);
+  columns: 2;
+  font-size: 0.85em;
+  line-height: 1.9;
+  list-style: none;
+  margin: 0 0 2.4rem;
+  padding: 0 0 0 1.25rem;
+}
+/* global.css gives every `article li` a 1em block margin, which stretches a
+   two-column index down the page. */
+.toc li {
+  margin-block-end: 0;
+  margin-block-start: 0;
+}
+.toc a {
+  color: var(--black);
+  text-decoration: none;
+}
+.toc a:hover {
+  color: var(--primaryColor);
+}
+
+.section {
+  margin-bottom: 3rem;
+  scroll-margin-top: 1rem;
+}
+.section > p {
+  font-size: 0.95em;
+  line-height: 1.6;
+}
+
+.notes {
+  font-size: 0.9em;
+  line-height: 1.7;
+  padding-left: 1.25rem;
+}
+.notes li {
+  margin-block-end: 0.5em;
+  margin-block-start: 0.5em;
+}
+
+/* Specimen: the same content in a light pane and a dark pane. */
+
+.specimen {
+  display: grid;
+  gap: var(--gb-gap);
+  grid-template-columns: 1fr;
+  margin: 1.5rem 0;
+}
+@media (min-width: 560px) {
+  .specimen:not(.wide) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pane {
+  background: var(--white);
+  border: 1px solid var(--grey);
+  border-radius: 8px;
+  color: var(--black);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gb-gap);
+  min-width: 0;
+  /* Headroom for the pane label, and room for a card's hover lift. */
+  padding: 2.25rem 1rem 1.25rem;
+  position: relative;
+}
+.pane.center {
+  align-items: center;
+}
+
+.paneLabel {
+  font-family: var(--gb-mono);
+  font-size: 10px;
+  left: 0.75rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  opacity: 0.45;
+  position: absolute;
+  text-transform: uppercase;
+  top: 0.85rem;
+}
+
+.row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gb-gap);
+}
+
+.fill {
+  width: 100%;
+}
+
+/* Tokens */
+
+.tableWrapper {
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.4;
+  width: 100%;
+}
+.table th,
+.table td {
+  border-bottom: 1px solid var(--grey);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: middle;
+}
+.table th {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  opacity: 0.6;
+  text-transform: uppercase;
+}
+.table code {
+  font-family: var(--gb-mono);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.swatch {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.5rem;
+}
+
+.chip {
+  border-radius: 4px;
+  /* Keeps a swatch visible when it matches the cell behind it. */
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, currentColor 35%, transparent);
+  display: inline-block;
+  flex: none;
+  height: 1.4rem;
+  width: 1.4rem;
+}
+
+/* Page themes: the fixed palettes that override the tokens per page. */
+
+.themeGrid {
+  display: grid;
+  gap: var(--gb-gap);
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  margin: 1.5rem 0;
+}
+
+.themeCard {
+  border: 1px solid var(--grey);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.themeSample {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 0.85rem;
+}
+.themeSample strong {
+  display: block;
+  font-size: 13px;
+}
+
+.themeMeta {
+  border-top: 1px solid var(--grey);
+  display: block;
+  font-family: var(--gb-mono);
+  font-size: 10px;
+  opacity: 0.6;
+  padding: 0.5rem 0.85rem;
+}
+
+/* Foundations */
+
+.typeSample {
+  border-bottom: 1px solid var(--grey);
+  padding-bottom: 1rem;
+}
+.typeSample:last-child {
+  border-bottom: none;
+}
+.typeSample > :global(h1),
+.typeSample > :global(h2),
+.typeSample > :global(h3),
+.typeSample > p {
+  margin: 0.2rem 0 0;
+}
+
+.typeMeta {
+  display: block;
+  font-family: var(--gb-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0.55;
+  text-transform: uppercase;
+}
+
+.shapes {
+  display: grid;
+  gap: var(--gb-gap);
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+}
+
+.shape {
+  align-items: flex-end;
+  background: var(--white);
+  display: flex;
+  font-family: var(--gb-mono);
+  font-size: 10px;
+  height: 4.5rem;
+  justify-content: center;
+  padding: 0.4rem;
+  text-align: center;
+}
+.shapeRadius {
+  border: 1px solid var(--grey);
+  border-radius: 8px;
+}
+.shapeSquare {
+  border: 1px solid var(--grey);
+}
+.shapeBordered {
+  border: 1px solid var(--grey);
+  border-radius: 2px;
+}
+
+.ruler {
+  align-items: center;
+  display: grid;
+  font-size: 12px;
+  gap: 0.5rem;
+  grid-template-columns: 11rem 1fr;
+  margin-bottom: 0.4rem;
+}
+.rulerBar {
+  background: var(--primaryColor);
+  border-radius: 2px;
+  height: 0.6rem;
+}
+
+/* Coverage table: which components read tokens. */
+
+.yes,
+.no,
+.partial {
+  font-family: var(--gb-mono);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.yes {
+  color: var(--primaryColor);
+}
+.no {
+  opacity: 0.5;
+}
+.partial {
+  color: var(--selectedColor);
+}
+
+.selectionDemo::selection {
+  background-color: var(--selectedColor);
+  color: var(--white);
+}
+.selectionDemo span::selection {
+  background-color: var(--selectedColor);
+  color: var(--white);
+}
+
+/* Scopes a token's theme to a table cell's contents without re-theming the
+   cell itself, whose border belongs to the page. */
+.cell {
+  display: inline-flex;
+}
