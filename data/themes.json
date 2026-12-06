@@ -231,6 +231,26 @@
     "description": "Michael actively engages with Pokémon content, from building a GO companion app to sharing observations about specific Pokémon designs and their visual details.",
     "items": [
       {
+        "id": "bot117725129884572294",
+        "type": "ROBOT",
+        "title": "the sprite work on these older cards is sooo goodhttps://mastodon.social/@EveryPkmnCard/117725098552297188",
+        "date": "2026-12-04T00:08:44.270Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117725129884572294",
+        "summary": "<p>the sprite work on these older cards is sooo good</p><p><a href=\"https://mastodon.social/@EveryPkmnCard/117725098552297188\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@EveryPkmnCard</span><span class=\"invisible\">/117725098552297188</span></a></p>",
+        "action": "Computed"
+      },
+      {
+        "id": "bot117694223154608727",
+        "type": "ROBOT",
+        "title": "pokemon go community day was mid but the weather was nice so that's a win",
+        "date": "2026-11-28T13:08:44.992Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117694223154608727",
+        "summary": "<p>pokemon go community day was mid but the weather was nice so that&#39;s a win</p>",
+        "action": "Computed"
+      },
+      {
         "id": "bot117553609084330093",
         "type": "ROBOT",
         "title": "yeah the og healing items really said \"that's it\" and moved onhttps://mastodon.social/@EveryPkmnCard/117553591001793105",
@@ -621,7 +641,7 @@
       }
     ],
     "createdAt": "2026-04-19T06:34:21.907Z",
-    "updatedAt": "2026-11-08T12:34:05.488Z"
+    "updatedAt": "2026-12-06T14:58:59.990Z"
   },
   "distance-running": {
     "title": "Distance Running",
@@ -2321,6 +2341,16 @@
     "description": "Michael is actively engaging with Alfred Hitchcock's films, rewatching and analyzing multiple versions of his works to understand the director's artistic choices and filmmaking evolution.",
     "items": [
       {
+        "id": "bot117736454631272662",
+        "type": "ROBOT",
+        "title": "strangers on a train holds up so well. hitchcock just knew how to pace a thing",
+        "date": "2026-12-06T00:08:46.188Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117736454631272662",
+        "summary": "<p>strangers on a train holds up so well. hitchcock just knew how to pace a thing</p>",
+        "action": "Computed"
+      },
+      {
         "id": "flletterboxd-review-1613327375",
         "type": "FILM",
         "title": "Strangers on a Train",
@@ -2382,7 +2412,7 @@
       }
     ],
     "createdAt": "2026-06-27T07:03:35.268Z",
-    "updatedAt": "2026-12-03T05:59:52.035Z"
+    "updatedAt": "2026-12-06T14:58:59.990Z"
   },
   "restraint-in-craft": {
     "title": "Restraint in Craft",
