@@ -5,7 +5,7 @@
    ───────────────────────────────────────────────── */
 
 .blogContainer {
-  background: #f4f1eb;
+  background: light-dark(#f4f1eb, #2a2820);
   min-height: 100dvh;
   position: relative;
 }
@@ -39,7 +39,7 @@
   font-family: Charter, Georgia, serif !important;
   font-size: 36px;
   line-height: 1.15;
-  color: #2a2218;
+  color: light-dark(#2a2218, #e8e0d0);
   margin: 0 0 6px;
 }
 @media (min-width: 632px) {
@@ -52,7 +52,7 @@
 .articleRule {
   width: 80px;
   height: 1.5px;
-  background: #c0b8a8;
+  background: light-dark(#c0b8a8, #4a4438);
   margin: 16px 0 24px;
 }
 
@@ -61,7 +61,7 @@
   font-family: Charter, Georgia, serif !important;
   font-size: 36px;
   line-height: 1.15;
-  color: #2a2218;
+  color: light-dark(#2a2218, #e8e0d0);
   margin-bottom: 6px;
 }
 @media (min-width: 632px) {
@@ -74,7 +74,7 @@
   display: block;
   width: 80px;
   height: 1.5px;
-  background: #c0b8a8;
+  background: light-dark(#c0b8a8, #4a4438);
   margin-top: 16px;
 }
 
@@ -82,12 +82,12 @@
 .articleBody h3,
 .articleBody h4 {
   font-family: Charter, Georgia, serif !important;
-  color: #2a2218;
+  color: light-dark(#2a2218, #e8e0d0);
 }
 
 .articleBody p,
 .articleBody li {
-  color: #3a3228;
+  color: light-dark(#3a3228, #c0b8a8);
   line-height: 1.7;
 }
 
@@ -98,16 +98,16 @@
   line-height: 1;
   margin-right: 8px;
   font-family: Charter, Georgia, serif;
-  color: #2a2218;
+  color: light-dark(#2a2218, #e8e0d0);
   font-weight: bold;
 }
 
 /* Blockquotes — editorial pull-quote style */
 .articleBody blockquote {
-  border-left: 3px solid #c0b8a8;
+  border-left: 3px solid light-dark(#c0b8a8, #4a4438);
   padding-left: 20px;
   font-style: italic;
-  color: #5a5248;
+  color: light-dark(#5a5248, #8a8278);
   margin: 24px 0;
 }
 
@@ -125,13 +125,13 @@
   font-family: Charter, Georgia, serif;
   font-size: 16px;
   letter-spacing: 8px;
-  color: #8a8070;
+  color: light-dark(#8a8070, #4a4438);
 }
 
 /* Images — subtle shadow and rounding */
 .articleBody img {
   border-radius: 4px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.3));
 }
 
 /* Dateline / meta */
@@ -139,47 +139,21 @@
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 1.2px;
-  color: #9a9080;
+  color: light-dark(#9a9080, #6a6458);
   margin-bottom: 24px;
 }
 
+/* Every color above went through light-dark(). The paper texture flips blend
+   mode and opacity, neither of which is a color, so it is the one rule that
+   still has to be written twice — once for a pinned theme, once for a page
+   following the system. */
+:global([data-theme="dark"]) .blogContainer::after {
+  mix-blend-mode: soft-light;
+  opacity: 0.3;
+}
 @media (prefers-color-scheme: dark) {
-  .blogContainer {
-    background: #2a2820;
-  }
-  .blogContainer::after {
+  :global(:root:not([data-theme="light"])) .blogContainer::after {
     mix-blend-mode: soft-light;
     opacity: 0.3;
-  }
-  .articleBody h1 {
-    color: #e8e0d0;
-  }
-  .articleBody h1::after {
-    background: #4a4438;
-  }
-  .articleBody h2,
-  .articleBody h3,
-  .articleBody h4 {
-    color: #e8e0d0;
-  }
-  .articleBody p,
-  .articleBody li {
-    color: #c0b8a8;
-  }
-  .articleBody > p:first-of-type::first-letter {
-    color: #e8e0d0;
-  }
-  .articleBody blockquote {
-    border-left-color: #4a4438;
-    color: #8a8278;
-  }
-  .articleBody hr::after {
-    color: #4a4438;
-  }
-  .articleBody img {
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-  }
-  .articleMeta {
-    color: #6a6458;
   }
 }

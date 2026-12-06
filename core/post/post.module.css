@@ -1,10 +1,10 @@
 .title {
-  color: var(--black);
+  color: var(--color-text);
   margin-bottom: 0px;
   margin-top: 8px;
 }
 .title:hover {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 
 /* ─────────────────────────────────────────────────
@@ -94,35 +94,7 @@
   opacity: 0.5;
 }
 
-@media (prefers-color-scheme: dark) {
-  .musicCard:hover::after {
-    opacity: 0.6;
-  }
-}
-
 /* Dark mode: swap light tan borders/bleeds for dark */
-@media (prefers-color-scheme: dark) {
-  .ticket,
-  .musicCard,
-  .clipping,
-  .polaroid,
-  .runSticker,
-  .receipt {
-    border-color: #2a2a2a !important;
-  }
-  .runSticker {
-    box-shadow:
-      0 0 0 8px #2a2a2a,
-      0px 2px 6px rgba(0, 0, 0, 0.2),
-      0px 6px 16px rgba(0, 0, 0, 0.12) !important;
-  }
-  .runSticker:hover {
-    box-shadow:
-      0 0 0 8px #2a2a2a,
-      0px 4px 10px rgba(0, 0, 0, 0.25),
-      0px 10px 24px rgba(0, 0, 0, 0.15) !important;
-  }
-}
 
 /* ─────────────────────────────────────────────────
    FILM — vintage movie ticket
@@ -134,7 +106,7 @@
   display: flex;
   text-decoration: none;
   overflow: hidden;
-  border: 8px solid #f5f0e8;
+  border: 8px solid light-dark(#f5f0e8, #2a2a2a);
   border-radius: 14px;
   position: relative;
   box-shadow:
@@ -218,23 +190,23 @@
 
 /* Compat */
 .filmTitle {
-  color: var(--black);
+  color: var(--color-text);
   margin: 0px;
 }
 .filmTitle:hover {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 .filmReview > * {
   margin: 0.4em 0 0.2em;
 }
 
 .tweet {
-  color: var(--black);
+  color: var(--color-text);
   margin: 0;
   margin-bottom: 0.2em;
 }
 .tweet:hover {
-  color: var(--primaryColor);
+  color: var(--color-accent);
 }
 
 /* ─────────────────────────────────────────────────
@@ -258,26 +230,26 @@
   composes: paperNoise;
   display: block;
   text-decoration: none;
-  color: var(--black);
+  color: var(--color-text);
   background: #f5f0e8;
-  border: 3px solid #2c3e2d;
+  border: 3px solid light-dark(#2c3e2d, #2a2a2a);
   border-radius: 12px;
   position: relative;
   padding: 10px;
   /* Sticker shadow — wide parchment bleed + soft shadow */
   box-shadow:
-    0 0 0 8px #f5f0e8,
-    0px 2px 4px rgba(0, 0, 0, 0.1),
-    0px 4px 12px rgba(0, 0, 0, 0.06);
+    0 0 0 8px light-dark(#f5f0e8, #2a2a2a),
+    0px 2px 4px light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2)),
+    0px 4px 12px light-dark(rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.12));
 
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .runSticker:hover {
   transform: translateY(-2px);
   box-shadow:
-    0 0 0 8px #f5f0e8,
-    0px 4px 8px rgba(0, 0, 0, 0.12),
-    0px 8px 20px rgba(0, 0, 0, 0.08);
+    0 0 0 8px light-dark(#f5f0e8, #2a2a2a),
+    0px 4px 8px light-dark(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.25)),
+    0px 8px 20px light-dark(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.15));
 }
 
 /* Inset frame — the second border inside */
@@ -453,7 +425,7 @@
   display: block;
   text-decoration: none;
   background: #1a1a1a;
-  border: 8px solid #f5f0e8;
+  border: 8px solid light-dark(#f5f0e8, #2a2a2a);
   border-radius: 12px;
   padding: 16px 18px;
   font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
@@ -518,7 +490,7 @@
   display: block;
   text-decoration: none;
   position: relative;
-  border: 8px solid #f5f0e8;
+  border: 8px solid light-dark(#f5f0e8, #2a2a2a);
   border-radius: 14px;
   overflow: hidden;
   -webkit-mask-image: -webkit-radial-gradient(white, black);
@@ -593,7 +565,7 @@
 .polaroid {
   display: block;
   text-decoration: none;
-  background: #faf9f6;
+  background: light-dark(#faf9f6, #2a2a2a);
   padding: 10px 10px 0;
   border-radius: 3px;
   box-shadow:
@@ -613,7 +585,7 @@
   width: 100%;
   aspect-ratio: 1;
   overflow: hidden;
-  background: #e8e8e8;
+  background: light-dark(#e8e8e8, #1a1a1a);
 }
 
 /* Caption area — the thick bottom */
@@ -628,29 +600,14 @@
 .polaroidText {
   font-family: 'Caveat', cursive !important;
   font-size: 16px;
-  color: #444;
+  color: light-dark(#444, #bbb);
   line-height: 1.3;
 }
 
 .polaroidDate {
   font-size: 10px;
-  color: #aaa;
+  color: light-dark(#aaa, #666);
   letter-spacing: 0.5px;
-}
-
-@media (prefers-color-scheme: dark) {
-  .polaroid {
-    background: #2a2a2a;
-  }
-  .polaroidFrame {
-    background: #1a1a1a;
-  }
-  .polaroidText {
-    color: #bbb;
-  }
-  .polaroidDate {
-    color: #666;
-  }
 }
 
 /* ─────────────────────────────────────────────────
@@ -668,10 +625,10 @@
       180deg,
       transparent 0px,
       transparent 26px,
-      #e0d4be 26px,
-      #e0d4be 27px
+      light-dark(#e0d4be, #3a3420) 26px,
+      light-dark(#e0d4be, #3a3420) 27px
     ),
-    #f5ecd7;
+    light-dark(#f5ecd7, #2a2618);
   border: none;
   border-radius: 6px;
   padding: 0 20px 16px;
@@ -689,7 +646,7 @@
 /* Red/brown header line */
 .catalogRedLine {
   height: 2px;
-  background: #b85c3a;
+  background: light-dark(#b85c3a, #8a4a2a);
   margin: 0 -20px 14px;
 }
 
@@ -719,13 +676,13 @@
   font-family: Charter, Georgia, serif !important;
   font-size: 18px;
   line-height: 1.25;
-  color: #2a2010;
+  color: light-dark(#2a2010, #e0d8c0);
   margin: 0 0 4px;
 }
 
 .catalogAuthor {
   font-size: 14px;
-  color: #5a4a30;
+  color: light-dark(#5a4a30, #a09878);
   line-height: 1.4;
 }
 
@@ -733,10 +690,10 @@
 .catalogHole {
   width: 10px;
   height: 10px;
-  background: var(--white);
+  background: light-dark(var(--color-bg), #1a1a1a);
   border-radius: 50%;
   margin: 10px auto 8px;
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15);
+  box-shadow: inset 0 1px 2px light-dark(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.3));
 }
 
 /* Library stamp */
@@ -761,38 +718,8 @@
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #9a8a68;
+  color: light-dark(#9a8a68, #6a6048);
   text-align: center;
-}
-
-@media (prefers-color-scheme: dark) {
-  .catalogCard {
-    background:
-      repeating-linear-gradient(
-        180deg,
-        transparent 0px,
-        transparent 26px,
-        #3a3420 26px,
-        #3a3420 27px
-      ),
-      #2a2618;
-  }
-  .catalogRedLine {
-    background: #8a4a2a;
-  }
-  .catalogTitle {
-    color: #e0d8c0;
-  }
-  .catalogAuthor {
-    color: #a09878;
-  }
-  .catalogHole {
-    background: #1a1a1a;
-    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
-  }
-  .catalogFooter {
-    color: #6a6048;
-  }
 }
 
 /* ─────────────────────────────────────────────────
@@ -804,8 +731,8 @@
   display: block;
   text-decoration: none;
   position: relative;
-  background: #f4f1eb;
-  border: 8px solid #f5f0e8;
+  background: light-dark(#f4f1eb, #2a2820);
+  border: 8px solid light-dark(#f5f0e8, #222);
   border-radius: 4px;
   overflow: hidden;
   box-shadow:
@@ -835,7 +762,7 @@
   font-family: Charter, Georgia, serif !important;
   font-size: 22px;
   line-height: 1.2;
-  color: #2a2218;
+  color: light-dark(#2a2218, #e8e0d0);
   margin: 0;
   font-weight: bold;
 }
@@ -844,7 +771,7 @@
 .clippingRule {
   width: 60px;
   height: 1px;
-  background: #c0b8a8;
+  background: light-dark(#c0b8a8, #4a4438);
   margin: 10px 0;
 }
 
@@ -852,7 +779,7 @@
 .clippingSummary {
   font-size: 14px;
   line-height: 1.5;
-  color: #5a5040;
+  color: light-dark(#5a5040, #a8a090);
   margin: 0 0 10px;
 }
 
@@ -861,26 +788,7 @@
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #9a9080;
-}
-
-@media (prefers-color-scheme: dark) {
-  .clipping {
-    background: #2a2820;
-    border-color: #222;
-  }
-  .clippingHeadline {
-    color: #e8e0d0;
-  }
-  .clippingSummary {
-    color: #a8a090;
-  }
-  .clippingRule {
-    background: #4a4438;
-  }
-  .clippingDateline {
-    color: #6a6458;
-  }
+  color: light-dark(#9a9080, #6a6458);
 }
 
 /* ─────────────────────────────────────────────────
@@ -894,12 +802,12 @@
   background:
     linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.15) 0%,
+      light-dark(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.06)) 0%,
       transparent 40%,
       transparent 85%,
-      rgba(0, 0, 0, 0.03) 100%
+      light-dark(rgba(0, 0, 0, 0.03), rgba(0, 0, 0, 0.06)) 100%
     ),
-    #fff4b8;
+    light-dark(#fff4b8, #4a4428);
   border: none;
   border-radius: 2px 2px 4px 4px;
   padding: 20px 22px 16px;
@@ -934,10 +842,10 @@
   font-family: 'Caveat', cursive !important;
   font-size: 20px;
   line-height: 1.4;
-  color: #4a3800;
+  color: light-dark(#4a3800, #f0e8c0);
 }
 .stickyText a {
-  color: #7a5a00 !important;
+  color: light-dark(#7a5a00, #e8d880) !important;
   text-decoration: underline;
 }
 .stickyText p {
@@ -953,34 +861,9 @@
   text-align: right;
   font-family: 'Caveat', cursive !important;
   font-size: 16px;
-  color: #a08a40;
+  color: light-dark(#a08a40, #a09860);
   margin-top: 10px;
   text-decoration: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  .stickyNote {
-    background:
-      linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0.06) 0%,
-        transparent 40%,
-        transparent 85%,
-        rgba(0, 0, 0, 0.06) 100%
-      ),
-      #4a4428;
-  }
-  .stickyText,
-  .stickyText p,
-  .stickyText span {
-    color: #f0e8c0 !important;
-  }
-  .stickyText a {
-    color: #e8d880 !important;
-  }
-  .stickyDate {
-    color: #a09860;
-  }
 }
 
 /* Blue sticky — Bluesky posts */
@@ -988,49 +871,24 @@
   background:
     linear-gradient(
       180deg,
-      rgba(255, 255, 255, 0.15) 0%,
+      light-dark(rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0.06)) 0%,
       transparent 40%,
       transparent 85%,
-      rgba(0, 0, 0, 0.03) 100%
+      light-dark(rgba(0, 0, 0, 0.03), rgba(0, 0, 0, 0.06)) 100%
     ),
-    #b8d8f4;
+    light-dark(#b8d8f4, #283848);
 }
 .stickyBlueText,
 .stickyBlueText p,
 .stickyBlueText span,
 .stickyBlueText a {
-  color: #1a3a5a !important;
+  color: light-dark(#1a3a5a, #c0d8f0) !important;
 }
 .stickyBlueText a {
-  color: #2a5a8a !important;
+  color: light-dark(#2a5a8a, #80b0e0) !important;
 }
 .stickyBlueDate {
-  color: #5a8ab0;
-}
-
-@media (prefers-color-scheme: dark) {
-  .stickyBlue {
-    background:
-      linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0.06) 0%,
-        transparent 40%,
-        transparent 85%,
-        rgba(0, 0, 0, 0.06) 100%
-      ),
-      #283848;
-  }
-  .stickyBlueText,
-  .stickyBlueText p,
-  .stickyBlueText span {
-    color: #c0d8f0 !important;
-  }
-  .stickyBlueText a {
-    color: #80b0e0 !important;
-  }
-  .stickyBlueDate {
-    color: #6088b0;
-  }
+  color: light-dark(#5a8ab0, #6088b0);
 }
 
 /* ─────────────────────────────────────────────────
@@ -1043,7 +901,7 @@
   display: block;
   text-decoration: none;
   position: relative;
-  background: #eef1f5;
+  background: light-dark(#eef1f5, #1e2430);
   border-radius: 4px;
   padding: 16px 20px;
   box-shadow:
@@ -1071,7 +929,7 @@
 }
 .chessPiece {
   font-size: 14px;
-  color: #555;
+  color: light-dark(#555, #5a6a80);
   display: flex;
   align-items: center;
 }
@@ -1080,20 +938,20 @@
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #8090a0;
+  color: light-dark(#8090a0, #5a6a80);
   font-family: Consolas, Monaco, monospace;
 }
 .chessDate {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #8a9aaa;
+  color: light-dark(#8a9aaa, #5a6a80);
 }
 
 /* Thin ruled line */
 .chessRule {
   height: 1px;
-  background: #d0d8e0;
+  background: light-dark(#d0d8e0, #2a3444);
   margin: 6px 0;
 }
 
@@ -1107,14 +965,14 @@
   flex: 1;
   font-size: 16px;
   font-weight: bold;
-  color: #2a3040;
+  color: light-dark(#2a3040, #d0d8e8);
   white-space: nowrap;
   min-width: 0;
 }
 .chessOpponent {
   text-align: right;
   font-weight: normal;
-  color: #4a5568;
+  color: light-dark(#4a5568, #8a9ab0);
 }
 .chessCenter {
   text-align: center;
@@ -1174,34 +1032,13 @@
   justify-content: center;
   gap: 6px;
   font-size: 11px;
-  color: #6a7a8a;
+  color: light-dark(#6a7a8a, #5a6a80);
   margin-top: 2px;
 }
 
 @media (max-width: 631px) {
   .chessMeta {
     display: none;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .chessCard {
-    background: #1e2430;
-  }
-  .chessRule {
-    background: #2a3444;
-  }
-  .chessPlayer {
-    color: #d0d8e8;
-  }
-  .chessOpponent {
-    color: #8a9ab0;
-  }
-  .chessPiece,
-  .chessTimeClass,
-  .chessMeta,
-  .chessDate {
-    color: #5a6a80;
   }
 }
 
@@ -1313,12 +1150,6 @@
   z-index: 2;
 }
 
-@media (prefers-color-scheme: dark) {
-  .robotCard {
-    border-color: #1a3a1a;
-  }
-}
-
 /* ─────────────────────────────────────────────────
    TROPHY — graded collector slab
    Medallion sealed in rigid acrylic. Printed grading
@@ -1335,16 +1166,16 @@
      where the light catches the bevel. */
   background: linear-gradient(
     165deg,
-    #fdfdfe 0%,
-    #eef1f5 18%,
-    #e4e9ef 55%,
-    #dde3ea 100%
+    light-dark(#fdfdfe, #4a525d) 0%,
+    light-dark(#eef1f5, #39414b) 18%,
+    light-dark(#e4e9ef, #2c333c) 55%,
+    light-dark(#dde3ea, #262c34) 100%
   );
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    inset 0 0 0 1px rgba(120, 135, 150, 0.28),
-    0px 2px 6px rgba(0, 0, 0, 0.12),
-    0px 10px 24px rgba(0, 0, 0, 0.09);
+    inset 0 1px 0 light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.16)),
+    inset 0 0 0 1px light-dark(rgba(120, 135, 150, 0.28), rgba(0, 0, 0, 0.5)),
+    0px 2px 6px light-dark(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.4)),
+    0px 10px 24px light-dark(rgba(0, 0, 0, 0.09), rgba(0, 0, 0, 0.3));
   transition: box-shadow 0.2s;
 }
 .slab:hover {
@@ -1379,7 +1210,7 @@
   align-items: stretch;
   justify-content: space-between;
   gap: 10px;
-  background: #fbf8f1;
+  background: light-dark(#fbf8f1, #ece7dc);
   border-radius: 6px 6px 2px 2px;
   border-bottom: 2px solid var(--slab-metal);
   padding: 7px 10px 6px;
@@ -1443,10 +1274,14 @@
   margin-top: 5px;
   padding: 16px 16px 14px;
   border-radius: 2px 2px 6px 6px;
-  background: linear-gradient(180deg, #f4f7fa 0%, #e7edf3 100%);
+  background: linear-gradient(
+    180deg,
+    light-dark(#f4f7fa, #20262f) 0%,
+    light-dark(#e7edf3, #171c24) 100%
+  );
   box-shadow:
-    inset 0 2px 5px rgba(70, 85, 100, 0.22),
-    inset 0 0 0 1px rgba(120, 135, 150, 0.16);
+    inset 0 2px 5px light-dark(rgba(70, 85, 100, 0.22), rgba(0, 0, 0, 0.55)),
+    inset 0 0 0 1px light-dark(rgba(120, 135, 150, 0.16), rgba(255, 255, 255, 0.05));
 }
 
 /* Struck medallion, raised rim in the tier's metal. */
@@ -1490,13 +1325,13 @@
   margin: 0;
   font-size: 17px;
   line-height: 1.25;
-  color: #1d2530;
+  color: light-dark(#1d2530, #f4f7fa);
 }
 .slabDetail {
   margin: 5px 0 0;
   font-size: 13px;
   line-height: 1.4;
-  color: #5c6875;
+  color: light-dark(#5c6875, #98a3b3);
 }
 
 /* ── Tamper seal along the bottom ── */
@@ -1512,16 +1347,18 @@
   font-size: 8px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: #5d6875;
+  /* The seal is a detail, not a panel — in the dark it stays near the shell's
+     value so it recedes behind the printed label. */
+  color: light-dark(#5d6875, #6f7b89);
   /* Fine diagonal hatching, like a holographic security strip. */
   background: repeating-linear-gradient(
       135deg,
-      rgba(255, 255, 255, 0.6) 0px,
-      rgba(255, 255, 255, 0.6) 2px,
-      rgba(196, 206, 217, 0.5) 2px,
-      rgba(196, 206, 217, 0.5) 4px
+      light-dark(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.055)) 0px,
+      light-dark(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.055)) 2px,
+      light-dark(rgba(196, 206, 217, 0.5), rgba(0, 0, 0, 0.16)) 2px,
+      light-dark(rgba(196, 206, 217, 0.5), rgba(0, 0, 0, 0.16)) 4px
     ),
-    #dfe5ec;
+    light-dark(#dfe5ec, #333a44);
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
 }
 .slabSealMark {
@@ -1547,50 +1384,20 @@
   --slab-ink: #3f8ba3;
 }
 
+/* Two values here are not colors, so light-dark() can't carry them: a hover
+   veil's opacity and the acrylic sheen's. Each is written twice — once for a
+   pinned theme, once for a page following the system. */
+:global([data-theme="dark"]) .musicCard:hover::after {
+  opacity: 0.6;
+}
+:global([data-theme="dark"]) .slabSheen {
+  opacity: 0.22;
+}
 @media (prefers-color-scheme: dark) {
-  .slab {
-    background: linear-gradient(
-      165deg,
-      #4a525d 0%,
-      #39414b 20%,
-      #2c333c 60%,
-      #262c34 100%
-    );
-    box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.16),
-      inset 0 0 0 1px rgba(0, 0, 0, 0.5),
-      0px 2px 6px rgba(0, 0, 0, 0.4),
-      0px 10px 24px rgba(0, 0, 0, 0.3);
+  :global(:root:not([data-theme="light"])) .musicCard:hover::after {
+    opacity: 0.6;
   }
-  .slabSheen {
+  :global(:root:not([data-theme="light"])) .slabSheen {
     opacity: 0.22;
-  }
-  .slabLabel {
-    background: #ece7dc;
-  }
-  .slabWell {
-    background: linear-gradient(180deg, #20262f 0%, #171c24 100%);
-    box-shadow:
-      inset 0 2px 5px rgba(0, 0, 0, 0.55),
-      inset 0 0 0 1px rgba(255, 255, 255, 0.05);
-  }
-  .slabTitle {
-    color: #f4f7fa;
-  }
-  .slabDetail {
-    color: #98a3b3;
-  }
-  .slabSeal {
-    /* The seal is a detail, not a panel — keep it near the shell's value so
-       it recedes behind the printed label. */
-    background: repeating-linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.055) 0px,
-        rgba(255, 255, 255, 0.055) 2px,
-        rgba(0, 0, 0, 0.16) 2px,
-        rgba(0, 0, 0, 0.16) 4px
-      ),
-      #333a44;
-    color: #6f7b89;
   }
 }

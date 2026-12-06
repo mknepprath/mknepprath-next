@@ -518,16 +518,8 @@
 }
 
 .mapBtnSelected {
-  background: #1a1a1a;
-  color: #fff;
-  outline: 2px solid #1a1a1a;
+  background: light-dark(#1a1a1a, #e8e8e8);
+  color: light-dark(#fff, #1a1a1a);
+  outline: 2px solid light-dark(#1a1a1a, #e8e8e8);
   outline-offset: 2px;
-}
-
-@media (prefers-color-scheme: dark) {
-  .mapBtnSelected {
-    background: #e8e8e8;
-    color: #1a1a1a;
-    outline-color: #e8e8e8;
-  }
 }
