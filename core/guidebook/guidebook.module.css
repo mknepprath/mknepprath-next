@@ -263,7 +263,8 @@
 
 .yes,
 .no,
-.partial {
+.partial,
+.under {
   font-family: var(--gb-mono);
   font-size: 11px;
   white-space: nowrap;
@@ -276,6 +277,11 @@
 }
 .partial {
   color: var(--color-selection);
+}
+/* Deliberately not dimmed: a row that reports failing contrast shouldn't be
+   the hardest thing on the page to read. */
+.under {
+  color: var(--color-text);
 }
 
 .selectionDemo::selection {
@@ -291,4 +297,13 @@
    cell itself, whose border belongs to the page. */
 .cell {
   display: inline-flex;
+}
+
+/* Off-screen host for the contrast probes. Not display:none, which would stop
+   the probe resolving a used color at all. */
+.probeHost {
+  height: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 0;
 }

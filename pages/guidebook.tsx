@@ -7,6 +7,7 @@ import Nav from "@core/nav";
 import Page from "@core/page";
 import ThemeToggle from "@core/theme-toggle";
 
+import ContrastTable, { type Pair } from "@core/guidebook/contrast-table";
 import Specimen from "@core/guidebook/specimen";
 import TokenTable, { type Token } from "@core/guidebook/token-table";
 
@@ -42,6 +43,23 @@ const TYPE_TOKENS: Token[] = [
   { name: "--text-caption", usage: "Datelines and meta" },
   { name: "--text-body", usage: "Body copy, set on <body>" },
   { name: "--text-title", usage: "h1" },
+];
+
+const MOTION_TOKENS: Token[] = [
+  { name: "--motion-fast", usage: "Color changes: links, footer, lightbox chrome" },
+  { name: "--motion-base", usage: "The default: lifts, rotates, card fades" },
+  { name: "--motion-slow", usage: "Theme change on <body>, activity card fade" },
+];
+
+/**
+ * The text pairs the palette produces. Measured in the browser, not listed
+ * with a verdict typed in: see core/guidebook/contrast-table.tsx.
+ */
+const CONTRAST_PAIRS: Pair[] = [
+  { what: "Body text", fg: "--color-text", bg: "--color-bg" },
+  { what: "Links", fg: "--color-accent", bg: "--color-bg" },
+  { what: "Hovered links", fg: "--color-accent-hover", bg: "--color-bg" },
+  { what: "Selected text", fg: "--color-bg", bg: "--color-selection" },
 ];
 
 const LAYOUT_TOKENS: Token[] = [
@@ -96,11 +114,13 @@ const COVERAGE_STYLE = {
 const SECTIONS = [
   ["theming", "Theming"],
   ["color", "Color"],
+  ["contrast", "Contrast"],
   ["page-themes", "Page themes"],
   ["typography", "Typography"],
   ["layout", "Layout"],
   ["shape", "Shape"],
   ["spacing", "Spacing"],
+  ["motion", "Motion"],
   ["coverage", "Token coverage"],
   ["enforcement", "Enforcement"],
   ["nav", "Nav"],
@@ -219,6 +239,38 @@ export default function Guidebook(): React.JSX.Element {
           <p>
             <code>--color-accent-hover</code> is the one token that does not change
             between themes.
+          </p>
+        </section>
+
+        <section className={styles.section} id="contrast">
+          <h2>Contrast</h2>
+          <p>
+            Contrast is the one thing about a color pair that can be measured
+            instead of argued about, so it is. Each row applies both tokens to
+            a probe inside a pinned pane, reads the used colors back and runs
+            the WCAG formula over them. <code>scripts/lint-tokens.mjs</code>{" "}
+            runs the same formula over{" "}
+            <code>global.css</code> at build time.
+          </p>
+          <ContrastTable pairs={CONTRAST_PAIRS} />
+          <p>
+            Body text is comfortable &mdash; 12.6:1 light, 14.2:1 dark, and
+            every page palette clears 13:1. The accent is not. As link text on
+            white it measures about 2.2:1 where AA wants 4.5:1, and the hover
+            color is worse than the resting one, so a link gets{" "}
+            <em>less</em> readable under the cursor. In the dark both clear AA
+            comfortably, which is why this went unnoticed: the pair only fails
+            in one direction.
+          </p>
+          <p>
+            Fixing it means changing the green, which is a decision about how
+            the site looks and not one this page can make. What it can do is
+            stop the number drifting: the three pairs under AA are listed in
+            the lint script with the ratio they measured, and the build fails
+            if any of them gets worse. Separately,{" "}
+            <code>.blog-meta</code> in <code>global.css</code> sets a literal{" "}
+            <code>#aaa</code> that measures 2.3:1 on white; it is outside the
+            token rule, which only reads <code>core/</code>.
           </p>
         </section>
 
@@ -361,6 +413,33 @@ export default function Guidebook(): React.JSX.Element {
           </p>
         </section>
 
+        <section className={styles.section} id="motion">
+          <h2>Motion</h2>
+          <p>
+            Three durations, and they were counted rather than chosen: every
+            transition in <code>core/</code> was already written at 0.15s,
+            0.2s or 0.3s. The tokens hold durations only &mdash; easing stays
+            with the component, because a 2px lift and a cross-fade don&apos;t
+            want the same curve. The table prints what the browser holds,
+            which is why the leading zeros are missing: the CSS pipeline drops
+            them.
+          </p>
+          <TokenTable kind="scale" tokens={MOTION_TOKENS} />
+          <p>
+            Keyframe animations keep their own timings and are deliberately
+            not on this scale: a 4s phosphor pulse, a 1.8s cat peek and a 0.6s
+            cursor blink are properties of those animations, not steps in an
+            interaction vocabulary.
+          </p>
+          <p>
+            There is no shadow scale, and that is a measurement too: outside
+            the components that paint their own surfaces there is exactly one{" "}
+            <code>box-shadow</code> in <code>core/</code>, the inset hairline
+            on the swatches above. A scale with one adopter would be a
+            decoration on this page rather than a rule in the CSS.
+          </p>
+        </section>
+
         <section className={styles.section} id="coverage">
           <h2>Token coverage</h2>
           <p>
@@ -428,6 +507,22 @@ export default function Guidebook(): React.JSX.Element {
               in <code>npm run lint</code> and in its own GitHub Actions job,
               because the existing CI only runs Cypress after a deploy and
               would never have caught it.
+            </li>
+            <li>
+              The same script parses the palette out of{" "}
+              <code>global.css</code> and measures it. Every
+              text-on-background pair it declares &mdash; the default one and
+              the four page themes &mdash; has to clear WCAG AA, and the three
+              pairs that don&apos;t are listed with the ratio they measured,
+              so the build fails if one gets worse <em>or</em> if one reaches
+              AA and the entry is left behind. The formula lives in{" "}
+              <code>lib/contrast.mjs</code> and is the same code this
+              page&apos;s contrast table runs in the browser.
+            </li>
+            <li>
+              A <code>transition</code> under <code>core/</code> may not write
+              a duration out. There are three, they are named, and a fourth
+              one fails the build.
             </li>
           </ul>
         </section>
@@ -534,10 +629,18 @@ export default function Guidebook(): React.JSX.Element {
         <section className={styles.section} id="gaps">
           <h2>Known gaps</h2>
           <p>
-            What this page documents but the system doesn&apos;t do. Five
-            entries used to live here; these are what survived closing them.
+            What this page documents but the system doesn&apos;t do. The list
+            started at five, was rewritten once, and is down to three.
           </p>
           <ul className={styles.notes}>
+            <li>
+              <strong>Links fail AA in light mode.</strong> Measured above:
+              about 2.2:1 for <code>--color-accent</code> on{" "}
+              <code>--color-bg</code>, and 1.8:1 hovered. This is the one gap
+              with a number attached and no fix in it, because the fix is a
+              new green and that is a design decision rather than a
+              correctness one. It is pinned against regression, not closed.
+            </li>
             <li>
               <strong>The four fixed pages.</strong> Photography, the grid
               home, video and films pin <code>--color-text</code> and{" "}
@@ -551,34 +654,13 @@ export default function Guidebook(): React.JSX.Element {
             </li>
             <li>
               <strong>The scales are defined but not fully adopted.</strong>{" "}
-              Spacing, radius and type now exist as tokens and the shared
+              Spacing, radius, type and motion exist as tokens and the shared
               chrome uses them, but the decorative pages &mdash;{" "}
               <code>index</code>, <code>who-goes-there</code>,{" "}
               <code>chess</code>, some 3,100 lines between them &mdash; still
-              set their own numbers. Nothing enforces the scale outside{" "}
-              <code>core/</code>, and converting page art to a six-step grid
-              would flatten it, so this one may be correct as it stands.
-            </li>
-            <li>
-              <strong>No shadow or motion tokens.</strong> Shadows are written
-              inline wherever a card needs one, and transitions are each
-              component&apos;s own <code>0.2s</code>. Both recur often enough
-              to be a scale; neither is one.
-            </li>
-            <li>
-              <strong>Nothing checks contrast.</strong> Every color pair here
-              is a judgement call, including the ones this page just moved into{" "}
-              <code>light-dark()</code>. A contrast assertion over the token
-              table would turn that into a measurement.
-            </li>
-            <li>
-              <strong>Dead code the conversion turned up.</strong>{" "}
-              <code>core/blog-nav.tsx</code> returns <code>null</code> before
-              its real markup, so the component renders nothing;{" "}
-              <code>.articleTitle</code> and <code>.articleRule</code> in{" "}
-              <code>blog-page.module.css</code> match no element; and{" "}
-              <code>.robotCard</code> carried a dark override that set the
-              border to the color it already had.
+              set their own numbers, and the lint script only reads{" "}
+              <code>core/</code>. Converting page art to a six-step grid would
+              flatten it, so this one may be correct as it stands.
             </li>
           </ul>
         </section>

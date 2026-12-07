@@ -59,6 +59,34 @@ describe("Guidebook", () => {
     resolved("--space-2").should("equal", "8px");
     resolved("--radius-md").should("equal", "8px");
     resolved("--text-chrome").should("equal", "13px");
+    // The CSS pipeline drops the leading zero, so the page prints what the
+    // browser has (.2s) rather than what global.css says (0.2s).
+    resolved("--motion-base").should("match", /^0?\.2s$/);
+  });
+
+  // The contrast table measures the palette off probes, so an unmeasured cell
+  // means the probes never resolved and the page is reporting nothing. The
+  // body-text row is also the one pair the whole palette rests on.
+  it("should measure a contrast ratio for every pair", () => {
+    cy.get('[data-cy="contrast-table"] tbody tr').each(($row) => {
+      cy.wrap($row)
+        .find("td")
+        .not(":first")
+        .each(($cell) => {
+          expect($cell.text().trim()).to.match(/^\d+\.\d\d:1 (AA|under AA)$/);
+        });
+    });
+
+    cy.get('[data-cy="contrast-table"]')
+      .contains("td", "Body text")
+      .parents("tr")
+      .find("td")
+      .not(":first")
+      .each(($cell) => {
+        const ratio = parseFloat($cell.text());
+        expect(ratio).to.be.at.least(4.5);
+        expect($cell.text()).to.contain("AA");
+      });
   });
 
   it("should link every table-of-contents entry to a section on the page", () => {
