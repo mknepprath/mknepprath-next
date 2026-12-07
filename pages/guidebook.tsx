@@ -237,8 +237,11 @@ export default function Guidebook(): React.JSX.Element {
             card.
           </p>
           <p>
-            <code>--color-accent-hover</code> is the one token that does not change
-            between themes.
+            Both greens are darker in the light than the brand mint they came
+            from, because mint on white measures 2.2:1 and link text owes
+            4.5:1. Hover goes darker still rather than lighter, so a link
+            gains contrast under the cursor instead of losing it. The{" "}
+            <a href="#contrast">next section</a> has the numbers.
           </p>
         </section>
 
@@ -254,23 +257,31 @@ export default function Guidebook(): React.JSX.Element {
           </p>
           <ContrastTable pairs={CONTRAST_PAIRS} />
           <p>
-            Body text is comfortable &mdash; 12.6:1 light, 14.2:1 dark, and
-            every page palette clears 13:1. The accent is not. As link text on
-            white it measures about 2.2:1 where AA wants 4.5:1, and the hover
-            color is worse than the resting one, so a link gets{" "}
-            <em>less</em> readable under the cursor. In the dark both clear AA
-            comfortably, which is why this went unnoticed: the pair only fails
-            in one direction.
+            Body text was never the problem &mdash; 12.6:1 light, 14.2:1 dark,
+            and every page palette clears 13:1. The links were. The mint green
+            measured 2.2:1 on white against AA&apos;s 4.5:1, and the hover
+            color was worse than the resting one, so a link got{" "}
+            <em>less</em> readable under the cursor. In the dark both cleared
+            AA comfortably, which is why it went unnoticed: the pair only
+            failed in one direction.
           </p>
           <p>
-            Fixing it means changing the green, which is a decision about how
-            the site looks and not one this page can make. What it can do is
-            stop the number drifting: the three pairs under AA are listed in
-            the lint script with the ratio they measured, and the build fails
-            if any of them gets worse. Separately,{" "}
-            <code>.blog-meta</code> in <code>global.css</code> sets a literal{" "}
-            <code>#aaa</code> that measures 2.3:1 on white; it is outside the
-            token rule, which only reads <code>core/</code>.
+            The light branch is now a deeper green of the same hue, and hover
+            darkens rather than lightens. The mint survives where it was
+            always legible: in the dark, and on the three pages that pin a
+            near-black background, which keep it explicitly because no single
+            green clears AA on both white paper and a gallery wall. The lint
+            script checks all three text colors &mdash; body, link, link hover
+            &mdash; against every palette, so pinning a dark background
+            without a readable green now fails the build.
+          </p>
+          <p>
+            One pair is still under: selected text, at 2.9:1 light. It is
+            recorded in the script with the ratio it measures, so it can only
+            improve. Separately, <code>.blog-meta</code> in{" "}
+            <code>global.css</code> sets a literal <code>#aaa</code> that
+            measures 2.3:1 on white; it is outside the token rule, which only
+            reads <code>core/</code>.
           </p>
         </section>
 
@@ -299,7 +310,11 @@ export default function Guidebook(): React.JSX.Element {
             ))}
           </div>
           <p>
-            These are the only values on the page that are transcribed rather
+            Photography, video and films pin <code>--color-accent</code> and{" "}
+            <code>--color-accent-hover</code> alongside the text and
+            background, because the light branch of the green is a deep one
+            meant for white paper and would vanish on a wall. These are the
+            only values on the page that are transcribed rather
             than measured. The rules are written as{" "}
             <code>html:has([data-page=&quot;…&quot;])</code>, so they can only
             ever apply to the whole document and cannot be scoped to a sample
@@ -511,9 +526,10 @@ export default function Guidebook(): React.JSX.Element {
             <li>
               The same script parses the palette out of{" "}
               <code>global.css</code> and measures it. Every
-              text-on-background pair it declares &mdash; the default one and
-              the four page themes &mdash; has to clear WCAG AA, and the three
-              pairs that don&apos;t are listed with the ratio they measured,
+              text-on-background pair it declares has to clear WCAG AA
+              &mdash; three text colors (body, link, link hover) across five
+              palettes &mdash; and the one pair that doesn&apos;t is listed
+              with the ratio it measured,
               so the build fails if one gets worse <em>or</em> if one reaches
               AA and the entry is left behind. The formula lives in{" "}
               <code>lib/contrast.mjs</code> and is the same code this
@@ -630,16 +646,16 @@ export default function Guidebook(): React.JSX.Element {
           <h2>Known gaps</h2>
           <p>
             What this page documents but the system doesn&apos;t do. The list
-            started at five, was rewritten once, and is down to three.
+            started at five, has been rewritten twice, and is down to three.
           </p>
           <ul className={styles.notes}>
             <li>
-              <strong>Links fail AA in light mode.</strong> Measured above:
-              about 2.2:1 for <code>--color-accent</code> on{" "}
-              <code>--color-bg</code>, and 1.8:1 hovered. This is the one gap
-              with a number attached and no fix in it, because the fix is a
-              new green and that is a design decision rather than a
-              correctness one. It is pinned against regression, not closed.
+              <strong>Selected text is 2.9:1 in the light.</strong> The last
+              pair under AA, and the smallest: a selection highlight is
+              transient and the reader put it there. Fixing it means darkening{" "}
+              <code>--color-selection</code> or dropping white out of it, both
+              of which change how selection looks everywhere. Pinned against
+              regression, not closed.
             </li>
             <li>
               <strong>The four fixed pages.</strong> Photography, the grid
