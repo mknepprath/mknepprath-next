@@ -3,7 +3,7 @@ import Footer from "@core/footer";
 import Head from "@core/head";
 import Nav from "@core/nav";
 import posts from "@data/posts";
-import Image from "next/image";
+import Image from "@core/img";
 import Link from "next/link";
 import useSWR from "swr";
 import { fetcher } from "@lib/fetcher";

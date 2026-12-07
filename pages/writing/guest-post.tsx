@@ -2,7 +2,7 @@ import A from "@core/a";
 import BlogPage from "@core/blog-page";
 import fetch from "isomorphic-unfetch";
 import Markov from "markov-strings";
-import Image from "next/image";
+import Image from "@core/img";
 import { Fragment, useEffect, startTransition, useState } from "react";
 import useSWR from "swr";
 
