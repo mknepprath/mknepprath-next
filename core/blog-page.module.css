@@ -34,28 +34,6 @@
   height: auto;
 }
 
-/* Title */
-.articleTitle {
-  font-family: Charter, Georgia, serif !important;
-  font-size: 36px;
-  line-height: 1.15;
-  color: light-dark(#2a2218, #e8e0d0);
-  margin: 0 0 6px;
-}
-@media (min-width: 632px) {
-  .articleTitle {
-    font-size: 44px;
-  }
-}
-
-/* Rule under title */
-.articleRule {
-  width: 80px;
-  height: 1.5px;
-  background: light-dark(#c0b8a8, #4a4438);
-  margin: 16px 0 24px;
-}
-
 /* Article body typography */
 .articleBody h1 {
   font-family: Charter, Georgia, serif !important;

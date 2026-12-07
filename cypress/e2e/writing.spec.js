@@ -43,4 +43,42 @@ describe('Writing', () => {
       win.document.documentElement.removeAttribute('data-theme')
     })
   })
+
+  // A post page renders nothing for prev/next; the only way between posts is
+  // the arrow keys, and the component that binds them renders null, so
+  // nothing on the page would reveal it had stopped working.
+  it('should move between posts with the arrow keys', () => {
+    cy.visit('/writing')
+
+    // The binding lives in an effect, so a key pressed before the post page
+    // hydrates is dropped. Press again until it lands rather than guessing at
+    // a wait; a reader holding the key down does the same thing.
+    const press = (key, target, attempts = 20) => {
+      cy.window().then((win) => {
+        win.document.body.dispatchEvent(
+          new win.KeyboardEvent('keydown', { key, bubbles: true })
+        )
+      })
+      cy.location('pathname').then((pathname) => {
+        if (pathname !== target) {
+          if (attempts === 0) throw new Error(`${key} never reached ${target}`)
+          cy.wait(100)
+          press(key, target, attempts - 1)
+        }
+      })
+    }
+
+    cy.get('a[href^="/writing/"]')
+      .then(($links) => [...$links].map((link) => link.getAttribute('href')))
+      .then(([newest, older]) => {
+        cy.visit(newest)
+
+        // Right goes back in time: the list is newest first.
+        press('ArrowRight', older)
+        cy.location('pathname').should('equal', older)
+
+        press('ArrowLeft', newest)
+        cy.location('pathname').should('equal', newest)
+      })
+  })
 })

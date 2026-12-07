@@ -1,7 +1,7 @@
-import BlogNav from "@core/blog-nav";
 import Footer from "@core/footer";
 import Head from "@core/head";
 import Nav from "@core/nav";
+import PostShortcuts from "@core/post-shortcuts";
 import ReadingProgress from "@core/reading-progress";
 import TwitterMetrics from "@core/twitter-metrics";
 import classnames from "classnames";
@@ -62,7 +62,7 @@ export default function BlogPage({
         ) : null}
       </article>
 
-      <BlogNav />
+      <PostShortcuts />
       <Footer />
     </div>
   );
