@@ -10,9 +10,15 @@
  *
  * So every stylesheet under core/ is checked, and the exceptions are listed
  * here one by one with the reason. A new component is enforced by default.
+ *
+ * It also measures the palette. Every text-on-background pair global.css
+ * declares has to clear WCAG AA, and the pairs that don't are listed with the
+ * ratio they measured when they were written, so they can only improve.
  */
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
+
+import { contrastRatio } from "../lib/contrast.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 
@@ -41,6 +47,10 @@ const RETIRED_TOKENS = [
 
 const COLOR = /#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?)\(/;
 
+// Only transitions. Keyframe animations keep their own durations: a 4s
+// phosphor pulse and a 1.8s cat peek aren't steps on an interaction scale.
+const RAW_DURATION = /\b\d*\.?\d+m?s\b/;
+
 function walk(dir) {
   const out = [];
   for (const name of readdirSync(dir)) {
@@ -64,6 +74,11 @@ for (const path of walk(join(ROOT, "core"))) {
       if (!exempt && COLOR.test(code)) {
         problems.push(
           `${where}  color literal in a shared component — read a token from css/global.css instead\n    ${line.trim()}`,
+        );
+      }
+      if (code.includes("transition:") && RAW_DURATION.test(code)) {
+        problems.push(
+          `${where}  duration written out in a transition — use --motion-fast, --motion-base or --motion-slow\n    ${line.trim()}`,
         );
       }
       for (const token of RETIRED_TOKENS) {
@@ -90,6 +105,147 @@ if (unused.length) {
   );
 }
 
+/* ───────────────────────── contrast ───────────────────────── */
+
+const AA = 4.5; // WCAG AA, body text.
+
+// Not AA today. Each records what it measured when it was written: a pair that
+// gets worse fails, and one that reaches AA has to come off the list.
+const CONTRAST_DEBT = [
+  {
+    what: "--color-accent as link text, light",
+    fg: "--color-accent",
+    bg: "--color-bg",
+    theme: "light",
+    ratio: 2.22,
+  },
+  {
+    what: "--color-accent-hover as link text, light",
+    fg: "--color-accent-hover",
+    bg: "--color-bg",
+    theme: "light",
+    ratio: 1.83,
+  },
+  {
+    what: "selected text, light",
+    fg: "--color-bg",
+    bg: "--color-selection",
+    theme: "light",
+    ratio: 2.92,
+  },
+];
+
+const globalCss = readFileSync(join(ROOT, "css/global.css"), "utf8");
+
+/** Top-level rules, descending into @media so its rules are read too. */
+function* rules(css) {
+  let start = 0;
+  for (let i = 0; i < css.length; i++) {
+    if (css[i] === "}") start = i + 1;
+    if (css[i] !== "{") continue;
+
+    let depth = 0;
+    let j = i;
+    for (; j < css.length; j++) {
+      if (css[j] === "{") depth++;
+      else if (css[j] === "}" && --depth === 0) break;
+    }
+    // Comments sit between rules, so they land in front of the selector.
+    const selector = css
+      .slice(start, i)
+      .replace(/\/\*[\s\S]*?\*\//g, "")
+      .trim();
+    const body = css.slice(i + 1, j);
+    if (selector.startsWith("@")) yield* rules(body);
+    else yield { selector, body };
+    i = j;
+    start = j + 1;
+  }
+}
+
+function declarations(body) {
+  const out = {};
+  for (const [, prop, value] of body.matchAll(/(--[\w-]+|[a-z-]+)\s*:\s*([^;]+);/g)) {
+    out[prop] = value.replace("!important", "").trim();
+  }
+  return out;
+}
+
+/** `light-dark(a, b)` → both branches; anything else → the same value twice. */
+function branches(value) {
+  const pair = /^light-dark\(\s*(.+?)\s*,\s*(.+?)\s*\)$/.exec(value);
+  return pair ? { light: pair[1], dark: pair[2] } : { light: value, dark: value };
+}
+
+const palettes = [];
+let blogBackground;
+
+for (const { selector, body } of rules(globalCss)) {
+  const decls = declarations(body);
+  if (decls["--color-text"] && decls["--color-bg"]) {
+    palettes.push({
+      where: selector.split("\n")[0].replace(/,$/, ""),
+      text: branches(decls["--color-text"]),
+      bg: branches(decls["--color-bg"]),
+      decls,
+    });
+  }
+  // The newsprint pages set a background without re-declaring --color-bg, so
+  // their text pair is the default text on that background.
+  if (selector.startsWith('html:has([data-page="blog"])') && decls["background-color"]) {
+    blogBackground = branches(decls["background-color"]);
+  }
+}
+
+const base = palettes[0];
+if (!base) {
+  problems.push("css/global.css  no block declares both --color-text and --color-bg");
+} else if (blogBackground) {
+  palettes.push({
+    where: '[data-page="blog"] (default text)',
+    text: base.text,
+    bg: blogBackground,
+  });
+}
+
+// The default palette, which is the first block to declare the pair. Reading
+// the whole file instead would pick up a later per-page override.
+const tokens = base?.decls ?? {};
+
+for (const { where, text, bg } of palettes) {
+  // A pinned palette is the same color in both themes; measuring it twice
+  // would just print the same number.
+  const themes = text.light === text.dark && bg.light === bg.dark ? ["light"] : ["light", "dark"];
+  for (const theme of themes) {
+    const ratio = contrastRatio(text[theme], bg[theme]);
+    if (ratio === null) {
+      problems.push(
+        `css/global.css  can't measure contrast for ${where} (${theme}): ${text[theme]} on ${bg[theme]}`,
+      );
+    } else if (ratio < AA) {
+      problems.push(
+        `css/global.css  ${where} (${theme}) is ${ratio.toFixed(2)}:1, under WCAG AA's ${AA}:1\n    ${text[theme]} on ${bg[theme]}`,
+      );
+    }
+  }
+}
+
+for (const { what, fg, bg, theme, ratio: recorded } of CONTRAST_DEBT) {
+  const pair = [fg, bg].map((name) => branches(tokens[name] ?? "")[theme]);
+  const ratio = contrastRatio(pair[0], pair[1]);
+  if (ratio === null) {
+    problems.push(`scripts/lint-tokens.mjs  can't measure ${what}; is ${fg} still a color token?`);
+  } else if (ratio < recorded - 0.01) {
+    problems.push(
+      `css/global.css  ${what} fell from ${recorded}:1 to ${ratio.toFixed(2)}:1`,
+    );
+  } else if (ratio >= AA) {
+    problems.push(
+      `scripts/lint-tokens.mjs  ${what} now measures ${ratio.toFixed(2)}:1 and clears AA, so remove it from CONTRAST_DEBT`,
+    );
+  }
+}
+
 if (problems.length) {
   console.error(`\n${problems.length} token problem(s):\n`);
   for (const p of problems) console.error(`  ${p}\n`);
@@ -97,5 +253,6 @@ if (problems.length) {
 }
 
 console.log(
-  `tokens ok — ${Object.keys(PAINTS_ITS_OWN_SURFACE).length} documented exceptions`,
+  `tokens ok — ${Object.keys(PAINTS_ITS_OWN_SURFACE).length} documented exceptions, ` +
+    `${palettes.length} palettes clear AA, ${CONTRAST_DEBT.length} pairs under it and holding`,
 );
