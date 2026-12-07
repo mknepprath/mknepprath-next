@@ -1,5 +1,5 @@
 import ActivityCard from "@core/activity-card";
-import Image from "next/image";
+import Image from "@core/img";
 import { formatUTC } from "@lib/date";
 
 import styles from "./post.module.css";

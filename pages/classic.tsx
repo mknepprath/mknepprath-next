@@ -11,7 +11,7 @@ import { parseISO } from "date-fns";
 import { fetcher } from "@lib/fetcher";
 import fetch from "isomorphic-unfetch";
 import { GetStaticProps } from "next";
-import Image from "next/image";
+import Image from "@core/img";
 import Link from "next/link";
 import useSWR from "swr";
 import { formatUTC } from "@lib/date";

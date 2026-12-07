@@ -1,5 +1,5 @@
 import { useCallback, useEffect } from "react";
-import Image from "next/image";
+import Image from "@core/img";
 import { Photo } from "@lib/photography";
 import { formatUTC } from "@lib/date";
 

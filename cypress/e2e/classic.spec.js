@@ -22,6 +22,24 @@ describe("Classic home", () => {
     });
   });
 
+  // Feed images are a long tail of one-off source images, and Vercel bills
+  // image optimization per transformation. Once the allowance runs out
+  // /_next/image answers 402 and the picture just goes missing, so remote
+  // images have to reach the browser without passing through it.
+  it("should load remote images without the optimizer", () => {
+    cy.get("img").should("have.length.greaterThan", 3);
+    cy.get("img").should(($imgs) => {
+      const optimizedRemote = [...$imgs]
+        .map((img) => img.getAttribute("src") || "")
+        .filter(
+          (src) =>
+            src.startsWith("/_next/image") &&
+            /url=https?%3A/i.test(src),
+        );
+      expect(optimizedRemote, "remote images sent to /_next/image").to.be.empty;
+    });
+  });
+
   it("should render Illustrations section", () => {
     // Illustrations depend on Dribbble API — may not load on preview deploys
     cy.get("body").then(($body) => {

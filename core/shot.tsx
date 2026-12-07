@@ -1,5 +1,5 @@
 import React, { useRef, useCallback } from "react";
-import Image from "next/image";
+import Image from "@core/img";
 import styles from "./shot.module.css";
 
 interface Props {

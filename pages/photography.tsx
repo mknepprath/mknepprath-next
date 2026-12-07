@@ -4,7 +4,7 @@ import Head from "@core/head";
 import Lightbox from "@core/lightbox";
 import Nav from "@core/nav";
 import { Photo } from "@lib/photography";
-import Image from "next/image";
+import Image from "@core/img";
 import useSWR from "swr";
 import { formatUTC } from "@lib/date";
 

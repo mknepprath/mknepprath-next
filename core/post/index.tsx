@@ -1,5 +1,5 @@
 import ActivityCard from "@core/activity-card";
-import Image from "next/image";
+import Image from "@core/img";
 import Link from "next/link";
 
 import BookPost from "./BookPost";
