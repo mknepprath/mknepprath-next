@@ -185,7 +185,11 @@ export default function Films(): React.ReactNode {
                 {item.reviewText}
               </p>
             )}
-            <div className={styles.ticketDate} style={{ color: colors.accent }}>
+            <div
+              className={styles.ticketDate}
+              data-cy="ticket-date"
+              style={{ color: colors.accent }}
+            >
               {formatUTC(film.published_at, "MMM d, yyyy")}
             </div>
           </div>
