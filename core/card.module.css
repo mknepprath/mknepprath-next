@@ -17,14 +17,14 @@
   max-width: 44px;
   object-fit: cover;
   margin-right: var(--card-spacing);
-  transition: rotate 0.2s, transform 0.2s;
+  transition: rotate var(--motion-base), transform var(--motion-base);
 }
 
 .card .arrow {
   display: inline-block;
   opacity: 0;
   transform: translate(-8px, 0px);
-  transition: opacity 0.2s, transform 0.2s;
+  transition: opacity var(--motion-base), transform var(--motion-base);
 }
 
 .card h3 {

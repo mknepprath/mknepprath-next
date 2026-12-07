@@ -38,7 +38,7 @@
   z-index: 1001;
   line-height: 1;
   padding: 4px 8px;
-  transition: color 0.15s;
+  transition: color var(--motion-fast);
 }
 .close:hover {
   color: #fff;
@@ -78,7 +78,7 @@
   padding: 8px 14px;
   border-radius: 4px;
   line-height: 1;
-  transition: background 0.15s, color 0.15s;
+  transition: background var(--motion-fast), color var(--motion-fast);
   z-index: 1001;
 }
 .navBtn:hover {

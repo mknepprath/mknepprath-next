@@ -23,6 +23,13 @@
   --text-caption: 0.8em;
   --text-body: 1.2em;
   --text-title: 2em;
+
+  /* Motion, durations only: easing is per-component, because a lift and a
+     fade don't want the same curve. These are the three durations the
+     transitions in core/ already used, nothing new. */
+  --motion-fast: 0.15s;
+  --motion-base: 0.2s;
+  --motion-slow: 0.3s;
 }
 
 /* The palette, written once.
@@ -81,7 +88,7 @@ body {
   line-height: 1.6em;
   margin: 0;
   overflow-x: hidden;
-  transition: background-color 0.3s, color 0.3s;
+  transition: background-color var(--motion-slow), color var(--motion-slow);
 }
 
 /* Four pages pin --color-text and --color-bg outright rather than taking a

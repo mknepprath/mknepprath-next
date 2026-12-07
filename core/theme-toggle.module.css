@@ -6,7 +6,7 @@
   font-size: var(--text-chrome);
   font-weight: bold;
   padding: 0 var(--space-2);
-  transition: color 0.2s, transform 0.2s;
+  transition: color var(--motion-base), transform var(--motion-base);
 }
 
 .toggle:hover {

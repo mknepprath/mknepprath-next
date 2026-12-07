@@ -26,7 +26,7 @@
   pointer-events: none;
   opacity: 0;
   border-radius: inherit;
-  transition: opacity 0.3s ease;
+  transition: opacity var(--motion-slow) ease;
   mix-blend-mode: overlay;
 
   background: radial-gradient(
@@ -50,7 +50,7 @@
   pointer-events: none;
   opacity: 0;
   border-radius: inherit;
-  transition: opacity 0.3s ease;
+  transition: opacity var(--motion-slow) ease;
   mix-blend-mode: color-dodge;
 
   background-image:
@@ -112,7 +112,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.12),
     0px 6px 16px rgba(0, 0, 0, 0.07);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .ticket:hover {
   box-shadow:
@@ -242,7 +242,7 @@
     0px 2px 4px light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.2)),
     0px 4px 12px light-dark(rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.12));
 
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .runSticker:hover {
   transform: translateY(-2px);
@@ -432,7 +432,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.1),
     0px 6px 16px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .receipt:hover {
   box-shadow:
@@ -498,7 +498,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.12),
     0px 6px 16px rgba(0, 0, 0, 0.07);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .musicCard:hover {
   box-shadow:
@@ -571,7 +571,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.1),
     0px 6px 16px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .polaroid:hover {
   box-shadow:
@@ -635,7 +635,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.1),
     0px 6px 16px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .catalogCard:hover {
   box-shadow:
@@ -738,7 +738,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.1),
     0px 6px 16px rgba(0, 0, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .clipping:hover {
   box-shadow:
@@ -816,7 +816,7 @@
     0px 1px 2px rgba(0, 0, 0, 0.06),
     2px 4px 6px rgba(0, 0, 0, 0.05),
     4px 8px 10px -2px rgba(0, 0, 0, 0.04);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .stickyNote:hover {
   box-shadow:
@@ -907,7 +907,7 @@
   box-shadow:
     0px 2px 6px rgba(0, 0, 0, 0.08),
     0px 6px 16px rgba(0, 0, 0, 0.04);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .chessCard:hover {
   box-shadow:
@@ -1061,7 +1061,7 @@
     0px 2px 6px rgba(0, 0, 0, 0.15),
     inset 0 0 40px rgba(0, 255, 0, 0.04),
     0 0 15px rgba(0, 255, 0, 0.06);
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition: transform var(--motion-base), box-shadow var(--motion-base);
 }
 .robotCard:hover {
   transform: translateY(-2px);
@@ -1176,7 +1176,7 @@
     inset 0 0 0 1px light-dark(rgba(120, 135, 150, 0.28), rgba(0, 0, 0, 0.5)),
     0px 2px 6px light-dark(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.4)),
     0px 10px 24px light-dark(rgba(0, 0, 0, 0.09), rgba(0, 0, 0, 0.3));
-  transition: box-shadow 0.2s;
+  transition: box-shadow var(--motion-base);
 }
 .slab:hover {
   box-shadow:

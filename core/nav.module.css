@@ -11,7 +11,7 @@
 }
 .nav li {
   display: flex;
-  transition: transform 0.2s;
+  transition: transform var(--motion-base);
 }
 .nav li:hover {
   transform: translate(0, -2px);
@@ -43,7 +43,7 @@
 
 .siteLogo > div {
   height: 32px;
-  transition: rotate 0.2s, transform 0.2s;
+  transition: rotate var(--motion-base), transform var(--motion-base);
 }
 
 .siteLogo:hover > div {
