@@ -77,16 +77,19 @@ describe("Guidebook", () => {
         });
     });
 
-    cy.get('[data-cy="contrast-table"]')
-      .contains("td", "Body text")
-      .parents("tr")
-      .find("td")
-      .not(":first")
-      .each(($cell) => {
-        const ratio = parseFloat($cell.text());
-        expect(ratio).to.be.at.least(4.5);
-        expect($cell.text()).to.contain("AA");
-      });
+    // Body text and both link colors owe AA in both themes. Selected text is
+    // the one pair still under it, recorded as such in the lint script.
+    ["Body text", "Links", "Hovered links"].forEach((pair) => {
+      cy.get('[data-cy="contrast-table"]')
+        .contains("td", pair)
+        .parents("tr")
+        .find("td")
+        .not(":first")
+        .each(($cell) => {
+          expect(parseFloat($cell.text()), pair).to.be.at.least(4.5);
+          expect($cell.text()).to.not.contain("under AA");
+        });
+    });
   });
 
   it("should link every table-of-contents entry to a section on the page", () => {

@@ -44,8 +44,13 @@
   --color-text: light-dark(#333333, #e8e8e8);
   --color-border: light-dark(#eceff1, #2a2a2a);
   --color-bg: light-dark(#ffffff, #1a1a1a);
-  --color-accent-hover: #6cd48f;
-  --color-accent: light-dark(#62bf9b, #6ec9a5);
+  /* The green is darker in the light than it looks like it should be: the
+     mint reads fine on a dark page but only manages 2.2:1 on white, and link
+     text has to clear 4.5:1. Hover goes darker still, which is the way round
+     it should have been all along — it used to go lighter, so a link got
+     harder to read under the cursor. */
+  --color-accent-hover: light-dark(#1e6736, #6cd48f);
+  --color-accent: light-dark(#2f7459, #6ec9a5);
   --color-selection: light-dark(#b984c8, #c49bd3);
 }
 
@@ -101,6 +106,10 @@ html:has([data-page="photography"]) {
   --color-text: #e0dcd6;
   --color-bg: #141210;
   --color-border: #242220;
+  /* The light branch of the accent is a deep green meant for white paper; on
+     this wall it would disappear, so the page keeps the bright one. */
+  --color-accent: #6ec9a5;
+  --color-accent-hover: #6cd48f;
 }
 html:has([data-page="photography"]),
 html:has([data-page="photography"]) body {
@@ -121,6 +130,10 @@ html:has([data-page="video"]) {
   --color-text: #e0dcd6;
   --color-bg: #111110;
   --color-border: #222220;
+  /* The light branch of the accent is a deep green meant for white paper; on
+     this wall it would disappear, so the page keeps the bright one. */
+  --color-accent: #6ec9a5;
+  --color-accent-hover: #6cd48f;
 }
 html:has([data-page="video"]),
 html:has([data-page="video"]) body {
@@ -143,6 +156,10 @@ html:has([data-page="films"]) {
   --color-text: #e0d6c8;
   --color-bg: #1a0f0f;
   --color-border: #2a1f1f;
+  /* The light branch of the accent is a deep green meant for white paper; on
+     this wall it would disappear, so the page keeps the bright one. */
+  --color-accent: #6ec9a5;
+  --color-accent-hover: #6cd48f;
 }
 
 /* Blog/writing pages — newsprint, which unlike the four above has a dark

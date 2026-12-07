@@ -113,20 +113,6 @@ const AA = 4.5; // WCAG AA, body text.
 // gets worse fails, and one that reaches AA has to come off the list.
 const CONTRAST_DEBT = [
   {
-    what: "--color-accent as link text, light",
-    fg: "--color-accent",
-    bg: "--color-bg",
-    theme: "light",
-    ratio: 2.22,
-  },
-  {
-    what: "--color-accent-hover as link text, light",
-    fg: "--color-accent-hover",
-    bg: "--color-bg",
-    theme: "light",
-    ratio: 1.83,
-  },
-  {
     what: "selected text, light",
     fg: "--color-bg",
     bg: "--color-selection",
@@ -165,7 +151,10 @@ function* rules(css) {
 
 function declarations(body) {
   const out = {};
-  for (const [, prop, value] of body.matchAll(/(--[\w-]+|[a-z-]+)\s*:\s*([^;]+);/g)) {
+  // Comments first: prose runs past the semicolon a declaration ends at, so a
+  // match that starts inside one swallows the declaration after it.
+  const code = body.replace(/\/\*[\s\S]*?\*\//g, "");
+  for (const [, prop, value] of code.matchAll(/(--[\w-]+|[a-z-]+)\s*:\s*([^;]+);/g)) {
     out[prop] = value.replace("!important", "").trim();
   }
   return out;
@@ -185,7 +174,6 @@ for (const { selector, body } of rules(globalCss)) {
   if (decls["--color-text"] && decls["--color-bg"]) {
     palettes.push({
       where: selector.split("\n")[0].replace(/,$/, ""),
-      text: branches(decls["--color-text"]),
       bg: branches(decls["--color-bg"]),
       decls,
     });
@@ -202,9 +190,9 @@ if (!base) {
   problems.push("css/global.css  no block declares both --color-text and --color-bg");
 } else if (blogBackground) {
   palettes.push({
-    where: '[data-page="blog"] (default text)',
-    text: base.text,
+    where: '[data-page="blog"]',
     bg: blogBackground,
+    decls: {},
   });
 }
 
@@ -212,20 +200,29 @@ if (!base) {
 // the whole file instead would pick up a later per-page override.
 const tokens = base?.decls ?? {};
 
-for (const { where, text, bg } of palettes) {
-  // A pinned palette is the same color in both themes; measuring it twice
-  // would just print the same number.
-  const themes = text.light === text.dark && bg.light === bg.dark ? ["light"] : ["light", "dark"];
-  for (const theme of themes) {
-    const ratio = contrastRatio(text[theme], bg[theme]);
-    if (ratio === null) {
-      problems.push(
-        `css/global.css  can't measure contrast for ${where} (${theme}): ${text[theme]} on ${bg[theme]}`,
-      );
-    } else if (ratio < AA) {
-      problems.push(
-        `css/global.css  ${where} (${theme}) is ${ratio.toFixed(2)}:1, under WCAG AA's ${AA}:1\n    ${text[theme]} on ${bg[theme]}`,
-      );
+// Body text and both link colors: all three are text on the page background,
+// so all three owe AA. A page theme that doesn't name one inherits it, which
+// is how pinning a dark background without a readable green gets caught.
+const TEXT_TOKENS = ["--color-text", "--color-accent", "--color-accent-hover"];
+
+for (const { where, bg, decls } of palettes) {
+  for (const token of TEXT_TOKENS) {
+    const fg = branches(decls[token] ?? base.decls[token] ?? "");
+    // A pinned value is the same in both themes; measuring it twice would
+    // just print the same number.
+    const themes =
+      fg.light === fg.dark && bg.light === bg.dark ? ["light"] : ["light", "dark"];
+    for (const theme of themes) {
+      const ratio = contrastRatio(fg[theme], bg[theme]);
+      if (ratio === null) {
+        problems.push(
+          `css/global.css  can't measure ${token} for ${where} (${theme}): ${fg[theme]} on ${bg[theme]}`,
+        );
+      } else if (ratio < AA) {
+        problems.push(
+          `css/global.css  ${token} on ${where} (${theme}) is ${ratio.toFixed(2)}:1, under WCAG AA's ${AA}:1\n    ${fg[theme]} on ${bg[theme]}`,
+        );
+      }
     }
   }
 }
@@ -254,5 +251,6 @@ if (problems.length) {
 
 console.log(
   `tokens ok — ${Object.keys(PAINTS_ITS_OWN_SURFACE).length} documented exceptions, ` +
-    `${palettes.length} palettes clear AA, ${CONTRAST_DEBT.length} pairs under it and holding`,
+    `${palettes.length} palettes clear AA on ${TEXT_TOKENS.length} text colors, ` +
+    `${CONTRAST_DEBT.length} pair under it and holding`,
 );
