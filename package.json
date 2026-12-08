@@ -93,6 +93,12 @@
     "minimatch": "^11.0.10",
     "@eslint/eslintrc": {
       "minimatch": "^3.1.5"
+    },
+    "chrome-remote-interface": {
+      "ws": "^7.5.14"
+    },
+    "engine.io-client": {
+      "ws": "^8.23.1"
     }
   }
 }
