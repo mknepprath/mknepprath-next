@@ -21,9 +21,9 @@ interface KeyProps {
 export const ProvenanceKey = ({ source }: Readonly<KeyProps>): React.ReactElement => (
   <aside className={styles.provenanceKey}>
     <p>
-      Adapted from {source}. Text is inked by origin: black is my words as written,{" "}
-      <Edited>sepia is my words reworked</Edited>, and{" "}
-      <Added>graphite was added in editing</Added>.
+      Adapted from {source}. Text fades with distance from the source: darkest is my words as{" "}
+      written, <Edited>lighter is my words reworked</Edited>, and{" "}
+      <Added>lightest was added in editing</Added>.
     </p>
   </aside>
 );

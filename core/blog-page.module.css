@@ -140,22 +140,20 @@
    PROVENANCE — a subtle heatmap of who wrote what.
    Opt-in: only posts containing a marked span get it,
    so older posts keep the regular body color.
-   Hue carries it, not just lightness, because three
-   lightnesses of one brown blur on the warm paper:
-   unmarked = my words verbatim (black ink),
-   data-src="edited" = my words reworked (sepia ink),
-   data-src="added" = text written in editing (graphite).
-   All three clear WCAG AA on the newsprint background.
+   One warm hue, three lightnesses spaced evenly in
+   CIELAB (L* 6/26/46 light, 95/77/60 dark), so the
+   steps read as a gradient: verbatim, edited, added.
+   The lightest step sits at the WCAG AA floor.
    ───────────────────────────────────────────────── */
 .articleBody:has([data-src]) p,
 .articleBody:has([data-src]) li {
-  color: light-dark(#16120c, #f6eedf);
+  color: light-dark(#1b1202, #fbefe1);
 }
 .articleBody [data-src="edited"] {
-  color: light-dark(#7a4a1e, #dcae7a);
+  color: light-dark(#453c32, #c8bcaf);
 }
 .articleBody [data-src="added"] {
-  color: light-dark(#56606c, #9fadbd);
+  color: light-dark(#766b60, #9a8f83);
 }
 .provenanceKey {
   margin-top: 48px;
