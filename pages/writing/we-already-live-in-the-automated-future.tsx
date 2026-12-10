@@ -25,8 +25,8 @@ export default function WeAlreadyLiveInTheAutomatedFuture(): ReactNode {
           The usual pitch is that automation is coming for the work, so
           we&apos;ll need something like universal basic income to live.
         </Added>{" "}
-        <Edited>In my opinion,</Edited> we already live in the world
-        you&apos;re describing, relative to, say, the 1800s. So much is
+        <Edited>In my opinion,</Edited> we already live in the world{" "}
+        <Edited>people are describing</Edited>, relative to, say, the 1800s. So much is
         automated away that we do actually have the luxury of educating our
         youth and having weekends.
       </p>
