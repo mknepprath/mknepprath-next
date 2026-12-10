@@ -27,8 +27,8 @@ export default function AdobesFigmaMoment(): ReactNode {
       </p>
       <p>
         <Added>
-          Meanwhile, Adobe&apos;s booth at NAB keeps getting smaller next to
-          DaVinci Resolve&apos;s.
+          A friend who goes to NAB says Adobe&apos;s booth keeps getting smaller
+          next to DaVinci Resolve&apos;s.
         </Added>{" "}
         And yet they won&apos;t take that as a wake-up call. They did have a
         shot with the Figma acquisition, but they would&apos;ve had to
