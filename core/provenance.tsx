@@ -35,7 +35,7 @@ interface KeyProps {
   source: React.ReactNode;
 }
 
-export const ProvenanceKey = ({ source }: Readonly<KeyProps>): React.ReactElement | null => {
+export const ProvenanceKey = ({ source }: Readonly<KeyProps>): React.ReactElement => {
   const [on, setOn] = useState(false);
 
   useEffect(() => {
@@ -49,13 +49,18 @@ export const ProvenanceKey = ({ source }: Readonly<KeyProps>): React.ReactElemen
     };
   }, []);
 
-  if (!on) return null;
   return (
     <aside className={styles.provenanceKey}>
       <p>
-        Adapted from {source}. Darkest is my words as written,{" "}
-        <Edited>lighter is my words reworked</Edited>, and{" "}
-        <Added>lightest was added in editing</Added>.
+        Adapted from {source}.
+        {on && (
+          <>
+            {" "}
+            Darkest is my words as written,{" "}
+            <Edited>lighter is my words reworked</Edited>, and{" "}
+            <Added>lightest was added in editing</Added>.
+          </>
+        )}
       </p>
     </aside>
   );
