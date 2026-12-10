@@ -48,7 +48,7 @@ export default function WhatSkillMeans(): ReactNode {
       <h2 id="the-knowledge-calculator">The Knowledge Calculator</h2>
       <p>
         <Added>
-          The same friend has started calling AI a &ldquo;knowledge
+          My brother has started calling AI a &ldquo;knowledge
           calculator,&rdquo; and asked whether it matters how much skill a human
           has once we have one.
         </Added>
