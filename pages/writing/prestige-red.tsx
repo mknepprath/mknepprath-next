@@ -92,8 +92,7 @@ export default function PrestigeRed(): ReactNode {
         secondary actions, which doesn&apos;t seem great.
       </p>
       <p>
-        <Edited>I&apos;ve</Edited> burned so many tokens on this, and it&apos;s
-        still not quite there. <Edited>But my son is</Edited> playing it, and
+        <Edited>My son is</Edited> playing it, and
         he&apos;s having an absolute BLAST.
       </p>
       <ProvenanceKey source="my messages, October 4–8, 2026" />
