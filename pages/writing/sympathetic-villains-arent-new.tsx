@@ -23,7 +23,10 @@ export default function SympatheticVillainsArentNew(): ReactNode {
       </header>
       <p>
         <Added>
-          A video has been going around arguing that modern villains are
+          <a href="https://youtu.be/HxkALr1HwCQ?is=9kIfAhqI0pRK2PTo">
+            A video has been going around
+          </a>{" "}
+          arguing that modern villains are
           broken: too sympathetic, too willing to switch sides, and a recent
           problem. I don&apos;t buy it, and its own examples work against it.
         </Added>
