@@ -24,12 +24,6 @@ const posts: PostListItem[] = [
     "title": "Digital-Only Made Us Renters"
   },
   {
-    "date": "2026-11-11",
-    "id": "we-already-live-in-the-automated-future",
-    "summary": "Relative to the 1800s, we already live in the world automation was supposed to deliver.",
-    "title": "We Already Live in the Automated Future"
-  },
-  {
     "date": "2026-11-10",
     "id": "adobes-figma-moment",
     "summary": "Adobe had a shot with the Figma acquisition. It would have meant rebuilding everything around Figma.",
