@@ -1,5 +1,5 @@
 import BlogPage from "@core/blog-page";
-import { Added, Edited, ProvenanceKey } from "@core/provenance";
+import { Added, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
