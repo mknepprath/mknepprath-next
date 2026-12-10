@@ -29,13 +29,13 @@ export default function IsItAChristmasMovie(): ReactNode {
         vibes-based. I think people typically talk about movies in the latter
         way, since genre classifications are so porous in general.
       </p>
-      <h2 id="the-case">The Case for <Added>Die Hard</Added></h2>
+      <h2 id="the-case">The Case for Die Hard</h2>
       <p>
-        <Edited>Even the skeptic</Edited> says &ldquo;all the Christmas
+        Even skeptics admit &ldquo;all the Christmas
         stuff,&rdquo; conceding that it&apos;s drenched in Christmas imagery.
         Aren&apos;t they all there for an office holiday party? That
         doesn&apos;t typically happen for other holidays. And the plot 100%
-        hinges on it, because he&apos;s banking on the spirit of the holidays
+        hinges on it, because McClane is banking on the spirit of the holidays
         backing up his plan. He shows up with a gift!
       </p>
       <h2 id="genres-stack">Genres Stack</h2>
