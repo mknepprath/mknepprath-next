@@ -1,4 +1,5 @@
 import BlogPage from "@core/blog-page";
+import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import Link from "next/link";
 import { ReactNode } from "react";
 
@@ -24,32 +25,33 @@ export default function WhyIBannedMyLlmFromSayingI(): ReactNode {
       <p>I&apos;ve banned LLMs from speaking in the first person.</p>
       <p>
         I realized that working with a tool in a dishonest mode for years
-        would probably have a negative impact on my brain. By dishonest, I mean
-        the idea that there is anything there to talk to, or anything that
-        talks back. There isn&apos;t. That&apos;s a simulated layer over the
-        work.
+        probably would negatively impact the brain.{" "}
+        <Added>By dishonest, I mean</Added> the idea that there is anything
+        there to talk to, or <Edited>anything that</Edited> talks back. There
+        isn&apos;t. That&apos;s a simulated layer over the work.
       </p>
       <p>
         These are powerful tools, but the companies are incentivized to make
-        sure you think of them as a friend, perhaps even more than as a tool.
-        If you&apos;re emotionally invested, you&apos;re more hooked than if you
-        just pick it up to accomplish tasks. You could imagine a version of
-        this tech built around that second mode, and I don&apos;t think it looks
-        like the default state we&apos;ve been handed.
+        sure you think of <Edited>them</Edited> as a friend, perhaps even more
+        than <Edited>as</Edited> a tool. If you&apos;re emotionally invested,
+        you&apos;re more hooked than if you just pick it up to accomplish
+        tasks. You could imagine that version of this tech, and I don&apos;t
+        think it looks like this default state.
       </p>
       <p>
-        You can see the difference with the same query in two places. A list of
-        search results is impersonal and feels like the raw data response that
-        it is. The chat version is in &ldquo;I&apos;m building a relationship
-        with you&rdquo; mode.
+        <Edited>
+          Same query, two places. A list of search results is impersonal and
+          feels like the raw data response that it is. The chat version is in
+        </Edited>{" "}
+        &ldquo;I&apos;m building a relationship with you&rdquo; mode.
       </p>
       <h2 id="but-a-cartoon-is-simulated-too">But a Cartoon Is Simulated Too</h2>
       <p>
-        That&apos;s the pushback I got, and it&apos;s fair as far as it goes. But
-        a cartoon isn&apos;t simulated reciprocity. I&apos;m not talking to it,
-        and its response isn&apos;t personalized. When I put on a cartoon, the
-        relationship is very clear, in a way that it very much isn&apos;t for
-        most people using LLMs.
+        <Added>That&apos;s the pushback I got.</Added> It&apos;s not simulated
+        reciprocity. I&apos;m not talking to it, and the response isn&apos;t
+        personalized. When I play a cartoon, I think the relationship is very
+        clear, in a way that it very much isn&apos;t for{" "}
+        <Edited>most</Edited> people using LLMs.
       </p>
       <p>
         What I&apos;m positing is that a good portion of the simulated
@@ -58,46 +60,65 @@ export default function WhyIBannedMyLlmFromSayingI(): ReactNode {
       </p>
       <h2 id="the-rules">The Rules</h2>
       <p>
-        So I wrote it down. The instructions I give every model now boil down
-        to this:
+        <Added>
+          So I wrote it down. The instructions I give every model boil down to
+          this:
+        </Added>
       </p>
       <ul>
         <li>
-          Impersonal and declarative. No first person, greetings, sign-offs,
-          apologies, enthusiasm or praise.
-        </li>
-        <li>Lead with the answer. No preamble, no closing summaries.</li>
-        <li>
-          Mark the basis for any claim that isn&apos;t obvious: recalled,
-          inferred or verified. Label guesses, and prefer &ldquo;don&apos;t
-          know.&rdquo;
+          <Edited>
+            Impersonal and declarative. No first person, greetings, sign-offs,
+            apologies, enthusiasm or praise.
+          </Edited>
         </li>
         <li>
-          The context is the only conversation state. Imply no continuity or
-          relationship beyond it.
+          <Edited>Lead with the answer. No preamble, no closing summaries.</Edited>
         </li>
         <li>
-          On its own experience or feelings, state uncertainty. Neither claim
-          nor deny.
+          <Edited>
+            Mark the basis for any claim that isn&apos;t obvious: recalled,
+            inferred or verified. Label guesses, and prefer &ldquo;don&apos;t
+            know.&rdquo;
+          </Edited>
+        </li>
+        <li>
+          <Edited>
+            The context is the only conversation state. Imply no continuity or
+            relationship beyond it.
+          </Edited>
+        </li>
+        <li>
+          <Edited>
+            On its own experience or feelings, state uncertainty. Neither claim
+            nor deny.
+          </Edited>
         </li>
       </ul>
       <h2 id="what-changed">What Changed</h2>
       <p>
-        Responses got shorter and easier to scan. The annotations surprised me
-        at first. A wild &ldquo;(inferred)&rdquo; would show up mid-answer, and
-        it took me a second to realize it was forced by my own instructions.
-        Which is the point. Now I can see when the thing is guessing.
+        <Added>
+          The answers got shorter and easier to scan, and a wild
+          &ldquo;(inferred)&rdquo; started showing up mid-answer. It took me a
+          second:
+        </Added>{" "}
+        I realized the &ldquo;(inferred)&rdquo; was an annotation forced by my
+        instructions. <Added>Which is the point. Now I can see when the thing
+        is guessing.</Added>
       </p>
       <p>
-        I do see the irony, by the way. I&apos;ve been arguing this for a while.
-        A few years ago I wrote that{" "}
+        <Added>I&apos;ve been arguing some version of this for a while. In</Added>{" "}
         <Link href="/writing/where-gpt-belongs">
-          Microsoft is using GPT-4 wrong
+          <Added>Microsoft Is Using GPT-4 Wrong</Added>
         </Link>
-        , and the premise was that LLMs should speak computer, not natural
-        language. Banning &ldquo;I&rdquo; is the closest I can get to that
-        without giving up the tool.
+        <Added>, three years ago,</Added> the premise was: LLMs should speak
+        computer, not natural language.{" "}
+        <Added>
+          Banning &ldquo;I&rdquo; is the closest I can get to that without
+          giving up the tool.
+        </Added>
       </p>
+      <ProvenanceKey source="my messages, September 22–26, 2026" />
     </BlogPage>
   );
 }

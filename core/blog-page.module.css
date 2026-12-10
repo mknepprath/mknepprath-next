@@ -135,3 +135,32 @@
     opacity: 0.3;
   }
 }
+
+/* ─────────────────────────────────────────────────
+   PROVENANCE — a subtle heatmap of who wrote what.
+   Opt-in: only posts containing a marked span get it,
+   so older posts keep the regular body color.
+   Unmarked text = my words verbatim (darkest),
+   data-src="edited" = my words reworked,
+   data-src="added" = connective text written in editing.
+   All three clear WCAG AA on the newsprint background.
+   ───────────────────────────────────────────────── */
+.articleBody:has([data-src]) p,
+.articleBody:has([data-src]) li {
+  color: light-dark(#1f1a12, #f0e8d8);
+}
+.articleBody [data-src="edited"] {
+  color: light-dark(#5a5044, #c0b8a8);
+}
+.articleBody [data-src="added"] {
+  color: light-dark(#6f665a, #a89f8f);
+}
+.provenanceKey {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid light-dark(#c0b8a8, #4a4438);
+  font-size: 0.8em;
+}
+.provenanceKey p {
+  margin: 0 0 6px;
+}
