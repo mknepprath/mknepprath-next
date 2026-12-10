@@ -22,7 +22,7 @@ export default function PrestigeRed(): ReactNode {
         <h1>{meta.title}</h1>
       </header>
       <p>
-        <Added>Brian and I got the itch to make our own Pokémon romhacks.</Added>{" "}
+        <Added>My brother Brian and I got the itch to make our own Pokémon romhacks.</Added>{" "}
         I&apos;m adding all the Z-A game mechanics to <Edited>mine</Edited>,
         like live on-map battling. <Edited>I&apos;m</Edited> calling it
         Prestige Red.
