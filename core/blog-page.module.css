@@ -138,21 +138,22 @@
 
 /* ─────────────────────────────────────────────────
    PROVENANCE — a subtle heatmap of who wrote what.
-   Opt-in: only posts containing a marked span get it,
-   so older posts keep the regular body color.
+   Private: only applies when <html data-provenance>
+   is set (see core/provenance.tsx), so readers see
+   the regular body color.
    One warm hue, three lightnesses spaced evenly in
    CIELAB (L* 6/26/46 light, 95/77/60 dark), so the
    steps read as a gradient: verbatim, edited, added.
    The lightest step sits at the WCAG AA floor.
    ───────────────────────────────────────────────── */
-.articleBody:has([data-src]) p,
-.articleBody:has([data-src]) li {
+:global(html[data-provenance]) .articleBody p,
+:global(html[data-provenance]) .articleBody li {
   color: light-dark(#1b1202, #fbefe1);
 }
-.articleBody [data-src="edited"] {
+:global(html[data-provenance]) .articleBody [data-src="edited"] {
   color: light-dark(#453c32, #c8bcaf);
 }
-.articleBody [data-src="added"] {
+:global(html[data-provenance]) .articleBody [data-src="added"] {
   color: light-dark(#766b60, #9a8f83);
 }
 .provenanceKey {
