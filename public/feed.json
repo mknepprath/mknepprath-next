@@ -22,15 +22,6 @@
       "date_published": "2026-12-10T15:00:00Z"
     },
     {
-      "id": "https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
-      "url": "https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
-      "title": "lily dex Dev Log: Requests from the Pokémon GO Group",
-      "content_html": "<header>\n        <h1>lily dex Dev Log: Requests from the Pokémon GO Group</h1>\n      </header>\n      <p>\n        <Added>\n          A few feature ideas have come out of the Pokémon GO group chat.\n        </Added>\n      </p>\n      <h2 id=\"player-level\">Player Level from XP</h2>\n      <p>\n        <Edited>It&apos;s</Edited> kind of hidden. I&apos;d have to capture the\n        player&apos;s level to math it out, which would be one more thing to\n        manually update&hellip; I could do that, though.\n      </p>\n      <h2 id=\"custom-backgrounds\">Custom Backgrounds</h2>\n      <p>\n        <Edited>We&apos;ve talked about</Edited> how custom backgrounds should\n        show up behind your profile.\n      </p>\n      <h2 id=\"one-per-player\">One-per-Player Pokémon</h2>\n      <p>\n        <Added>Someone asked if there&apos;s a way to search for them.</Added> \n        I don&apos;t think there&apos;s an official list, actually. Zarude\n        might be one.\n      </p>\n      <ProvenanceKey source=\"my messages, November 14 to December 4, 2026\" />",
-      "content_text": "Three feature ideas from the group chat that plays with lily dex. • https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
-      "summary": "Three feature ideas from the group chat that plays with lily dex.",
-      "date_published": "2026-12-04T15:00:00Z"
-    },
-    {
       "id": "https://mknepprath.com/writing/apple-music-replay-math",
       "url": "https://mknepprath.com/writing/apple-music-replay-math",
       "title": "Apple Music Replay Math Doesn't Check Out",

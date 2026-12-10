@@ -9,12 +9,6 @@ const posts: PostListItem[] = [
     "title": "What Skill Means"
   },
   {
-    "date": "2026-12-04",
-    "id": "lily-dex-requests-from-the-pokemon-go-group",
-    "summary": "Three feature ideas from the group chat that plays with lily dex.",
-    "title": "lily dex Dev Log: Requests from the Pokémon GO Group"
-  },
-  {
     "date": "2026-12-03",
     "id": "apple-music-replay-math",
     "summary": "Apple Music's year-end stats say I listen to over 12 hours of music a day.",

@@ -3,7 +3,7 @@ import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
-  published: true,
+  published: false,
   publishedAt: "2026-12-04",
   summary:
     "Three feature ideas from the group chat that plays with lily dex.",
