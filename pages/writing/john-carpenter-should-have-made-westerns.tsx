@@ -59,7 +59,7 @@ export default function JohnCarpenterWesterns(): ReactNode {
         it.&rdquo;
       </p>
       <p>
-        I really wonder if he kind of feels like a failure because of that.
+        I really wonder if he kind of feels like a failure because of that.{" "}
         <Edited>He</Edited> never was able to circle back around to what he
         loved, and really tried to force it in his final couple films in a way
         that didn&apos;t work for people. It may be the reason he finally gave
