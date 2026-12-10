@@ -47,7 +47,7 @@ export default function DriveMyCar(): ReactNode {
         <Added>The car is where it all happens.</Added> It is his dead wife
         he&apos;s talking to <Edited>on the tapes</Edited>. And it&apos;s not
         just a driver, it&apos;s like someone entering a sacred space where he
-        spends a lot of time. Later, he doesn&apos;t talk to the tape in that
+        spends a lot of time. <Edited>Later,</Edited> he doesn&apos;t talk to the tape in that
         part, because it&apos;s her, and he&apos;s still hurt.
       </p>
       <p>
