@@ -3,7 +3,7 @@ import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
-  published: true,
+  published: false,
   publishedAt: "2026-11-30",
   summary:
     "Acting is the one skill in film the people pushing AI video can't even simulate.",

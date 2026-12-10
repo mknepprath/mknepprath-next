@@ -18,16 +18,6 @@ const posts: PostListItem[] = [
     "title": "Sympathetic Villains Aren't New"
   },
   {
-    "date": "2026-11-30",
-    "id": "actors-have-the-skill-ai-cant-fake",
-    "summary": "Acting is the one skill in film the people pushing AI video can't even simulate.",
-    "tags": [
-      "ai",
-      "film"
-    ],
-    "title": "Actors Have the Skill AI Can't Fake"
-  },
-  {
     "date": "2026-11-21",
     "id": "digital-only-made-us-renters",
     "summary": "Going digital-only was an anti-consumer move from the beginning.",
