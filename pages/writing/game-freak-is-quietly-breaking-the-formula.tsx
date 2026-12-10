@@ -1,5 +1,5 @@
 import BlogPage from "@core/blog-page";
-import { Added, Edited, ProvenanceKey } from "@core/provenance";
+import { Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
@@ -54,10 +54,6 @@ export default function GameFreakFormula(): ReactNode {
         they made it much more passive. Tutorial stuff is still crap. They have
         entire cutscenes for things that should be just, like, &ldquo;push X to
         do Y now&rdquo; in the moment.
-      </p>
-      <p>
-        <Added>So when another game borrows from Legends: Arceus,</Added> why
-        copy Arceus when Z-A is right there? The mechanics are so much worse.
       </p>
       <ProvenanceKey source="my messages, October 2025 to October 2026" />
     </BlogPage>
