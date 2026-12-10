@@ -40,7 +40,7 @@ export default function WhyIBannedMyLlmFromSayingI(): ReactNode {
       </p>
       <p>
         <Edited>
-          Same query, two places. A list of search results is impersonal and
+          Search the same query in Google and in ChatGPT. A list of search results is impersonal and
           feels like the raw data response that it is. The chat version is in
         </Edited>{" "}
         &ldquo;I&apos;m building a relationship with you&rdquo; mode.
