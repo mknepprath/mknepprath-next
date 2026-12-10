@@ -3,7 +3,7 @@ import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
-  published: true,
+  published: false,
   publishedAt: "2026-12-03",
   summary: "Apple Music's year-end stats say I listen to over 12 hours of music a day.",
   title: "Apple Music Replay Math Doesn't Check Out",

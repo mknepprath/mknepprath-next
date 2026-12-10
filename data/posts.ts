@@ -10,12 +10,6 @@ const posts: PostListItem[] = [
   },
   {
     "date": "2026-12-03",
-    "id": "apple-music-replay-math",
-    "summary": "Apple Music's year-end stats say I listen to over 12 hours of music a day.",
-    "title": "Apple Music Replay Math Doesn't Check Out"
-  },
-  {
-    "date": "2026-12-03",
     "id": "sympathetic-villains-arent-new",
     "summary": "The complaint about modern villains is really a complaint about sequelitis.",
     "tags": [
