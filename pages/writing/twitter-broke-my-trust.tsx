@@ -1,5 +1,6 @@
 import BlogPage from "@core/blog-page";
 import { Added, Edited, ProvenanceKey } from "@core/provenance";
+import Link from "next/link";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
@@ -22,7 +23,7 @@ export default function TwitterBrokeMyTrust(): ReactNode {
       </header>
       <p>
         Twitter broke my trust in these centralized platforms when they killed
-        all my apps and bots&hellip; I should write about this, actually.
+        all my apps and bots.
       </p>
       <h2 id="before">Before</h2>
       <p>
@@ -43,10 +44,12 @@ export default function TwitterBrokeMyTrust(): ReactNode {
       </p>
       <h2 id="i-defeated-twitter">I Defeated Twitter</h2>
       <p>
-        <Added>In 2020,</Added> I was drafting a blog post called &ldquo;I
-        defeated Twitter,&rdquo; but it ain&apos;t called that anymore.{" "}
-        <Edited>I</Edited> discovered that Twitter makes it basically impossible
-        to delete old likes, so I was like, oh, a challenge, here we go.
+        <Added>In 2020,</Added> I{" "}
+        <Link href="/writing/sorry-to-bother-you">
+          wrote about defeating Twitter
+        </Link>{" "}
+        &mdash; specifically, making it basically impossible to delete old
+        likes, so I was like, oh, a challenge, here we go.
       </p>
       <p>
         The weird thing to me is not even Twitter has access to those old likes,
