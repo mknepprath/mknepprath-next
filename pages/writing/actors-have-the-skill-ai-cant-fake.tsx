@@ -23,7 +23,7 @@ export default function ActorsHaveTheSkill(): ReactNode {
       </header>
       <p>
         I feel like professional actors have to be the most frustrated with
-        this, because <Edited>acting is</Edited> the main skill in film that
+        AI video, because <Edited>acting is</Edited> the main skill in film that
         these technically minded folks are lacking, to the point where they
         can&apos;t even simulate it.
       </p>
