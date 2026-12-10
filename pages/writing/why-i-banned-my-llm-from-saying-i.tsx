@@ -103,8 +103,9 @@ export default function WhyIBannedMyLlmFromSayingI(): ReactNode {
           second:
         </Added>{" "}
         I realized the &ldquo;(inferred)&rdquo; was an annotation forced by my
-        instructions. <Added>Which is the point. Now I can see when the thing
-        is guessing.</Added>
+        instructions. <Added>
+          Which is the point. Now the output marks which claims are inferences.
+        </Added>
       </p>
       <p>
         <Added>I&apos;ve been arguing some version of this for a while. In</Added>{" "}
