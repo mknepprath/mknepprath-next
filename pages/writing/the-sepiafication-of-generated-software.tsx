@@ -26,7 +26,7 @@ export default function SepiaficationOfGeneratedSoftware(): ReactNode {
       </p>
       <p>
         <Added>
-          A friend made the point that rarity is a big part of what makes art
+          My brother made the point that rarity is a big part of what makes art
           good. Once you&apos;ve seen 10,000 sepia-tone images, they suck, and
           baking the filter into every camera changed what it meant.
         </Added>{" "}
@@ -42,7 +42,7 @@ export default function SepiaficationOfGeneratedSoftware(): ReactNode {
       </p>
       <p>
         <Added>
-          The counterargument is that taste won&apos;t matter, that it&apos;s
+          His counterargument is that taste won&apos;t matter, that it&apos;s
           already engineered through focus groups and brute force.
         </Added>{" "}
         In my experience, this is cope for those with no taste. They get all the
