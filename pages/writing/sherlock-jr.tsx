@@ -100,10 +100,10 @@ export default function SherlockJr(): ReactNode {
       <h2 id="a-key">A Key</h2>
       <p>
         Keaton defined a language of cinema, and in doing so became a key that
-        unlocks the code of films that came after him. He didn&apos;t set out to
+        unlocks the code of films that <Edited>came after him</Edited>. He didn&apos;t set out to
         define this key as a key, but looking back at the variety of films
         I&apos;ve loved, I didn&apos;t see the connection, but there was one.
-        Jackie Chan, Mission: Impossible, etc.
+        <Edited>Jackie</Edited> Chan, Mission: Impossible, etc.
       </p>
       <p>
         I&apos;ve watched Buster Keaton so much that I assume everyone else
