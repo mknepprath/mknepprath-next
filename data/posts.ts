@@ -1,5 +1,14 @@
 const posts: PostListItem[] = [
   {
+    "date": "2026-09-25",
+    "id": "why-i-banned-my-llm-from-saying-i",
+    "summary": "I've banned LLMs from speaking in the first person. The simulated person on the other end is window dressing, or worse.",
+    "tags": [
+      "ai"
+    ],
+    "title": "Why I Banned My LLM from Saying “I”"
+  },
+  {
     "date": "2026-05-31",
     "id": "uncle-charlie-dark-apostle",
     "image": "/assets/uncle-charlie.jpg",

@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "next",
-    "build": "next build",
+    "build": "npm run build:feed && npm run build:posts && next build",
     "build:feed": "tsx ./data/gen-rss-feed.ts",
     "build:rss": "npm run build:feed",
     "build:posts": "tsx ./data/gen-post-list.ts",

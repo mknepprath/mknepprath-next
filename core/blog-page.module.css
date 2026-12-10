@@ -135,3 +135,33 @@
     opacity: 0.3;
   }
 }
+
+/* ─────────────────────────────────────────────────
+   PROVENANCE — a subtle heatmap of who wrote what.
+   Private: only applies when <html data-provenance>
+   is set (see core/provenance.tsx), so readers see
+   the regular body color.
+   One warm hue, three lightnesses spaced evenly in
+   CIELAB (L* 6/26/46 light, 95/77/60 dark), so the
+   steps read as a gradient: verbatim, edited, added.
+   The lightest step sits at the WCAG AA floor.
+   ───────────────────────────────────────────────── */
+:global(html[data-provenance]) .articleBody p,
+:global(html[data-provenance]) .articleBody li {
+  color: light-dark(#1b1202, #fbefe1);
+}
+:global(html[data-provenance]) .articleBody [data-src="edited"] {
+  color: light-dark(#453c32, #c8bcaf);
+}
+:global(html[data-provenance]) .articleBody [data-src="added"] {
+  color: light-dark(#766b60, #9a8f83);
+}
+.provenanceKey {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid light-dark(#c0b8a8, #4a4438);
+  font-size: 0.8em;
+}
+.provenanceKey p {
+  margin: 0 0 6px;
+}
