@@ -58,12 +58,6 @@ const posts: PostListItem[] = [
     "title": "The Sepiafication of Generated Software"
   },
   {
-    "date": "2026-11-06",
-    "id": "two-thirds-of-a-penny",
-    "summary": "A quick mental trick for converting yen while standing at a register.",
-    "title": "Two Thirds of a Penny"
-  },
-  {
     "date": "2026-10-30",
     "id": "the-friction-of-creation",
     "summary": "There's something to the friction of creation generating beauty.",

@@ -3,7 +3,7 @@ import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
-  published: true,
+  published: false,
   publishedAt: "2026-11-06",
   summary: "A quick mental trick for converting yen while standing at a register.",
   title: "Two Thirds of a Penny",
