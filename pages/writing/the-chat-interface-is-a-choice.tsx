@@ -24,8 +24,7 @@ export default function TheChatInterfaceIsAChoice(): ReactNode {
       <p>
         The difference between <Edited>an LLM</Edited> and other complex
         functions I&apos;ve worked with is primarily that the other complex
-        functions don&apos;t speak to me like a human. And so much of this
-        discussion comes down to this fact.
+        functions don&apos;t speak to me like a human.
       </p>
       <p>
         The fact that it can simulate conversation intentionally obfuscates the
