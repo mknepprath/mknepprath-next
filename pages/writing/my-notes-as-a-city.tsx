@@ -29,8 +29,7 @@ export default function MyNotesAsACity(): ReactNode {
         grows/changes only as I add more notes or update them.
       </p>
       <p>
-        I built it as an Obsidian plugin so I could put it on my work computer
-        too and see that city&hellip; and publish the plugin.
+        I built it as an Obsidian plugin so I could <Edited>publish it</Edited>.
       </p>
       <p>
         Although I suppose having it map to the actual city I live in may
