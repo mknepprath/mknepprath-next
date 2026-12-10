@@ -52,7 +52,8 @@ export default function SympatheticVillainsArentNew(): ReactNode {
         didn&apos;t like what they just watched but wasn&apos;t media literate
         enough to identify the actual issue. <Edited>It</Edited> feels similar
         to when Marvel movies started getting rushed out and people blamed it on
-        them casting more non-white actors and women, instead of&hellip; bad
+        them casting more{" "}
+        <Edited>non-white actors and women</Edited>, instead of&hellip; bad
         writing.
       </p>
       <p>
