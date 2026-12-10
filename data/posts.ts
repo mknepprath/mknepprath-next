@@ -1,5 +1,140 @@
 const posts: PostListItem[] = [
   {
+    "date": "2026-12-10",
+    "id": "what-skill-means",
+    "summary": "“Skill” is another word co-opted by LLM companies to anthropomorphize their software.",
+    "tags": [
+      "ai"
+    ],
+    "title": "What Skill Means"
+  },
+  {
+    "date": "2026-12-04",
+    "id": "lily-dex-requests-from-the-pokemon-go-group",
+    "summary": "Three feature ideas from the group chat that plays with lily dex.",
+    "title": "lily dex Dev Log: Requests from the Pokémon GO Group"
+  },
+  {
+    "date": "2026-12-03",
+    "id": "apple-music-replay-math",
+    "summary": "Apple Music's year-end stats say I listen to over 12 hours of music a day.",
+    "title": "Apple Music Replay Math Doesn't Check Out"
+  },
+  {
+    "date": "2026-12-03",
+    "id": "sympathetic-villains-arent-new",
+    "summary": "The complaint about modern villains is really a complaint about sequelitis.",
+    "tags": [
+      "film"
+    ],
+    "title": "Sympathetic Villains Aren't New"
+  },
+  {
+    "date": "2026-11-30",
+    "id": "actors-have-the-skill-ai-cant-fake",
+    "summary": "Acting is the one skill in film the people pushing AI video can't even simulate.",
+    "tags": [
+      "ai",
+      "film"
+    ],
+    "title": "Actors Have the Skill AI Can't Fake"
+  },
+  {
+    "date": "2026-11-21",
+    "id": "digital-only-made-us-renters",
+    "summary": "Going digital-only was an anti-consumer move from the beginning.",
+    "title": "Digital-Only Made Us Renters"
+  },
+  {
+    "date": "2026-11-11",
+    "id": "we-already-live-in-the-automated-future",
+    "summary": "Relative to the 1800s, we already live in the world automation was supposed to deliver.",
+    "title": "We Already Live in the Automated Future"
+  },
+  {
+    "date": "2026-11-10",
+    "id": "adobes-figma-moment",
+    "summary": "Adobe had a shot with the Figma acquisition. It would have meant rebuilding everything around Figma.",
+    "title": "Adobe's Figma Moment"
+  },
+  {
+    "date": "2026-11-06",
+    "id": "taste-is-still-the-moat",
+    "summary": "When every phone got a camera, the moat was still taste, discernment and vision.",
+    "tags": [
+      "ai",
+      "film"
+    ],
+    "title": "Taste Is Still the Moat"
+  },
+  {
+    "date": "2026-11-06",
+    "id": "the-chat-interface-is-a-choice",
+    "summary": "The conversational wrapper around LLMs is a product decision, not a property of the technology.",
+    "tags": [
+      "ai"
+    ],
+    "title": "The Chat Interface Is a Choice"
+  },
+  {
+    "date": "2026-11-06",
+    "id": "the-sepiafication-of-generated-software",
+    "summary": "The sepiafication of all generated software is happening right now.",
+    "tags": [
+      "ai"
+    ],
+    "title": "The Sepiafication of Generated Software"
+  },
+  {
+    "date": "2026-11-06",
+    "id": "two-thirds-of-a-penny",
+    "summary": "A quick mental trick for converting yen while standing at a register.",
+    "title": "Two Thirds of a Penny"
+  },
+  {
+    "date": "2026-10-30",
+    "id": "the-friction-of-creation",
+    "summary": "There's something to the friction of creation generating beauty.",
+    "tags": [
+      "ai",
+      "film"
+    ],
+    "title": "The Friction of Creation"
+  },
+  {
+    "date": "2026-10-08",
+    "id": "write-a-conformance-doc",
+    "summary": "A living document of how a project should look at any given time.",
+    "tags": [
+      "ai"
+    ],
+    "title": "Write a Conformance Doc for Every Project"
+  },
+  {
+    "date": "2026-10-06",
+    "id": "game-freak-is-quietly-breaking-the-formula",
+    "summary": "Game Freak isn't getting enough appreciation for how much it's messing with the formula.",
+    "title": "Game Freak Is Quietly Breaking the Formula"
+  },
+  {
+    "date": "2026-10-06",
+    "id": "prestige-red",
+    "summary": "FireRed with the Legends: Z-A battle system hacked in.",
+    "tags": [
+      "ai"
+    ],
+    "title": "Prestige Red: Building a FireRed Romhack with Claude"
+  },
+  {
+    "date": "2026-09-25",
+    "id": "the-real-price-of-ai",
+    "summary": "Most of this doesn't stick once customers are charged the actual cost for usage.",
+    "tags": [
+      "ai"
+    ],
+    "title": "The Real Price of AI"
+  },
+  {
     "date": "2026-09-25",
     "id": "why-i-banned-my-llm-from-saying-i",
     "summary": "I've banned LLMs from speaking in the first person. The simulated person on the other end is window dressing, or worse.",
@@ -7,6 +142,27 @@ const posts: PostListItem[] = [
       "ai"
     ],
     "title": "Why I Banned My LLM from Saying “I”"
+  },
+  {
+    "date": "2026-09-17",
+    "id": "my-website-is-a-collage",
+    "summary": "Like the collage in Thief, except you can expand and explore it.",
+    "title": "My Website Is a Collage"
+  },
+  {
+    "date": "2026-09-17",
+    "id": "screen-scraping-agents-are-a-stopgap",
+    "summary": "UI-manipulating agents are a hack for the fact that APIs aren't as robust as they should be yet.",
+    "tags": [
+      "ai"
+    ],
+    "title": "Screen-Scraping Agents Are a Stopgap"
+  },
+  {
+    "date": "2026-09-12",
+    "id": "the-influencer-to-evangelist-pipeline",
+    "summary": "Companies see the value in a community but don't know how to build one.",
+    "title": "The Influencer-to-Evangelist Pipeline"
   },
   {
     "date": "2026-05-31",
@@ -26,11 +182,71 @@ const posts: PostListItem[] = [
     "title": "2025 in Review"
   },
   {
+    "date": "2026-03-27",
+    "id": "my-notes-as-a-city",
+    "summary": "I built a 3D city out of my Obsidian vault.",
+    "title": "My Notes as a City"
+  },
+  {
     "date": "2026-03-19",
     "id": "lily-dex-revisited",
     "image": "/assets/lily-dex-hero.jpg",
     "summary": "lily dex grew from a simple catch tracker into a full Pokémon GO companion",
     "title": "lily dex, revisited"
+  },
+  {
+    "date": "2025-12-26",
+    "id": "avatar-is-a-biblical-epic",
+    "summary": "The storytelling style of the Avatar movies is literally biblical epic.",
+    "tags": [
+      "film"
+    ],
+    "title": "Avatar Is a Biblical Epic"
+  },
+  {
+    "date": "2025-12-07",
+    "id": "is-it-a-christmas-movie",
+    "summary": "Genre is about mood, not hard Christmas metrics.",
+    "tags": [
+      "film"
+    ],
+    "title": "Is It a Christmas Movie?"
+  },
+  {
+    "date": "2025-10-22",
+    "id": "godzilla-minus-one-black-and-white",
+    "summary": "Minus One was meant to be seen in black and white.",
+    "tags": [
+      "film"
+    ],
+    "title": "Godzilla Minus One Should Be Black and White"
+  },
+  {
+    "date": "2025-10-13",
+    "id": "john-carpenter-should-have-made-westerns",
+    "summary": "Almost all of Carpenter's films are westerns wearing different genre skins.",
+    "tags": [
+      "film"
+    ],
+    "title": "John Carpenter Should Have Made Westerns"
+  },
+  {
+    "date": "2025-09-28",
+    "id": "nolan-is-closer-to-cameron",
+    "summary": "As a filmmaker, Nolan is much closer to James Cameron than to PTA or Scorsese.",
+    "tags": [
+      "film"
+    ],
+    "title": "Nolan Is Closer to Cameron"
+  },
+  {
+    "date": "2025-07-16",
+    "id": "it-all-comes-down-to-clowning",
+    "summary": "I think I'm nearing a core truth of a certain type of entertainment.",
+    "tags": [
+      "film"
+    ],
+    "title": "It All Comes Down to Clowning"
   },
   {
     "date": "2025-05-15",
@@ -41,6 +257,15 @@ const posts: PostListItem[] = [
       "film"
     ],
     "title": "My Review of Mad Max: Fury Road (2015)"
+  },
+  {
+    "date": "2025-05-06",
+    "id": "what-marvel-lost",
+    "summary": "The run through Endgame is still an unparalleled accomplishment. Then Marvel got stretched way too thin.",
+    "tags": [
+      "film"
+    ],
+    "title": "What Marvel Lost"
   },
   {
     "date": "2025-05-01",
@@ -58,6 +283,18 @@ const posts: PostListItem[] = [
     "image": "/assets/mem.jpg",
     "summary": "Why all these other apps are wrong (except Mem?).",
     "title": "Note-taking"
+  },
+  {
+    "date": "2025-04-29",
+    "id": "put-the-tax-on-the-shelf-tag",
+    "summary": "Stores are switching to digital price tags. They should include tax.",
+    "title": "Put the Tax on the Shelf Tag"
+  },
+  {
+    "date": "2025-03-31",
+    "id": "the-paperclip-maximizer-is-already-here",
+    "summary": "Past a certain size, a corporation is a machine turning all matter into money.",
+    "title": "The Paperclip Maximizer Is Already Here"
   },
   {
     "date": "2025-01-12",
@@ -98,6 +335,15 @@ const posts: PostListItem[] = [
     "title": "Sunsquints"
   },
   {
+    "date": "2024-06-03",
+    "id": "rewatches-matter-more",
+    "summary": "It's infinitely more valuable for a film to hold up to rewatches than whatever the first viewing experience is.",
+    "tags": [
+      "film"
+    ],
+    "title": "Rewatches Matter More"
+  },
+  {
     "date": "2024-03-07",
     "id": "the-grand-budapest-hotel",
     "image": "/assets/the-grand-budapest-hotel.jpeg",
@@ -130,6 +376,12 @@ const posts: PostListItem[] = [
     "image": "/assets/zissou-1.jpg",
     "summary": "Navigating the ephemeral nature of digital content.",
     "title": "The Life Electronic"
+  },
+  {
+    "date": "2023-11-21",
+    "id": "twitter-broke-my-trust",
+    "summary": "Twitter broke my trust in centralized platforms when it killed all my apps and bots.",
+    "title": "Twitter Broke My Trust"
   },
   {
     "date": "2023-11-11",
@@ -187,6 +439,15 @@ const posts: PostListItem[] = [
       "film"
     ],
     "title": "My Review of Dredd (2012)"
+  },
+  {
+    "date": "2022-08-21",
+    "id": "the-bison-scene-in-prey",
+    "summary": "Prey's bison scene calls back to the first Predator, and then reveals a different monster.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Bison Scene in Prey"
   },
   {
     "date": "2021-12-30",
@@ -408,6 +669,12 @@ const posts: PostListItem[] = [
     "image": "/assets/detective-comics.jpg",
     "summary": "Prepare to get robbed.",
     "title": "How DC Is Failing Us All"
+  },
+  {
+    "date": "2015-01-27",
+    "id": "design-is-my-first-love",
+    "summary": "I owe any progress I've made career-wise to teaching myself to code, but design is my first love.",
+    "title": "Design Is My First Love"
   },
   {
     "date": "2014-11-29",

@@ -65,7 +65,7 @@ export default function WhatSkillMeans(): ReactNode {
         just as silly to consider how intelligent an LLM is as it is to ask how
         smart a calculator is.
       </p>
-      <ProvenanceKey source="a group chat and a conversation with Claude, December 10, 2026" />
+      <ProvenanceKey source="a group chat, December 10, 2026" />
     </BlogPage>
   );
 }

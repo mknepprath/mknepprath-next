@@ -13,6 +13,159 @@
   },
   "items": [
     {
+      "id": "https://mknepprath.com/writing/what-skill-means",
+      "url": "https://mknepprath.com/writing/what-skill-means",
+      "title": "What Skill Means",
+      "content_html": "<header>\n        <h1>What Skill Means</h1>\n      </header>\n      <p>\n        I think &ldquo;skill&rdquo; is another word co-opted by LLM companies\n        to anthropomorphize their software. The definition gets flattened to\n        &ldquo;ability to do something&rdquo; when it actually means something\n        closer to &ldquo;ability to be good at something.&rdquo;\n      </p>\n      <p>\n        <Added>\n          A friend put it in terms of addition. Anyone with a calculator has the\n          ability to add numbers they couldn&apos;t add on their own, but that\n          doesn&apos;t make them skilled at it. Someone who adds numbers in\n          their head without thinking about it, that&apos;s a skill.\n        </Added>\n      </p>\n      <p>\n        And much of being, or getting, good at something is still\n        indiscernible. \n        <Added>\n          Experts often can&apos;t explain what makes them good, so a skill\n          can&apos;t be written down in full. Yet a written-down set of\n          instructions that a model reads when it needs them is exactly what\n          the LLM companies are calling a skill.\n        </Added>\n      </p>\n      <h2 id=\"the-knowledge-calculator\">The Knowledge Calculator</h2>\n      <p>\n        <Added>\n          My brother has started calling AI a &ldquo;knowledge\n          calculator,&rdquo; and asked whether it matters how much skill a human\n          has once we have one.\n        </Added>\n      </p>\n      <p>\n        <Edited>My</Edited> optimistic take on this is that the ceiling of the\n        knowledge calculator is set by the human output that has been generated\n        up to the current point in time. So <Edited>the</Edited> new human role\n        may be to continue to push that ceiling higher through increased human\n        expertise and intuition.\n      </p>\n      <p>\n        I&apos;m not sure I am this optimistic, to be fair. I think it&apos;s\n        just as silly to consider how intelligent an LLM is as it is to ask how\n        smart a calculator is.\n      </p>\n      <ProvenanceKey source=\"a group chat, December 10, 2026\" />",
+      "content_text": "“Skill” is another word co-opted by LLM companies to anthropomorphize their software. • https://mknepprath.com/writing/what-skill-means",
+      "summary": "“Skill” is another word co-opted by LLM companies to anthropomorphize their software.",
+      "date_published": "2026-12-10T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
+      "url": "https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
+      "title": "lily dex Dev Log: Requests from the Pokémon GO Group",
+      "content_html": "<header>\n        <h1>lily dex Dev Log: Requests from the Pokémon GO Group</h1>\n      </header>\n      <p>\n        <Added>\n          A few feature ideas have come out of the Pokémon GO group chat.\n        </Added>\n      </p>\n      <h2 id=\"player-level\">Player Level from XP</h2>\n      <p>\n        <Edited>It&apos;s</Edited> kind of hidden. I&apos;d have to capture the\n        player&apos;s level to math it out, which would be one more thing to\n        manually update&hellip; I could do that, though.\n      </p>\n      <h2 id=\"custom-backgrounds\">Custom Backgrounds</h2>\n      <p>\n        <Edited>We&apos;ve talked about</Edited> how custom backgrounds should\n        show up behind your profile.\n      </p>\n      <h2 id=\"one-per-player\">One-per-Player Pokémon</h2>\n      <p>\n        <Added>Someone asked if there&apos;s a way to search for them.</Added> \n        I don&apos;t think there&apos;s an official list, actually. Zarude\n        might be one.\n      </p>\n      <ProvenanceKey source=\"my messages, November 14 to December 4, 2026\" />",
+      "content_text": "Three feature ideas from the group chat that plays with lily dex. • https://mknepprath.com/writing/lily-dex-requests-from-the-pokemon-go-group",
+      "summary": "Three feature ideas from the group chat that plays with lily dex.",
+      "date_published": "2026-12-04T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/apple-music-replay-math",
+      "url": "https://mknepprath.com/writing/apple-music-replay-math",
+      "title": "Apple Music Replay Math Doesn't Check Out",
+      "content_html": "<header>\n        <h1>Apple Music Replay Math Doesn't Check Out</h1>\n      </header>\n      <p>\n        <Added>Apple Music Replay came out with my numbers for the year.</Added> \n        The math doesn&apos;t check out, <Edited>in my opinion</Edited>.\n        That&apos;s over 12 hours of music a day for me. No way.\n      </p>\n      <p>\n        <Added>It also left off my percentile.</Added> Apple Music assumed\n        I&apos;d be too embarrassed to know my percentile, I guess.\n      </p>\n      <ProvenanceKey source=\"my messages, December 3, 2026\" />",
+      "content_text": "Apple Music's year-end stats say I listen to over 12 hours of music a day. • https://mknepprath.com/writing/apple-music-replay-math",
+      "summary": "Apple Music's year-end stats say I listen to over 12 hours of music a day.",
+      "date_published": "2026-12-03T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/sympathetic-villains-arent-new",
+      "url": "https://mknepprath.com/writing/sympathetic-villains-arent-new",
+      "title": "Sympathetic Villains Aren't New",
+      "content_html": "<header>\n        <h1>Sympathetic Villains Aren't New</h1>\n      </header>\n      <p>\n        <Added>\n          A video has been going around arguing that modern villains are\n          broken: too sympathetic, too willing to switch sides, and a recent\n          problem. I don&apos;t buy it, and its own examples work against it.\n        </Added>\n      </p>\n      <p>\n        The Terminator point is silly. It is literally the same pattern in T2.\n        It&apos;s just that the writing is better there.\n      </p>\n      <p>\n        <Edited>The video</Edited> misrepresents the events of Alien: Earth so\n        hard that it makes me think he either didn&apos;t watch it or is\n        purposely doing so because he couldn&apos;t find enough to make the\n        point otherwise.\n      </p>\n      <p>\n        <Edited>And</Edited> aren&apos;t the orcs described in the books, and\n        even in the films, as being corrupted and enslaved elves? They\n        don&apos;t actually have an allegiance to evil beyond that, and\n        basically scatter or return home when it&apos;s defeated.\n      </p>\n      <h2 id=\"what-is-actually-going-on\">What&apos;s Actually Going On</h2>\n      <p>\n        My thesis is that this has been a thing since the beginning. He just\n        happens to have nostalgia for the examples from his youth, and can\n        therefore justify those cases. To me, it feels like someone who\n        didn&apos;t like what they just watched but wasn&apos;t media literate\n        enough to identify the actual issue. <Edited>It</Edited> feels similar\n        to when Marvel movies started getting rushed out and people blamed it on\n        them casting more \n        <Edited>non-white actors and women</Edited>, instead of&hellip; bad\n        writing.\n      </p>\n      <p>\n        <Edited>It</Edited> just comes with mining IP to kingdom come. This\n        seems to be a symptom of sequelitis. The evil-version thing is such an\n        &ldquo;nth episode in a series&rdquo; move. Think Samurai Jack, where,\n        like, four seasons in, Aku literally sends an evil clone to fight him.\n        It&apos;s generally a late series/franchise thing.\n      </p>\n      <h2 id=\"what-makes-a-good-villain\">What Makes a Good Villain</h2>\n      <p>\n        I feel like the best villains represent something. They&apos;re a\n        cinematic device that gives some greater issue a physical form. Often\n        that issue is something within the hero themselves, like with Ultron.\n        Ultron actually has some depth, possibly because he&apos;s a complete\n        foil of Tony, so we&apos;re able to layer a lot onto him because we know\n        Tony&apos;s baggage.\n      </p>\n      <p>\n        <Added>\n          Whether a villain is sympathetic, or switches sides, was never the\n          problem. Whether it stands for something is.\n        </Added>\n      </p>\n      <ProvenanceKey source=\"my messages, April 2025 to December 2026\" />",
+      "content_text": "The complaint about modern villains is really a complaint about sequelitis. • https://mknepprath.com/writing/sympathetic-villains-arent-new",
+      "summary": "The complaint about modern villains is really a complaint about sequelitis.",
+      "date_published": "2026-12-03T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/actors-have-the-skill-ai-cant-fake",
+      "url": "https://mknepprath.com/writing/actors-have-the-skill-ai-cant-fake",
+      "title": "Actors Have the Skill AI Can't Fake",
+      "content_html": "<header>\n        <h1>Actors Have the Skill AI Can't Fake</h1>\n      </header>\n      <p>\n        I feel like professional actors have to be the most frustrated with\n        this, because <Edited>acting is</Edited> the main skill in film that\n        these technically minded folks are lacking, to the point where they\n        can&apos;t even simulate it.\n      </p>\n      <p>\n        <Added>\n          A generated shot can look convincing. A generated set can look\n          convincing. The performance is where it falls apart, and it&apos;s\n          not a new problem. Asked whether the trouble was AI only, my\n          question back was:\n        </Added> \n        <Edited>Or</Edited> CGI humans as well? Like in the somewhat more recent\n        Star Wars.\n      </p>\n      <ProvenanceKey source=\"my messages, November 30 and December 5, 2026\" />",
+      "content_text": "Acting is the one skill in film the people pushing AI video can't even simulate. • https://mknepprath.com/writing/actors-have-the-skill-ai-cant-fake",
+      "summary": "Acting is the one skill in film the people pushing AI video can't even simulate.",
+      "date_published": "2026-11-30T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/digital-only-made-us-renters",
+      "url": "https://mknepprath.com/writing/digital-only-made-us-renters",
+      "title": "Digital-Only Made Us Renters",
+      "content_html": "<header>\n        <h1>Digital-Only Made Us Renters</h1>\n      </header>\n      <p>\n        <Edited>It&apos;s</Edited> becoming more and more obvious that going\n        digital only was a very anti-consumer move from the beginning. \n        <Edited>It</Edited> made us all renters.\n      </p>\n      <p>\n        <Added>It&apos;s why I still buy discs.</Added> There are quite a few\n        movies where I&apos;ve realized I&apos;m relying on these companies to\n        make them available, and that&apos;s no guarantee. Nice to have the\n        artifact, and therefore claim to be a part of the film preservation\n        movement.\n      </p>\n      <ProvenanceKey source=\"my messages, March 1, 2024 and November 21, 2026\" />",
+      "content_text": "Going digital-only was an anti-consumer move from the beginning. • https://mknepprath.com/writing/digital-only-made-us-renters",
+      "summary": "Going digital-only was an anti-consumer move from the beginning.",
+      "date_published": "2026-11-21T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/we-already-live-in-the-automated-future",
+      "url": "https://mknepprath.com/writing/we-already-live-in-the-automated-future",
+      "title": "We Already Live in the Automated Future",
+      "content_html": "<header>\n        <h1>We Already Live in the Automated Future</h1>\n      </header>\n      <p>\n        <Added>\n          The usual pitch is that automation is coming for the work, so\n          we&apos;ll need something like universal basic income to live.\n        </Added> \n        <Edited>In my opinion,</Edited> we already live in the world \n        <Edited>people are describing</Edited>, relative to, say, the 1800s. So much is\n        automated away that we do actually have the luxury of educating our\n        youth and having weekends.\n      </p>\n      <p>\n        Thanks to labor power, we&apos;ve been able to find those things most\n        valuable to us to fill that time. So most of what stymies us as a\n        society is manufactured to keep labor down and prop up the oligarchy.\n      </p>\n      <h2 id=\"ubi-vs-ubs\">UBI vs. UBS</h2>\n      <p>\n        <Edited>And</Edited> UBI doesn&apos;t cover health emergencies. \n        <Edited>Universal basic services</Edited> in the form of Medicare for\n        All <Edited>do</Edited>.\n      </p>\n      <ProvenanceKey source=\"my messages, November 11, 2026\" />",
+      "content_text": "Relative to the 1800s, we already live in the world automation was supposed to deliver. • https://mknepprath.com/writing/we-already-live-in-the-automated-future",
+      "summary": "Relative to the 1800s, we already live in the world automation was supposed to deliver.",
+      "date_published": "2026-11-11T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/adobes-figma-moment",
+      "url": "https://mknepprath.com/writing/adobes-figma-moment",
+      "title": "Adobe's Figma Moment",
+      "content_html": "<header>\n        <h1>Adobe's Figma Moment</h1>\n      </header>\n      <p>\n        <Added>Adobe and Disney announced an alliance this week.</Added> Were\n        they already using Premiere, or are they going to be forced to adopt it\n        now?\n      </p>\n      <p>\n        <Added>\n          A friend who goes to NAB says Adobe&apos;s booth keeps getting smaller\n          next to DaVinci Resolve&apos;s.\n        </Added> \n        And yet they won&apos;t take that as a wake-up call. They did have a\n        shot with the Figma acquisition, but they would&apos;ve had to\n        basically make Figma the premiere product and rebuild everything else.\n      </p>\n      <h2 id=\"how-figma-won\">How Figma Won</h2>\n      <p>\n        There was an app called Sketch that was about to eat Adobe&apos;s lunch,\n        but then Figma blasted past them by going full web native without any\n        performance hit. <Edited>It</Edited> added &ldquo;multiplayer,&rdquo;\n        where a bunch of people can be working in the same file at the same\n        time, which made collaboration 100x easier. I was so embedded in the\n        design/tech space that I did know the winners and losers pretty dang\n        early.\n      </p>\n      <p>\n        <Added>\n          That&apos;s also why I don&apos;t buy the idea that a small team can\n          knock Figma off with AI.\n        </Added> \n        There&apos;s so much verified, battle-tested technical knowledge baked\n        into Figma. Having been building things with Claude for a bit now, no\n        way did Anthropic build a whole Figma clone with a team that small.\n        They built something that could minimally pass for one.\n      </p>\n      <ProvenanceKey source=\"my messages, February 4, April 27 and November 10, 2026\" />",
+      "content_text": "Adobe had a shot with the Figma acquisition. It would have meant rebuilding everything around Figma. • https://mknepprath.com/writing/adobes-figma-moment",
+      "summary": "Adobe had a shot with the Figma acquisition. It would have meant rebuilding everything around Figma.",
+      "date_published": "2026-11-10T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/taste-is-still-the-moat",
+      "url": "https://mknepprath.com/writing/taste-is-still-the-moat",
+      "title": "Taste Is Still the Moat",
+      "content_html": "<header>\n        <h1>Taste Is Still the Moat</h1>\n      </header>\n      <p>\n        When every phone got a camera, the number of photographs generated\n        increased <Edited>100,000x</Edited>. The number of skilled photographers\n        generating good, beautiful art increased as well. They had a tool that\n        was previously out of reach to them. But just having the tool\n        doesn&apos;t mean everyone with a phone became <Edited>an</Edited> \n        expert photographer. Maybe that number increased 10x.\n      </p>\n      <p>\n        The &ldquo;moat&rdquo; was and is still taste, discernment and vision.\n      </p>\n      <p>\n        To further extend the metaphor, the camera has now become a tool for\n        accessing links through QR codes, scanning text, tracking receipts,\n        etc. It&apos;s a workhorse for more people than it is a creative tool.\n        And that&apos;s fine.\n      </p>\n      <p>\n        <Added>Generative AI is on the same curve.</Added> For actual artists,\n        using AI to create something interesting or useful still requires their\n        different skills and talents, or at least taste. People will use these\n        tools to make interesting things, with actual thought put into it.\n      </p>\n      <h2 id=\"market-fit-isnt-the-point\">Market Fit Isn&apos;t the Point</h2>\n      <p>\n        When we&apos;re talking about creative fields, looking for &ldquo;market\n        fit&rdquo; debases the artistic value. It&apos;s been an ongoing battle\n        in the film industry even before AI. The move to franchise everything\n        has been very lucrative, but has resulted in a lot of terrible movies.\n      </p>\n      <p>\n        All the Disney live-action remakes have come out of this. Alice is where\n        Disney (and all other studios) learned that live-action remakes are\n        incredibly, consistently profitable. They found market fit, made a\n        billion per film, yet they have no lasting cultural impact and\n        are&hellip; junk.\n      </p>\n      <ProvenanceKey source=\"my messages, December 2023 to November 2026\" />",
+      "content_text": "When every phone got a camera, the moat was still taste, discernment and vision. • https://mknepprath.com/writing/taste-is-still-the-moat",
+      "summary": "When every phone got a camera, the moat was still taste, discernment and vision.",
+      "date_published": "2026-11-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-chat-interface-is-a-choice",
+      "url": "https://mknepprath.com/writing/the-chat-interface-is-a-choice",
+      "title": "The Chat Interface Is a Choice",
+      "content_html": "<header>\n        <h1>The Chat Interface Is a Choice</h1>\n      </header>\n      <p>\n        The difference between <Edited>an LLM</Edited> and other complex\n        functions I&apos;ve worked with is primarily that the other complex\n        functions don&apos;t speak to me like a human. And so much of this\n        discussion comes down to this fact.\n      </p>\n      <p>\n        The fact that it can simulate conversation intentionally obfuscates the\n        fact that it is an algorithm you&apos;re sending input to in exchange\n        for an output. These companies choose to have it respond in a way that\n        looks authored, implying some spark of life or inspiration that is\n        difficult for our minds to reject.\n      </p>\n      <p>\n        But this is a choice by the companies. They could more honestly and\n        simply output a code block or paragraph or whatever. \n        <Edited>It would</Edited> even save a significant number of tokens,\n        I&apos;m sure.\n      </p>\n      <p>\n        <Added>The Turing test should have tipped us off.</Added> Little-known\n        fact about the Turing test: it was passed by programming people, rather\n        than <Edited>by</Edited> reaching a certain level of true intelligence.\n      </p>\n      <p>\n        <Added>\n          None of this makes it useless. It makes it a tool, and a tool still\n          takes skill.\n        </Added> \n        You personally have the ability to query it correctly and discern if\n        the results are good, or if you need to query differently.\n      </p>\n      <ProvenanceKey source=\"my messages, November 6, 2026\" />",
+      "content_text": "The conversational wrapper around LLMs is a product decision, not a property of the technology. • https://mknepprath.com/writing/the-chat-interface-is-a-choice",
+      "summary": "The conversational wrapper around LLMs is a product decision, not a property of the technology.",
+      "date_published": "2026-11-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-sepiafication-of-generated-software",
+      "url": "https://mknepprath.com/writing/the-sepiafication-of-generated-software",
+      "title": "The Sepiafication of Generated Software",
+      "content_html": "<header>\n        <h1>The Sepiafication of Generated Software</h1>\n      </header>\n      <p>\n        The sepiafication of all generated software is happening right now.\n      </p>\n      <p>\n        <Added>\n          My brother made the point that rarity is a big part of what makes art\n          good. Once you&apos;ve seen 10,000 sepia-tone images, they suck, and\n          baking the filter into every camera changed what it meant.\n        </Added> \n        The metaphor strengthens. <Added>Did those filters raise the quality of\n        the average photo?</Added> No, even with all the fancy new pre-baked\n        filters and ML fine-tuning, etc., etc., baked in. But I won&apos;t deny\n        there&apos;s more of it.\n      </p>\n      <h2 id=\"rough-vs-cut\">Rough vs. Cut</h2>\n      <p>\n        The value of a diamond is increased by its refinement. Right now people\n        are dumping a bunch of rough on the timeline.\n      </p>\n      <p>\n        <Added>\n          His counterargument is that taste won&apos;t matter, that it&apos;s\n          already engineered through focus groups and brute force.\n        </Added> \n        In my experience, this is cope for those with no taste. They get all the\n        fancy tools and become a turd assembly line, because they have no inner\n        ideal to aspire to. <Edited>The result isn&apos;t adhering to</Edited> \n        an inner ideal, only to <Edited>what already exists</Edited>.\n      </p>\n      <h2 id=\"a-faster-horse\">A Faster Horse</h2>\n      <p>\n        <Edited>Market fit is</Edited> adhering to <Edited>an</Edited> existing\n        standard. When I&apos;m thinking of taste, I&apos;m thinking about\n        discernment and having a vision for what&apos;s coming next. AI can only\n        generate a faster horse. If that.\n      </p>\n      <p>\n        In case the quote is not known to all, from Ford: &ldquo;If I had asked\n        my customers what they wanted, they would have said a faster\n        horse.&rdquo;\n      </p>\n      <p>\n        <Edited>It&apos;s</Edited> all derivative. I\n        vehemently disagree with <Edited>the</Edited> take that taste might one\n        day not be necessary. Therein lies the value.\n      </p>\n      <ProvenanceKey source=\"my messages and notes, November 6, 2026\" />",
+      "content_text": "The sepiafication of all generated software is happening right now. • https://mknepprath.com/writing/the-sepiafication-of-generated-software",
+      "summary": "The sepiafication of all generated software is happening right now.",
+      "date_published": "2026-11-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/two-thirds-of-a-penny",
+      "url": "https://mknepprath.com/writing/two-thirds-of-a-penny",
+      "title": "Two Thirds of a Penny",
+      "content_html": "<header>\n        <h1>Two Thirds of a Penny</h1>\n      </header>\n      <p>\n        In Japan I figured out a quick mental trick to do the currency\n        conversion. I think it was <Edited>that</Edited> 1 yen is 2/3 of a\n        penny.\n      </p>\n      <p>\n        <Added>\n          Converting to dollars means dividing big numbers in your head.\n          Converting to pennies is a multiplication you can do at the register.\n        </Added> \n        <Edited>\n          Considering money in pennies instead of dollars was too much for some\n          people, but\n        </Edited> \n        just round to something easier to handle and get a range. It&apos;s\n        usually enough.\n      </p>\n      <ProvenanceKey source=\"my messages, November 6, 2026\" />",
+      "content_text": "A quick mental trick for converting yen while standing at a register. • https://mknepprath.com/writing/two-thirds-of-a-penny",
+      "summary": "A quick mental trick for converting yen while standing at a register.",
+      "date_published": "2026-11-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-friction-of-creation",
+      "url": "https://mknepprath.com/writing/the-friction-of-creation",
+      "title": "The Friction of Creation",
+      "content_html": "<header>\n        <h1>The Friction of Creation</h1>\n      </header>\n      <p>\n        I do think there&apos;s something to the friction of creation\n        generating beauty.\n      </p>\n      <p>\n        I guess I was circling a theory about this when thinking about Studio\n        Ghibli films, and animated films in general, and how their hit rate\n        seems to be much higher than live-action. \n        <Added>Animation is slow. Every frame takes time and hands.</Added> The\n        fact that so much passive thinking is allowed to occur during the churn\n        of creation, <Edited>and</Edited> that it feeds back into the result,\n        is maybe <Edited>most</Edited> of what makes them as valuable as they\n        are.\n      </p>\n      <p>\n        And that is what&apos;s removed with AI-generated content. Although it\n        doesn&apos;t have to be, it totally is at this time.\n      </p>\n      <ProvenanceKey source=\"my messages, October 30, 2026\" />",
+      "content_text": "There's something to the friction of creation generating beauty. • https://mknepprath.com/writing/the-friction-of-creation",
+      "summary": "There's something to the friction of creation generating beauty.",
+      "date_published": "2026-10-30T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/write-a-conformance-doc",
+      "url": "https://mknepprath.com/writing/write-a-conformance-doc",
+      "title": "Write a Conformance Doc for Every Project",
+      "content_html": "<header>\n        <h1>Write a Conformance Doc for Every Project</h1>\n      </header>\n      <p>\n        I&apos;ve started generating conformance docs for every project: \n        <Edited>live documents</Edited> of how the project should look at any\n        given time. <Edited>They</Edited> seem to help a lot with keeping\n        things in line, and with scope creep.\n      </p>\n      <p>\n        <Added>\n          When an agent is doing most of the typing, it needs something to\n          check its work against that isn&apos;t the code it just wrote.\n        </Added> \n        Mine has a whole known constraints section.\n      </p>\n      <ProvenanceKey source=\"my messages, October 5 and 8, 2026\" />",
+      "content_text": "A living document of how a project should look at any given time. • https://mknepprath.com/writing/write-a-conformance-doc",
+      "summary": "A living document of how a project should look at any given time.",
+      "date_published": "2026-10-08T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/game-freak-is-quietly-breaking-the-formula",
+      "url": "https://mknepprath.com/writing/game-freak-is-quietly-breaking-the-formula",
+      "title": "Game Freak Is Quietly Breaking the Formula",
+      "content_html": "<header>\n        <h1>Game Freak Is Quietly Breaking the Formula</h1>\n      </header>\n      <p>\n        I&apos;m not sure Game Freak is getting enough appreciation for how much\n        they&apos;re messing with the formula in their last few games.\n      </p>\n      <p>\n        Granted, Scarlet/Violet was pretty rough. But <Edited>there were</Edited> \n        some great new ideas in there nonetheless. Scarlet/Violet has the\n        outpost. Z-A has, like, open bodega shops. So you don&apos;t have to do\n        a whole transition into a building in either case.\n      </p>\n      <h2 id=\"legends-z-a\">Legends: Z-A</h2>\n      <p>\n        <Edited>In Z-A it&apos;s</Edited> easy to swap Pokémon, run away, throw\n        a ball in a way that finally feels natural and isn&apos;t a full mode\n        switch from normal play. When you&apos;re in a situation where\n        you&apos;re juggling multiple wild Pokémon attacking you, trying to catch\n        one, and if your mon faints they start attacking you, it all starts to\n        feel like the dream experience from watching early episodes of the\n        show.\n      </p>\n      <p>\n        There&apos;s a real advantage to having all four move spots used beyond\n        having more options. It&apos;s a cooldown system, so you can do more\n        moves faster. It may be the one Pokémon game where battling is the\n        highlight rather than an interruption. <Edited>And I</Edited> love that\n        it gives a lot of different Pokémon special story moments, so you can\n        have them in your team and it feels a bit more special.\n      </p>\n      <p>\n        <Edited>Z-A</Edited> did not fix <Edited>everything</Edited>. For story\n        stuff, <Edited>it&apos;s the same</Edited>, but for normal game action\n        they made it much more passive. Tutorial stuff is still crap. They have\n        entire cutscenes for things that should be just, like, &ldquo;push X to\n        do Y now&rdquo; in the moment.\n      </p>\n      <p>\n        <Added>So when another game borrows from Legends: Arceus,</Added> why\n        copy Arceus when Z-A is right there? The mechanics are so much worse.\n      </p>\n      <ProvenanceKey source=\"my messages, October 2025 to October 2026\" />",
+      "content_text": "Game Freak isn't getting enough appreciation for how much it's messing with the formula. • https://mknepprath.com/writing/game-freak-is-quietly-breaking-the-formula",
+      "summary": "Game Freak isn't getting enough appreciation for how much it's messing with the formula.",
+      "date_published": "2026-10-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/prestige-red",
+      "url": "https://mknepprath.com/writing/prestige-red",
+      "title": "Prestige Red: Building a FireRed Romhack with Claude",
+      "content_html": "<header>\n        <h1>Prestige Red: Building a FireRed Romhack with Claude</h1>\n      </header>\n      <p>\n        <Added>My brother Brian and I got the itch to make our own Pokémon romhacks.</Added> \n        I&apos;m adding all the Z-A game mechanics to <Edited>mine</Edited>,\n        like live on-map battling. <Edited>I&apos;m</Edited> calling it\n        Prestige Red.\n      </p>\n      <h2 id=\"what-it-does\">What It Does</h2>\n      <p>\n        The pace feels so much better this way, <Edited>in my opinion</Edited>.\n        Some wild Pokémon are aggressive and will attack your Pokémon and YOU as\n        you&apos;re going by. You can get swarmed, you can throw Poké Balls at\n        any of them at any time&hellip; moves are on a cooldown system.\n      </p>\n      <p>\n        <Edited>I&apos;m</Edited> adding a challenge card system like Z-A, where\n        you need to complete them to rank up before challenging gym leaders.\n        Evolving and learning moves happen outside of combat, since you can level\n        up at any time (also a Z-A thing). And I just made it so if you talk to\n        the nurse when you&apos;ve already healed, it doesn&apos;t go through\n        the whole loop again. Which was something they added in Z-A.\n      </p>\n      <p>\n        <Added>There&apos;s more in there: sneak attacks from behind,</Added> \n        <Edited>and boss fights for Articuno, Zapdos, Moltres and Mewtwo</Edited> \n        <Added>with phased HP bars.</Added>\n      </p>\n      <h2 id=\"how-its-built\">How It&apos;s Built</h2>\n      <p>\n        <Edited>It&apos;s</Edited> a C version of the game that compiles to\n        .gba, so I&apos;m able to play it in the Delta emulator on my phone.\n        I&apos;m trying to just stick to pre-existing components that I&apos;ll\n        reuse, so it all looks native. I got sprites from Emerald for walk\n        animations, etc.\n      </p>\n      <p>\n        I&apos;m also taking live notes as I play, and told Claude to check them\n        off as they&apos;re addressed, because I take my notes in Obsidian, so\n        it&apos;s just directly accessible to Claude. <Edited>It&apos;s</Edited> \n        kinda nice to be able to take notes on the bugs I&apos;m finding while\n        playing, then come back to the note later and they&apos;re already\n        checked off as fixed without my prompting.\n      </p>\n      <p>\n        Claude is doing testing and grabbing screenshots and stitching them\n        together for me to review. <Added>It built itself a test bench, in its words:</Added>\n      </p>\n      <blockquote>\n        <p>\n          a &ldquo;move lab&rdquo; that calls effect functions directly and logs\n          passed checks, and a Ditto fight to visually verify transform\n        </p>\n      </blockquote>\n      <p>\n        <Added>It also turned up bugs in how the original game is wired:</Added>\n      </p>\n      <blockquote>\n        <p>\n          Found both bugs: the sprite shows Oak because the lab rival battle\n          never records the actual opponent, and the name shows\n          &ldquo;TERRY&rdquo; because the arena skips the rival name\n          substitution vanilla does in battle_message.c.\n        </p>\n      </blockquote>\n      <h2 id=\"limits\">Limits</h2>\n      <p>\n        Outside of performance limitations, the other limit I&apos;m bumping\n        into is how many buttons are available to do things. \n        <Edited>I&apos;m</Edited> leaning hard on R+[other button] to add\n        secondary actions, which doesn&apos;t seem great.\n      </p>\n      <p>\n        <Edited>My son is</Edited> playing it, and\n        he&apos;s having an absolute BLAST.\n      </p>\n      <ProvenanceKey source=\"my messages, October 4–8, 2026\" />",
+      "content_text": "FireRed with the Legends: Z-A battle system hacked in. • https://mknepprath.com/writing/prestige-red",
+      "summary": "FireRed with the Legends: Z-A battle system hacked in.",
+      "date_published": "2026-10-06T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-real-price-of-ai",
+      "url": "https://mknepprath.com/writing/the-real-price-of-ai",
+      "title": "The Real Price of AI",
+      "content_html": "<header>\n        <h1>The Real Price of AI</h1>\n      </header>\n      <p>\n        I don&apos;t think most of this sticks once customers are charged the\n        actual cost for usage. <Edited>It&apos;s</Edited> just loss at this\n        time, incredibly subsidized. Cost will be forced to go up.\n      </p>\n      <p>\n        OpenAI is hoping that people get so reliant on it that they&apos;ll\n        dish out whatever it costs when OpenAI decides to charge the price it\n        actually costs to use it. (Also every other AI company.) \n        <Edited>Everyone&apos;s</Edited> offering it for free or cheap because\n        they want market share. And then they&apos;ll price everyone out of it\n        other than the big companies that can pay for large license packages.\n      </p>\n      <h2 id=\"hammer-and-nails\">Hammer, Meet Nails</h2>\n      <p>\n        I think it&apos;s a powerful tool, with caveats, and the caveat is that\n        we&apos;re in major &ldquo;I have a hammer, everything is a nail&rdquo;\n        mode. It will eventually shake out to maybe N% of what it&apos;s used\n        for right now actually making sense for the cost, and it will be the\n        perfect tool for those things. <Edited>N</Edited> may be higher than I\n        think, but it&apos;s being used for an insane amount of trivial things\n        right now.\n      </p>\n      <p>\n        <Added>\n          A lot of it is the kind of task that shouldn&apos;t be done through\n          ChatGPT at all,\n        </Added> \n        <Edited>because it&apos;s</Edited> probably 10,000x more expensive for\n        no real gain.\n      </p>\n      <h2 id=\"the-bubble\">The Bubble</h2>\n      <p>\n        Is it the dot-com bubble? Probably, right? 95% will collapse, and then\n        it will continue to grow at a more reasonable rate. \n        <Added>Underneath the pricing, there&apos;s a ceiling too:</Added> LLM\n        tech has reached a local peak in the &ldquo;AI&rdquo; space. True\n        artificial intelligence would require a different type of model\n        entirely. There is no path to AGI on this road.\n      </p>\n      <ProvenanceKey source=\"my messages, May 2025 to November 2026\" />",
+      "content_text": "Most of this doesn't stick once customers are charged the actual cost for usage. • https://mknepprath.com/writing/the-real-price-of-ai",
+      "summary": "Most of this doesn't stick once customers are charged the actual cost for usage.",
+      "date_published": "2026-09-25T15:00:00Z"
+    },
+    {
       "id": "https://mknepprath.com/writing/why-i-banned-my-llm-from-saying-i",
       "url": "https://mknepprath.com/writing/why-i-banned-my-llm-from-saying-i",
       "title": "Why I Banned My LLM from Saying “I”",
@@ -20,6 +173,33 @@
       "content_text": "I've banned LLMs from speaking in the first person. The simulated person on the other end is window dressing, or worse. • https://mknepprath.com/writing/why-i-banned-my-llm-from-saying-i",
       "summary": "I've banned LLMs from speaking in the first person. The simulated person on the other end is window dressing, or worse.",
       "date_published": "2026-09-25T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/my-website-is-a-collage",
+      "url": "https://mknepprath.com/writing/my-website-is-a-collage",
+      "title": "My Website Is a Collage",
+      "content_html": "<header>\n        <h1>My Website Is a Collage</h1>\n      </header>\n      <p>\n        In Thief, the tough-guy main character uncharacteristically has a\n        collage that he made that he carries around everywhere, containing what\n        he considers his ideal life.\n      </p>\n      <p>\n        The little grid on my website is that, except you can literally expand\n        and explore it. And it&apos;s my life, not <Edited>my</Edited> ideal\n        life, I guess. The &ldquo;walked&rdquo; tiles have my favorite green.\n      </p>\n      <p>\n        I guess the grid on my site is most equivalent to an automatic\n        Pinterest board? I wonder if I could literally populate a Pinterest\n        board with these tiles.\n      </p>\n      <p>\n        <Added>I used to be on Pinterest a lot,</Added> mostly curating other\n        work: art and illustration. I was pretty active, and apparently the algo\n        was going nuts recommending my pins. <Edited>Then it</Edited> just\n        stopped at one point.\n      </p>\n      <ProvenanceKey source=\"my messages, September 16–18, 2026\" />",
+      "content_text": "Like the collage in Thief, except you can expand and explore it. • https://mknepprath.com/writing/my-website-is-a-collage",
+      "summary": "Like the collage in Thief, except you can expand and explore it.",
+      "date_published": "2026-09-17T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/screen-scraping-agents-are-a-stopgap",
+      "url": "https://mknepprath.com/writing/screen-scraping-agents-are-a-stopgap",
+      "title": "Screen-Scraping Agents Are a Stopgap",
+      "content_html": "<header>\n        <h1>Screen-Scraping Agents Are a Stopgap</h1>\n      </header>\n      <p>\n        <Added>\n          Agents that click through apps by reading screenshots and moving the\n          mouse are everywhere right now.\n        </Added> \n        I think the UI manipulation stuff is a hack for the fact that APIs\n        aren&apos;t as robust as they should be yet (sometimes purposely, for\n        security/lock-in reasons, of course).\n      </p>\n      <p>\n        It&apos;s absolutely necessary for now. But <Edited>it</Edited> will\n        not be a part of the story as these things get more efficient. Except\n        for human hand-off stuff.\n      </p>\n      <ProvenanceKey source=\"my messages, September 17, 2026\" />",
+      "content_text": "UI-manipulating agents are a hack for the fact that APIs aren't as robust as they should be yet. • https://mknepprath.com/writing/screen-scraping-agents-are-a-stopgap",
+      "summary": "UI-manipulating agents are a hack for the fact that APIs aren't as robust as they should be yet.",
+      "date_published": "2026-09-17T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-influencer-to-evangelist-pipeline",
+      "url": "https://mknepprath.com/writing/the-influencer-to-evangelist-pipeline",
+      "title": "The Influencer-to-Evangelist Pipeline",
+      "content_html": "<header>\n        <h1>The Influencer-to-Evangelist Pipeline</h1>\n      </header>\n      <p>\n        <Added>AI companies are hiring the people who built audiences around them.</Added> \n        I actually saw this pattern in tech before: the design\n        influencer-to-platform evangelist pipeline. <Edited>It</Edited> feels\n        very similar.\n      </p>\n      <p>\n        Companies see the value in it but don&apos;t know how to build it on\n        their own, and it&apos;s often easier to just pull someone in who has\n        already started building a community.\n      </p>\n      <ProvenanceKey source=\"my messages, September 12, 2026\" />",
+      "content_text": "Companies see the value in a community but don't know how to build one. • https://mknepprath.com/writing/the-influencer-to-evangelist-pipeline",
+      "summary": "Companies see the value in a community but don't know how to build one.",
+      "date_published": "2026-09-12T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/uncle-charlie-dark-apostle",
@@ -42,6 +222,15 @@
       "date_published": "2026-05-20T15:00:00Z"
     },
     {
+      "id": "https://mknepprath.com/writing/my-notes-as-a-city",
+      "url": "https://mknepprath.com/writing/my-notes-as-a-city",
+      "title": "My Notes as a City",
+      "content_html": "<header>\n        <h1>My Notes as a City</h1>\n      </header>\n      <p>\n        <Added>I built a 3D city out of my Obsidian vault.</Added>\n      </p>\n      <p>\n        <Edited>The goal: use</Edited> my notes as a seed, like a Minecraft\n        seed, to build a map that remains consistent on every load, but\n        grows/changes only as I add more notes or update them.\n      </p>\n      <p>\n        I built it as an Obsidian plugin so I could <Edited>publish it</Edited>.\n      </p>\n      <p>\n        Although I suppose having it map to the actual city I live in may\n        be&hellip; even cooler&hellip; and more useful. Hmmmm.\n      </p>\n      <ProvenanceKey source=\"my messages, March 26–27, 2026\" />",
+      "content_text": "I built a 3D city out of my Obsidian vault. • https://mknepprath.com/writing/my-notes-as-a-city",
+      "summary": "I built a 3D city out of my Obsidian vault.",
+      "date_published": "2026-03-27T15:00:00Z"
+    },
+    {
       "id": "https://mknepprath.com/writing/lily-dex-revisited",
       "url": "https://mknepprath.com/writing/lily-dex-revisited",
       "title": "lily dex, revisited",
@@ -52,6 +241,60 @@
       "date_published": "2026-03-19T15:00:00Z"
     },
     {
+      "id": "https://mknepprath.com/writing/avatar-is-a-biblical-epic",
+      "url": "https://mknepprath.com/writing/avatar-is-a-biblical-epic",
+      "title": "Avatar Is a Biblical Epic",
+      "content_html": "<header>\n        <h1>Avatar Is a Biblical Epic</h1>\n      </header>\n      <p>\n        I figured out on this last viewing that the style of storytelling for\n        these is literally biblical epic.\n      </p>\n      <p>\n        <Added>The sequels get less credit than they deserve.</Added> It does go\n        back to the first one for sure, but it completely subverts the whole\n        white savior arc from the first one in the next two. The main guy being\n        there is almost like a permanent curse on the planet, in a way, and\n        humanity&apos;s presence there is never not depicted as completely evil.\n      </p>\n      <p>\n        <Added>One more thing:</Added> Avatar will be the first $3 billion\n        movie, and it&apos;s because it will slide past that riding on inflation\n        alone.\n      </p>\n      <ProvenanceKey source=\"my messages, December 25, 2025 to January 21, 2026\" />",
+      "content_text": "The storytelling style of the Avatar movies is literally biblical epic. • https://mknepprath.com/writing/avatar-is-a-biblical-epic",
+      "summary": "The storytelling style of the Avatar movies is literally biblical epic.",
+      "date_published": "2025-12-26T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/is-it-a-christmas-movie",
+      "url": "https://mknepprath.com/writing/is-it-a-christmas-movie",
+      "title": "Is It a Christmas Movie?",
+      "content_html": "<header>\n        <h1>Is It a Christmas Movie?</h1>\n      </header>\n      <p>\n        <Added>Every December, someone draws a hard line.</Added> \n        <Edited>They want</Edited> to make a pedantic argument for a line where\n        certain movies fall on one side or the other based on hard Christmas\n        metrics. Whereas I think most are down for it to be more mood or\n        vibes-based. I think people typically talk about movies in the latter\n        way, since genre classifications are so porous in general.\n      </p>\n      <h2 id=\"the-case\">The Case for <Added>Die Hard</Added></h2>\n      <p>\n        <Edited>Even the skeptic</Edited> says &ldquo;all the Christmas\n        stuff,&rdquo; conceding that it&apos;s drenched in Christmas imagery.\n        Aren&apos;t they all there for an office holiday party? That\n        doesn&apos;t typically happen for other holidays. And the plot 100%\n        hinges on it, because he&apos;s banking on the spirit of the holidays\n        backing up his plan. He shows up with a gift!\n      </p>\n      <h2 id=\"genres-stack\">Genres Stack</h2>\n      <p>\n        Shaun of the Dead is horror in theme but comedy in tone, therefore\n        horror/comedy. There&apos;s a pedantic argument for it not being\n        horror, but that&apos;s no fun.\n      </p>\n      <p>\n        <Added>One last tip if you ask an LLM to settle it:</Added> you have to\n        ask without mentioning Christmas, otherwise you&apos;re priming it to\n        answer in that way.\n      </p>\n      <ProvenanceKey source=\"my messages, December 7, 2025\" />",
+      "content_text": "Genre is about mood, not hard Christmas metrics. • https://mknepprath.com/writing/is-it-a-christmas-movie",
+      "summary": "Genre is about mood, not hard Christmas metrics.",
+      "date_published": "2025-12-07T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/godzilla-minus-one-black-and-white",
+      "url": "https://mknepprath.com/writing/godzilla-minus-one-black-and-white",
+      "title": "Godzilla Minus One Should Be Black and White",
+      "content_html": "<header>\n        <h1>Godzilla Minus One Should Be Black and White</h1>\n      </header>\n      <p>\n        I&apos;m completely certain Minus One was meant to be seen in black and\n        white, but I&apos;m not sure the director has ever said this. It looks\n        so much better and makes so much more sense in that format.\n      </p>\n      <p>\n        <Added>It&apos;s also the sequel the original deserved.</Added> Minus\n        One is like they said, &ldquo;what if Raids Again was the worst thing to\n        ever happen to this franchise, and we made what the sequel should&apos;ve\n        actually been if we&apos;d continued the allegory?&rdquo;\n      </p>\n      <ProvenanceKey source=\"my messages, September 5, 2023 and October 22, 2025\" />",
+      "content_text": "Minus One was meant to be seen in black and white. • https://mknepprath.com/writing/godzilla-minus-one-black-and-white",
+      "summary": "Minus One was meant to be seen in black and white.",
+      "date_published": "2025-10-22T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/john-carpenter-should-have-made-westerns",
+      "url": "https://mknepprath.com/writing/john-carpenter-should-have-made-westerns",
+      "title": "John Carpenter Should Have Made Westerns",
+      "content_html": "<header>\n        <h1>John Carpenter Should Have Made Westerns</h1>\n      </header>\n      <p>\n        Weirdly, Vampires and Ghosts of Mars are the films that made something\n        really click for me re: John Carpenter. <Edited>He</Edited> \n        should&apos;ve been one of the great western directors, except that his\n        career lined up with a time when everyone was sick of westerns. So\n        almost all of his films are essentially <Edited>westerns</Edited>, but\n        wearing different genre skins.\n      </p>\n      <p>\n        We should&apos;ve gotten, like, four or five loosely connected\n        Carpenter/Russell westerns, like Leone/Eastwood!\n      </p>\n      <h2 id=\"the-evidence\">The Evidence</h2>\n      <p>\n        <Added>The Blank Check episode on The Ward</Added> is kind of\n        incredible. <Edited>The</Edited> guest is a guy who personally knows\n        him. The guest literally pitched a western to Carpenter, and later\n        reveals that the star they were pitching was, of course, Kurt Russell.\n      </p>\n      <p>\n        <Added>And Vampires almost had the cast for it.</Added> If the two\n        leads had been Kurt Russell and Bruce Campbell, like they were\n        originally planning&hellip; my god, masterpiece.\n      </p>\n      <p>\n        Now I gotta watch Hateful Eight again, which is literally a western\n        that has every single one of these elements, including a Carpenter plot\n        and <Edited>a</Edited> Morricone score&hellip; everything except\n        Carpenter.\n      </p>\n      <h2 id=\"the-sad-version\">The Sad Version</h2>\n      <p>\n        <Added>Of the westerny projects he did take,</Added> \n        <Edited>it</Edited> sounded like it was more that he was pitched them,\n        and then he was like, &ldquo;this sounds kind of westerny, I&apos;ll do\n        it.&rdquo;\n      </p>\n      <p>\n        I really wonder if he kind of feels like a failure because of that. \n        <Edited>He</Edited> never was able to circle back around to what he\n        loved, and really tried to force it in his final couple films in a way\n        that didn&apos;t work for people. It may be the reason he finally gave\n        up to just play video games all the time.\n      </p>\n      <ProvenanceKey source=\"my messages, October 5–22, 2025\" />",
+      "content_text": "Almost all of Carpenter's films are westerns wearing different genre skins. • https://mknepprath.com/writing/john-carpenter-should-have-made-westerns",
+      "summary": "Almost all of Carpenter's films are westerns wearing different genre skins.",
+      "date_published": "2025-10-13T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/nolan-is-closer-to-cameron",
+      "url": "https://mknepprath.com/writing/nolan-is-closer-to-cameron",
+      "title": "Nolan Is Closer to Cameron",
+      "content_html": "<header>\n        <h1>Nolan Is Closer to Cameron</h1>\n      </header>\n      <p>\n        I&apos;m still figuring out my theory on it, but what I&apos;ve got at\n        this point is this: as a filmmaker, Nolan is much closer to James\n        Cameron than, say, a PTA or Scorsese.\n      </p>\n      <p>\n        <Added>\n          Both are engineers of spectacle first. Big concept up front, practical\n          effects, the event of it.\n        </Added> \n        <Edited>I&apos;m hoping</Edited> that now that he got his flowers for\n        pretending to the latter, he&apos;ll swing back in the other direction.\n      </p>\n      <ProvenanceKey source=\"my messages, September 28, 2025\" />",
+      "content_text": "As a filmmaker, Nolan is much closer to James Cameron than to PTA or Scorsese. • https://mknepprath.com/writing/nolan-is-closer-to-cameron",
+      "summary": "As a filmmaker, Nolan is much closer to James Cameron than to PTA or Scorsese.",
+      "date_published": "2025-09-28T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/it-all-comes-down-to-clowning",
+      "url": "https://mknepprath.com/writing/it-all-comes-down-to-clowning",
+      "title": "It All Comes Down to Clowning",
+      "content_html": "<header>\n        <h1>It All Comes Down to Clowning</h1>\n      </header>\n      <p>\n        I think I&apos;m nearing a core truth of a certain type of\n        entertainment media: it all comes down to clowning.\n      </p>\n      <p>\n        <Edited>I just</Edited> watched The Muppet Movie and Superman, and\n        I&apos;m like, these are the same. \n        <Added>\n          Both commit completely to a silly premise without winking at the\n          audience, and that earnestness is the whole trick.\n        </Added>\n      </p>\n      <ProvenanceKey source=\"my messages, July 16, 2025\" />",
+      "content_text": "I think I'm nearing a core truth of a certain type of entertainment. • https://mknepprath.com/writing/it-all-comes-down-to-clowning",
+      "summary": "I think I'm nearing a core truth of a certain type of entertainment.",
+      "date_published": "2025-07-16T15:00:00Z"
+    },
+    {
       "id": "https://mknepprath.com/writing/mad-max-fury-road",
       "url": "https://mknepprath.com/writing/mad-max-fury-road",
       "title": "My Review of Mad Max: Fury Road (2015)",
@@ -60,6 +303,15 @@
       "summary": "My review celebrating the 10th anniversary of Mad Max: Fury Road.",
       "image": "https://mknepprath.com/assets/mad-max-fury-road.jpg",
       "date_published": "2025-05-15T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/what-marvel-lost",
+      "url": "https://mknepprath.com/writing/what-marvel-lost",
+      "title": "What Marvel Lost",
+      "content_html": "<header>\n        <h1>What Marvel Lost</h1>\n      </header>\n      <p>\n        The run through Endgame is still an unparalleled accomplishment. The\n        fact that they didn&apos;t fall apart at any step of the way before that\n        is really something. The road to Endgame is still more impressive due to\n        the insane amount of corporate patience that simply doesn&apos;t exist\n        anywhere else.\n      </p>\n      <p>\n        <Edited>Marvel was</Edited> a studio that had a winning formula and\n        suddenly got stretched way too thin.\n      </p>\n      <h2 id=\"what-happened\">What Happened</h2>\n      <p>\n        Streaming stretched them way too thin, quality was going to take a hit,\n        then the pandemic scrambled all the productions. <Edited>It</Edited> \n        busted their whole machine. I still theorize that Chapek was chosen as\n        the ideal fall guy.\n      </p>\n      <p>\n        <Added>When Marvel finally admitted</Added> \n        <Edited>\n          it had put out &ldquo;well over 100 hours of stories&rdquo; since\n          Endgame, &ldquo;in half the time. That&apos;s too much,&rdquo;\n        </Edited> \n        <Edited>that was</Edited> EXACTLY how I framed the issue.\n      </p>\n      <p>\n        I think Marvel built a legit reality distortion field that resulted in\n        people simply wanting to like them.\n      </p>\n      <h2 id=\"the-unfair-part\">The Unfair Part</h2>\n      <p>\n        I really am frustrated with Disney for tying their diversity campaign\n        with a severe drop in quality. It SUCKS that as soon as the Marvel\n        heroes were less white, the films got precipitously worse. They&apos;ve\n        done even less than nothing to capitalize on the success of Black\n        Panther.\n      </p>\n      <h2 id=\"what-could-have-worked\">What Could Have Worked</h2>\n      <p>\n        Spider-Verse literally trained us all to accept the idea of alt origin\n        stories, but that&apos;s also one of the best movies ever. \n        <Edited>Sony Animation should be</Edited> leading the charge on this\n        universe. They&apos;re literally claiming to do &ldquo;the\n        multiverse,&rdquo; and yet everything looks the same. Like, GO FOR IT.\n      </p>\n      <ProvenanceKey source=\"my messages, November 2023 to January 2026\" />",
+      "content_text": "The run through Endgame is still an unparalleled accomplishment. Then Marvel got stretched way too thin. • https://mknepprath.com/writing/what-marvel-lost",
+      "summary": "The run through Endgame is still an unparalleled accomplishment. Then Marvel got stretched way too thin.",
+      "date_published": "2025-05-06T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/avengers-age-of-ultron",
@@ -80,6 +332,24 @@
       "summary": "Why all these other apps are wrong (except Mem?).",
       "image": "https://mknepprath.com/assets/mem.jpg",
       "date_published": "2025-05-01T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/put-the-tax-on-the-shelf-tag",
+      "url": "https://mknepprath.com/writing/put-the-tax-on-the-shelf-tag",
+      "title": "Put the Tax on the Shelf Tag",
+      "content_html": "<header>\n        <h1>Put the Tax on the Shelf Tag</h1>\n      </header>\n      <p>\n        Now that all the stores are adding digital price tags, it&apos;d be\n        cool if they included tax on the store shelves.\n      </p>\n      <p>\n        <Edited>It</Edited> seems like something one company will do, and then\n        customers will demand the transparency. Although, granted, Amazon\n        could&apos;ve been doing it this whole time, and they still don&apos;t.\n      </p>\n      <ProvenanceKey source=\"my messages, April 29, 2025\" />",
+      "content_text": "Stores are switching to digital price tags. They should include tax. • https://mknepprath.com/writing/put-the-tax-on-the-shelf-tag",
+      "summary": "Stores are switching to digital price tags. They should include tax.",
+      "date_published": "2025-04-29T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-paperclip-maximizer-is-already-here",
+      "url": "https://mknepprath.com/writing/the-paperclip-maximizer-is-already-here",
+      "title": "The Paperclip Maximizer Is Already Here",
+      "content_html": "<header>\n        <h1>The Paperclip Maximizer Is Already Here</h1>\n      </header>\n      <p>\n        <Added>\n          People worry about an AI that turns all matter into paperclips.\n        </Added> \n        The paperclip problem is already here, <Edited>in my opinion</Edited>!\n        Once a corporation reaches a certain size, there&apos;s no longer a\n        human at the wheel. It&apos;s a giant machine with a singular primary\n        goal of delivering value to shareholders. They&apos;re turning all\n        matter into money.\n      </p>\n      <p>\n        I have a longstanding belief that at some threshold of scale, these\n        companies take on a mind of their own, and it&apos;s no longer about the\n        execs at all. So the real question is: what would a short-term\n        profit-motivated zombie do? Pretty much everything makes sense in this\n        context.\n      </p>\n      <h2 id=\"creative-work\">What It Does to Creative Work</h2>\n      <p>\n        In order to get a budget for something, you need to be able to say\n        &ldquo;this change will yield this % improvement <Edited>in</Edited> \n        revenue,&rdquo; and creative work is just totally at odds with that\n        mentality. I can say &ldquo;let&apos;s replace our nasty old logo\n        because people will view us as more competent and friendly,&rdquo; but\n        if I can&apos;t say &ldquo;people will like us 20% more and that will\n        yield a 15% increase in revenue&rdquo; with evidence, then it&apos;s not\n        going anywhere. And that&apos;s just capitalism at its core. It&apos;s a\n        system that can&apos;t handle something that doesn&apos;t math out.\n      </p>\n      <p>\n        It&apos;s capitalist logic: cut until you can&apos;t anymore, until it\n        impacts the bottom line. Spending any more than that is waste, a drag on\n        the shareholders. Mediocrity is a side effect of that.\n      </p>\n      <p>\n        I see it in the fight over public land, as well. Destroy beauty so we\n        can convert it into capital. \n        <Added>Imagine commissioning St. Peter&apos;s Basilica today.</Added> \n        We&apos;d just be like, so we need a big box to put a lot of people in.\n        Great, easy.\n      </p>\n      <h2 id=\"pockets-of-culture\">Pockets of Culture</h2>\n      <p>\n        I&apos;m convinced that for creativity to survive, it&apos;s all about\n        pockets of culture protecting it, because the overarching system will\n        crush it. <Edited>That explains Apple.</Edited>\n      </p>\n      <p>\n        <Added>If you&apos;re starting out in creative work,</Added> \n        <Edited>do good work, and know that</Edited> it&apos;ll be a lot easier\n        if you are somewhere that values that kind of work more.\n      </p>\n      <ProvenanceKey source=\"my messages, March 31 to September 22, 2025\" />",
+      "content_text": "Past a certain size, a corporation is a machine turning all matter into money. • https://mknepprath.com/writing/the-paperclip-maximizer-is-already-here",
+      "summary": "Past a certain size, a corporation is a machine turning all matter into money.",
+      "date_published": "2025-03-31T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/2024",
@@ -132,6 +402,15 @@
       "date_published": "2024-06-07T15:00:00Z"
     },
     {
+      "id": "https://mknepprath.com/writing/rewatches-matter-more",
+      "url": "https://mknepprath.com/writing/rewatches-matter-more",
+      "title": "Rewatches Matter More",
+      "content_html": "<header>\n        <h1>Rewatches Matter More</h1>\n      </header>\n      <p>\n        <Edited>In my opinion, it&apos;s</Edited> infinitely more valuable for\n        a film to hold up to rewatches than whatever the first viewing\n        experience is.\n      </p>\n      <p>\n        <Added>Take Furiosa.</Added> It was very different from Fury Road, and\n        my brain didn&apos;t like that. I really think I&apos;ll be able to\n        watch it without any baggage the second time around. Then I&apos;ll be\n        able to watch them consecutively for the ultimate experience.\n      </p>\n      <p>\n        <Added>It works the other way, too.</Added> Age of Ultron is verging on\n        comfort watch and may end up being a favorite to just put on. And some\n        movies I finish and like, <Edited>and then</Edited> I&apos;m realizing\n        things while thinking about it after that make me like it 10x more.\n      </p>\n      <ProvenanceKey source=\"my messages, June 3, 2024 to September 5, 2025\" />",
+      "content_text": "It's infinitely more valuable for a film to hold up to rewatches than whatever the first viewing experience is. • https://mknepprath.com/writing/rewatches-matter-more",
+      "summary": "It's infinitely more valuable for a film to hold up to rewatches than whatever the first viewing experience is.",
+      "date_published": "2024-06-03T15:00:00Z"
+    },
+    {
       "id": "https://mknepprath.com/writing/the-grand-budapest-hotel",
       "url": "https://mknepprath.com/writing/the-grand-budapest-hotel",
       "title": "My Review of The Grand Budapest Hotel (2014)",
@@ -170,6 +449,15 @@
       "summary": "Navigating the ephemeral nature of digital content.",
       "image": "https://mknepprath.com/assets/zissou-1.jpg",
       "date_published": "2023-12-19T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/twitter-broke-my-trust",
+      "url": "https://mknepprath.com/writing/twitter-broke-my-trust",
+      "title": "Twitter Broke My Trust",
+      "content_html": "<header>\n        <h1>Twitter Broke My Trust</h1>\n      </header>\n      <p>\n        Twitter broke my trust in these centralized platforms when they killed\n        all my apps and bots&hellip; I should write about this, actually.\n      </p>\n      <h2 id=\"before\">Before</h2>\n      <p>\n        I love Twitter. I think it&apos;s pretty powerful. <Edited>I</Edited> \n        discovered/met more interesting people through it than any other\n        platform. <Added>That was 2015, when</Added> I&apos;d been planning an\n        elaborate text adventure game that&apos;d be entirely on Twitter,\n        played by tweeting back and forth with a bot.\n      </p>\n      <p>\n        <Added>\n          That became @familiarlilt. Then came @robot_mk, which\n        </Added> \n        behind the scenes actually predicts more of the conversation, not just\n        the response it tweets. <Added>Then @EveryPkmnCard, and</Added> \n        <Edited>@TheZoneOfTruth, using</Edited> machine learning to generate new\n        TAZ Balance episode intros.\n      </p>\n      <h2 id=\"i-defeated-twitter\">I Defeated Twitter</h2>\n      <p>\n        <Added>In 2020,</Added> I was drafting a blog post called &ldquo;I\n        defeated Twitter,&rdquo; but it ain&apos;t called that anymore. \n        <Edited>I</Edited> discovered that Twitter makes it basically impossible\n        to delete old likes, so I was like, oh, a challenge, here we go.\n      </p>\n      <p>\n        The weird thing to me is not even Twitter has access to those old likes,\n        as far as I can tell. Their JavaScript-less site doesn&apos;t show old\n        likes at all, and their API can&apos;t find them. I&apos;d only gone\n        from, like, 66k likes to 62k.\n      </p>\n      <h2 id=\"after\">After</h2>\n      <p>\n        <Added>\n          Then the API went away, and the bots went with it. The lesson\n          wasn&apos;t about Twitter specifically.\n        </Added> \n        <Edited>I don&apos;t</Edited> think any platforms have good policies\n        around it. Gotta self-host.\n      </p>\n      <ProvenanceKey source=\"my messages, January 2015 to November 2023\" />",
+      "content_text": "Twitter broke my trust in centralized platforms when it killed all my apps and bots. • https://mknepprath.com/writing/twitter-broke-my-trust",
+      "summary": "Twitter broke my trust in centralized platforms when it killed all my apps and bots.",
+      "date_published": "2023-11-21T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/large-language-mayhem",
@@ -245,6 +533,15 @@
       "summary": "In which I coin the term “yassified bullet time”.",
       "image": "https://mknepprath.com/assets/dredd-film.jpeg",
       "date_published": "2022-09-21T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/the-bison-scene-in-prey",
+      "url": "https://mknepprath.com/writing/the-bison-scene-in-prey",
+      "title": "The Bison Scene in Prey",
+      "content_html": "<header>\n        <h1>The Bison Scene in Prey</h1>\n      </header>\n      <blockquote>\n        <p>\n          ⚠︎ This post contains spoilers for Prey (2022).\n        </p>\n      </blockquote>\n      <p>\n        I feel like I could write a diatribe on the bison scene.\n      </p>\n      <p>\n        The first Predator has the scene of them finding the skinned bodies,\n        and it&apos;s terrifying and grotesque. And this is totally meant to\n        call back to that, of course. I even remember thinking: this looks like\n        the work of the Predator, but this doesn&apos;t follow the pattern of\n        how it does things. So there&apos;s this cognitive dissonance created\n        there.\n      </p>\n      <p>\n        <Edited>You&apos;re</Edited> tuned to think only a monster could do\n        this. And then it turns out the monster is conquest. French\n        colonialism.\n      </p>\n      <ProvenanceKey source=\"my messages, August 21, 2022\" />",
+      "content_text": "Prey's bison scene calls back to the first Predator, and then reveals a different monster. • https://mknepprath.com/writing/the-bison-scene-in-prey",
+      "summary": "Prey's bison scene calls back to the first Predator, and then reveals a different monster.",
+      "date_published": "2022-08-21T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/2021",
@@ -562,6 +859,15 @@
       "summary": "Prepare to get robbed.",
       "image": "https://mknepprath.com/assets/detective-comics.jpg",
       "date_published": "2015-04-29T15:00:00Z"
+    },
+    {
+      "id": "https://mknepprath.com/writing/design-is-my-first-love",
+      "url": "https://mknepprath.com/writing/design-is-my-first-love",
+      "title": "Design Is My First Love",
+      "content_html": "<header>\n        <h1>Design Is My First Love</h1>\n      </header>\n      <p>\n        I owe any progress I&apos;ve made career-wise to teaching myself to\n        code, but design is my first love.\n      </p>\n      <p>\n        I do dev/design, but my position has been leaning more dev, so I&apos;ve\n        been looking for design-related things to fill that void in my free\n        time. Posting stuff on Dribbble and whatnot, too. I&apos;ve been\n        planning an elaborate text adventure game that&apos;d be entirely on\n        Twitter, played by tweeting back and forth with a bot.\n      </p>\n      <p>\n        There&apos;s so much to learn in the web, I&apos;m not sure where I need\n        to stop and focus on bringing it back to design. \n        <Edited>I have a feeling in the back of my</Edited> head that I could be\n        doing something bigger. I&apos;m confident I have what it takes, but\n        <Edited> I</Edited> need an outlet.\n      </p>\n      <p>\n        <Added>Someone told me</Added> \n        <Edited>you get hired because of what you do outside of work.</Edited> \n        Totally true.\n      </p>\n      <h2 id=\"since-then\">Since Then</h2>\n      <p>\n        <Added>In 2018, I was applying for</Added> \n        <Edited>\n          a design systems role, which I&apos;d love to do, but since I&apos;d\n          been a React dev for the past few years, my portfolio was pretty\n          design-lite.\n        </Edited>\n      </p>\n      <p>\n        <Added>The next year I landed a job where</Added> \n        I<Edited>&apos;m</Edited> the first developer they&apos;ve hired with a\n        design background, so they&apos;re leaning on me for that expertise. \n        <Added>By 2022,</Added> <Edited>I was</Edited> really zeroing in on\n        places with design systems teams that are looking for engineers to work\n        on them, building or maintaining.\n      </p>\n      <p>\n        <Added>The need hasn&apos;t gone away.</Added> The interfaces I work on\n        were previously built by engineers with no design background and no UI\n        design principles. <Edited>I</Edited> kind of think the rise of JS\n        frameworks like React caused this. <Edited>It</Edited> didn&apos;t need\n        to, but it enabled a bunch of backend engineers to play front-end\n        engineer without any of the knowledge of UI design, usability or\n        accessibility.\n      </p>\n      <ProvenanceKey source=\"my messages, January 2015 to June 2024\" />",
+      "content_text": "I owe any progress I've made career-wise to teaching myself to code, but design is my first love. • https://mknepprath.com/writing/design-is-my-first-love",
+      "summary": "I owe any progress I've made career-wise to teaching myself to code, but design is my first love.",
+      "date_published": "2015-01-27T15:00:00Z"
     },
     {
       "id": "https://mknepprath.com/writing/giant-portraits",
