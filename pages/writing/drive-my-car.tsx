@@ -4,7 +4,7 @@ import { ReactNode } from "react";
 
 export const meta: Meta = {
   published: true,
-  publishedAt: "2025-11-17",
+  publishedAt: "2024-12-12",
   summary:
     "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
   tags: ["film"],
@@ -23,17 +23,17 @@ export default function DriveMyCar(): ReactNode {
       </header>
       <p>
         Perhaps too pedantic, but I don&apos;t think this film is about grief.
-        Grief is the setting or backdrop, like Hiroshima, which itself is cast
-        as grief incarnate as they walk the Axis of Peace. It&apos;s the world
-        this story takes place within. Perhaps it&apos;s the world all stories
-        take place within.
+        Grief serves as the setting for this film, much like Hiroshima itself,
+        which is portrayed as grief incarnate as the characters walk the Axis of
+        Peace. Grief is the world this story inhabits. Perhaps it&apos;s the
+        world all stories inhabit.
       </p>
       <p>
         I take Hamaguchi&apos;s addition of Uncle Vanya as him handing us the
-        key. Uncle Vanya is not directly about grief, but about the constant
-        underlying pain and sorrow that trips us up in our search for connection
-        and meaning. Obviously, the setting is significant, but as the viewer,
-        we shouldn&apos;t stop there.
+        key. Uncle Vanya is not directly about grief but about the constant,
+        underlying pain and sorrow that trip us all up in our search for
+        connection and meaning. The setting is significant, but as viewers, we
+        shouldn&apos;t stop there.
       </p>
       <h2 id="its-about-relationships">It&apos;s About Relationships</h2>
       <p>
@@ -47,8 +47,8 @@ export default function DriveMyCar(): ReactNode {
         <Added>The car is where it all happens.</Added> It is his dead wife
         he&apos;s talking to <Edited>on the tapes</Edited>. And it&apos;s not
         just a driver, it&apos;s like someone entering a sacred space where he
-        spends a lot of time. <Edited>Later,</Edited> he doesn&apos;t talk to the tape in that
-        part, because it&apos;s her, and he&apos;s still hurt.
+        spends a lot of time. <Edited>Later,</Edited> he doesn&apos;t talk to
+        the tape in that part, because it&apos;s her, and he&apos;s still hurt.
       </p>
       <p>
         Story and sex are intertwined for Oto, and him in the role is her
@@ -56,14 +56,12 @@ export default function DriveMyCar(): ReactNode {
       </p>
       <p>
         <Added>When the two of them finally break,</Added> she hugs him, not
-        vice versa. <Edited>They&apos;re</Edited> quite the found father-daughter
-        pair.
+        vice versa. <Edited>They&apos;re</Edited> quite the found
+        father-daughter pair.
       </p>
       <h2 id="double-features">Double Features</h2>
       <ul>
-        <li>
-          Paris, Texas (1984). Probably a great double feature.
-        </li>
+        <li>Paris, Texas (1984). Probably a great double feature.</li>
         <li>
           Perfect Days (2023). Seeing the vehicle driving around is so
           reminiscent of it.
@@ -81,7 +79,7 @@ export default function DriveMyCar(): ReactNode {
         I know nothing about Uncle Vanya, so I&apos;m coming out of this with
         the assumption that there&apos;s a whole layer I&apos;m missing here.
       </p>
-      <ProvenanceKey source="my notes, 2025" />
+      <ProvenanceKey source="my notes and Letterboxd review, December 2024" />
     </BlogPage>
   );
 }
