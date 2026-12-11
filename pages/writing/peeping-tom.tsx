@@ -30,9 +30,9 @@ export default function PeepingTom(): ReactNode {
         What a film! Imagine making <i>The Red Shoes</i>, then creating a
         spiritual sequel where you turn the camera on yourself, only to be
         roundly rejected for it. Director Michael Powell voices Mark&apos;s
-        father. We hear his father&apos;s voice at times. Speaking of stand-ins,
-        does Powell see Mark as a stand-in for himself? I have to imagine that
-        hurt a bit. Time has finally caught up with it. It rules.
+        father. We literally hear his father&apos;s voice at times. Speaking of
+        stand-ins, does Powell see Mark as a stand-in for himself? I have to
+        imagine that hurt a bit. Time has finally caught up with it. It rules.
       </p>
       <h2 id="a-life-condensed">A Life Condensed</h2>
       <p>

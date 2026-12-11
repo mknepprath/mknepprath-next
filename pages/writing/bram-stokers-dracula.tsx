@@ -22,8 +22,8 @@ export default function BramStokersDracula(): ReactNode {
         <h1>{meta.title}</h1>
       </header>
       <p>
-        How much is The Lord of the Rings trilogy indebted to this one film?
-        Think of that beautiful opening battle scene, Dracula&apos;s
+        Seriously, how much is The Lord of the Rings trilogy indebted to this
+        one film? Think of that beautiful opening battle scene, Dracula&apos;s
         ever-watching eyes, and, yes, Renfield as a proto-Gollum, all the way
         down to his voice.
       </p>
@@ -44,9 +44,10 @@ export default function BramStokersDracula(): ReactNode {
       </p>
       <h2 id="book-vs-film">Book vs. Film</h2>
       <p>
-        I had just read the book, and I couldn&apos;t imagine watching this
-        without having read it. As a reader of the book, I appreciate how loyal
-        this is to the letters and diaries, but it&apos;s not that cinematic.
+        I had just read the book, and I honestly couldn&apos;t imagine watching
+        this without having read it. As a reader of the book, I appreciate how
+        loyal this is to the letters and diaries, but it&apos;s not that
+        cinematic.
       </p>
       <ul>
         <li>
@@ -66,16 +67,17 @@ export default function BramStokersDracula(): ReactNode {
       <ul>
         <li>
           The mismatched shadows are supposed to be a trick, but they&apos;re
-          annoying.
+          kinda annoying.
         </li>
         <li>The castle looks like a giant man on a throne, no?</li>
         <li>Absinthe, zoomed in to SIN.</li>
         <li>
-          The old Oldman makeup is pretty accurate to how he&apos;s aged in real
-          life.
+          The old Oldman makeup is actually pretty accurate to how he&apos;s
+          aged in real life.
         </li>
         <li>
-          What is this American accent?? What?? Keanu disappears for too long.
+          What is this American accent?? What?? Keanu kinda disappears for too
+          long.
         </li>
       </ul>
       <p>I think it&apos;s a flawed adaptation.</p>

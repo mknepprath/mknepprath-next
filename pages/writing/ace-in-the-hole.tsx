@@ -22,7 +22,7 @@ export default function AceInTheHole(): ReactNode {
       </header>
       <p>
         How much is this about place? This area is meaningless but quickly
-        becomes the most important area. Now it&apos;s haunted.
+        becomes the most important area. Now it&apos;s literally haunted.
       </p>
       <p>
         I&apos;ve officially watched a movie so good I&apos;ve been telling a

@@ -6,7 +6,7 @@ export const meta: Meta = {
   published: true,
   publishedAt: "2026-12-02",
   summary:
-    "Hitchcock built a career on the irony of discussing murder with casual indifference.",
+    "Hitchcock really built a career on the irony of discussing murder with casual indifference.",
   tags: ["film"],
   title: "Strangers on a Train, Book and Film",
 };
@@ -57,8 +57,8 @@ export default function StrangersOnATrain(): ReactNode {
           him.)
         </li>
         <li>
-          Guy is Bruno&apos;s father in this. Kind of. Bruno asks for money from
-          his father like Miriam asks Guy. Carlotta was Bruno&apos;s
+          Guy is basically Bruno&apos;s father in this. Kind of. Bruno asks for
+          money from his father like Miriam asks Guy. Carlotta was Bruno&apos;s
           father&apos;s redhead like Miriam is to Guy.
         </li>
         <li>
