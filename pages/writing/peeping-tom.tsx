@@ -23,15 +23,17 @@ export default function PeepingTom(): ReactNode {
       </header>
       <p>
         I went into this completely ignorant, and the first film that came to
-        mind was <i>The Red Shoes</i>. When his neighbor visited, I was like,
-        why does this feel like an even darker Red Shoes? Then Moira herself
-        appeared, and I transcended through the ceiling.
+        mind was <i>The Red Shoes</i>. When Mark Lewis&apos;s neighbor visited,
+        I was like, why does this feel like an even darker Red Shoes? Then Moira
+        Shearer herself appeared, and I transcended through the ceiling.
       </p>
       <p>
         What a film! Imagine making <i>The Red Shoes</i>, then creating a
         spiritual sequel where you turn the camera on yourself, only to be
-        roundly rejected for it. I have to imagine that hurt a bit. Time has
-        finally caught up with it. It rules.
+        roundly rejected for it. Director Michael Powell voices Mark&apos;s
+        father. We literally hear his father&apos;s voice at times. Speaking of
+        stand-ins, does Powell see Mark as a stand-in for himself? I have to
+        imagine that hurt a bit. Time has finally caught up with it. It rules.
       </p>
       <h2 id="a-life-condensed">A Life Condensed</h2>
       <p>
@@ -41,11 +43,6 @@ export default function PeepingTom(): ReactNode {
         his origin story as a villain, like he was handed a signature weapon.
         The child on camera is him, now pointing the camera at them from the
         screen.
-      </p>
-      <p>
-        Speaking of stand-ins, does Powell see him as a stand-in for himself?
-        Michael Powell voices the father. We literally hear his father&apos;s
-        voice at times.
       </p>
       <blockquote>
         <p>&ldquo;Whatever I photograph, I always lose.&rdquo;</p>
