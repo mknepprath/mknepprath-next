@@ -18,6 +18,15 @@ const posts: PostListItem[] = [
     "title": "Sympathetic Villains Aren't New"
   },
   {
+    "date": "2026-12-02",
+    "id": "strangers-on-a-train",
+    "summary": "Hitchcock built a career on the irony of discussing murder with casual indifference.",
+    "tags": [
+      "film"
+    ],
+    "title": "Strangers on a Train, Book and Film"
+  },
+  {
     "date": "2026-11-21",
     "id": "digital-only-made-us-renters",
     "summary": "Going digital-only was an anti-consumer move from the beginning.",
