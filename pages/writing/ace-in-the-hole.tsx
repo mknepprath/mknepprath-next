@@ -5,8 +5,7 @@ import { ReactNode } from "react";
 export const meta: Meta = {
   published: true,
   publishedAt: "2025-09-05",
-  summary:
-    "What lingers isn't supernatural but silhouette.",
+  summary: "What lingers isn't supernatural but silhouette.",
   tags: ["film"],
   title: "Ace in the Hole Taught Me What a Haunting Is",
 };
@@ -23,7 +22,7 @@ export default function AceInTheHole(): ReactNode {
       </header>
       <p>
         How much is this about place? This area is meaningless but quickly
-        becomes the most important area. Now it&apos;s literally haunted.
+        becomes the most important area. Now it&apos;s haunted.
       </p>
       <p>
         I&apos;ve officially watched a movie so good I&apos;ve been telling a
@@ -55,8 +54,8 @@ export default function AceInTheHole(): ReactNode {
         Hole.)
       </p>
       <p>
-        <Added>Two lines stuck with me:</Added> &ldquo;Tell him we&apos;ll
-        have a big coming-out party for him,&rdquo; and, once it&apos;s over,
+        <Added>Two lines stuck with me:</Added> &ldquo;Tell him we&apos;ll have
+        a big coming-out party for him,&rdquo; and, once it&apos;s over,
         &ldquo;The circus is over.&rdquo;
       </p>
       <ProvenanceKey source="my notes, Letterboxd review and messages, September 2025" />

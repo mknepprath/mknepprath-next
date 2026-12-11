@@ -22,8 +22,8 @@ export default function BramStokersDracula(): ReactNode {
         <h1>{meta.title}</h1>
       </header>
       <p>
-        Seriously, how much is The Lord of the Rings trilogy indebted to this
-        one film? Think of that beautiful opening battle scene, Dracula&apos;s
+        How much is The Lord of the Rings trilogy indebted to this one film?
+        Think of that beautiful opening battle scene, Dracula&apos;s
         ever-watching eyes, and, yes, Renfield as a proto-Gollum, all the way
         down to his voice.
       </p>
@@ -31,23 +31,22 @@ export default function BramStokersDracula(): ReactNode {
         The sheer audacity of this whole thing will probably grow on me, but I
         do have some mixed feelings about how this was adapted. I know
         that&apos;s annoying! I loved seeing scenes from the book I&apos;d never
-        seen on film before, but I thought the book handled many of them so
-        much better (and creepier??).
+        seen on film before, but I thought the book handled many of them so much
+        better (and creepier??).
       </p>
       <p>
         For instance, the line, &ldquo;We&apos;ve all become God&apos;s mad
         men,&rdquo; hits so hard in the book because it&apos;s said when the
-        characters are coming to terms with the reality of vampirism and
-        realize how isolated they are from civilization due to their shared
+        characters are coming to terms with the reality of vampirism and realize
+        how isolated they are from civilization due to their shared
         &ldquo;delusion&rdquo; that is Dracula. In the film, it&apos;s a
         post-battle quip.
       </p>
       <h2 id="book-vs-film">Book vs. Film</h2>
       <p>
-        I had just read the book, and I honestly couldn&apos;t imagine watching
-        this without having read it. As a reader of the book, I appreciate how
-        loyal this is to the letters and diaries, but it&apos;s not that
-        cinematic.
+        I had just read the book, and I couldn&apos;t imagine watching this
+        without having read it. As a reader of the book, I appreciate how loyal
+        this is to the letters and diaries, but it&apos;s not that cinematic.
       </p>
       <ul>
         <li>
@@ -67,19 +66,19 @@ export default function BramStokersDracula(): ReactNode {
       <ul>
         <li>
           The mismatched shadows are supposed to be a trick, but they&apos;re
-          kinda annoying.
+          annoying.
         </li>
         <li>The castle looks like a giant man on a throne, no?</li>
         <li>Absinthe, zoomed in to SIN.</li>
         <li>
-          The old Oldman makeup is actually pretty accurate to how he&apos;s
-          aged in real life.
+          The old Oldman makeup is pretty accurate to how he&apos;s aged in real
+          life.
         </li>
-        <li>What is this American accent?? What?? Keanu kinda disappears for too long.</li>
+        <li>
+          What is this American accent?? What?? Keanu disappears for too long.
+        </li>
       </ul>
-      <p>
-        I think it&apos;s a flawed adaptation.
-      </p>
+      <p>I think it&apos;s a flawed adaptation.</p>
       <ProvenanceKey source="my notes and Letterboxd review, October 2024" />
     </BlogPage>
   );

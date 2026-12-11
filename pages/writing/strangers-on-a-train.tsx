@@ -22,14 +22,16 @@ export default function StrangersOnATrain(): ReactNode {
         <h1>{meta.title}</h1>
       </header>
       <p>
-        Hitchcock really built an entire career on the irony of discussing
-        murder with casual indifference. His favorite thing is people talking
+        Hitchcock built an entire career on the irony of discussing murder with
+        casual indifference. His favorite thing is people talking
         matter-of-factly about murder. The dinner party scene, discussing murder
         with Cunningham (gun) and Anderson (poison), is very much in
         conversation with Shadow of a Doubt.
       </p>
       <blockquote>
-        <p>&ldquo;I don&apos;t think that&apos;s a nice way to make money.&rdquo;</p>
+        <p>
+          &ldquo;I don&apos;t think that&apos;s a nice way to make money.&rdquo;
+        </p>
       </blockquote>
       <p>
         <Edited>
@@ -55,8 +57,8 @@ export default function StrangersOnATrain(): ReactNode {
           him.)
         </li>
         <li>
-          Guy is basically Bruno&apos;s father in this. Kind of. Bruno asks for
-          money from his father like Miriam asks Guy. Carlotta was Bruno&apos;s
+          Guy is Bruno&apos;s father in this. Kind of. Bruno asks for money from
+          his father like Miriam asks Guy. Carlotta was Bruno&apos;s
           father&apos;s redhead like Miriam is to Guy.
         </li>
         <li>
@@ -71,13 +73,12 @@ export default function StrangersOnATrain(): ReactNode {
           in her glasses.
         </li>
         <li>
-          (In the book, it would certainly be doing more than the Tunnel of
-          Love if not for the Hays Code.)
+          (In the book, it would certainly be doing more than the Tunnel of Love
+          if not for the Hays Code.)
         </li>
         <li>
           &ldquo;I&apos;ve just been talking to your shadow,&rdquo; Babs says,
-          while Anne talks to his shadow self. They&apos;re his shoulder
-          angels.
+          while Anne talks to his shadow self. They&apos;re his shoulder angels.
         </li>
         <li>
           Bruno draws up murder plans like Guy&apos;s architecture drawings.
@@ -88,8 +89,8 @@ export default function StrangersOnATrain(): ReactNode {
           got me acting like a criminal.&rdquo;
         </li>
         <li>
-          Guy catches his reflection a number of times and looks
-          frightened, grim.
+          Guy catches his reflection a number of times and looks frightened,
+          grim.
         </li>
       </ul>
       <h2 id="other-notes">Other Notes</h2>
