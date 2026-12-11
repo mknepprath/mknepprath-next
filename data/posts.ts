@@ -18,6 +18,15 @@ const posts: PostListItem[] = [
     "title": "Sympathetic Villains Aren't New"
   },
   {
+    "date": "2026-12-02",
+    "id": "strangers-on-a-train",
+    "summary": "Hitchcock built a career on the irony of discussing murder with casual indifference.",
+    "tags": [
+      "film"
+    ],
+    "title": "Strangers on a Train, Book and Film"
+  },
+  {
     "date": "2026-11-21",
     "id": "digital-only-made-us-renters",
     "summary": "Going digital-only was an anti-consumer move from the beginning.",
@@ -56,6 +65,15 @@ const posts: PostListItem[] = [
       "ai"
     ],
     "title": "The Sepiafication of Generated Software"
+  },
+  {
+    "date": "2026-10-31",
+    "id": "the-haunted-house",
+    "summary": "Counterfeit money, counterfeit ghosts, and Keaton being deeply nerdy about film.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Haunted House Is a Precursor to Sherlock Jr."
   },
   {
     "date": "2026-10-30",
@@ -146,6 +164,15 @@ const posts: PostListItem[] = [
     "image": "/assets/2025-in-review-1.jpg",
     "summary": "A look at my accomplishments during the past year.",
     "title": "2025 in Review"
+  },
+  {
+    "date": "2026-05-04",
+    "id": "the-thing",
+    "summary": "Every time I put on The Thing, I realize I don't actually know where it's heading.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Thing Is Infinitely Rewatchable"
   },
   {
     "date": "2026-03-27",
@@ -268,6 +295,33 @@ const posts: PostListItem[] = [
     "image": "/assets/2024-in-review-6.jpg",
     "summary": "A look at my accomplishments during the past year.",
     "title": "2024 in Review"
+  },
+  {
+    "date": "2024-12-19",
+    "id": "rrr",
+    "summary": "Tigers, wolves, Naatu Naatu, and the scenes in RRR that only hit on a rewatch.",
+    "tags": [
+      "film"
+    ],
+    "title": "RRR Is Way Too Ambitious"
+  },
+  {
+    "date": "2024-12-12",
+    "id": "drive-my-car",
+    "summary": "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
+    "tags": [
+      "film"
+    ],
+    "title": "Drive My Car Isn't About Grief"
+  },
+  {
+    "date": "2024-10-23",
+    "id": "sherlock-jr",
+    "summary": "My favorite film, my most-watched film, and a key to the language of cinema.",
+    "tags": [
+      "film"
+    ],
+    "title": "Sherlock, Jr. at 100"
   },
   {
     "date": "2024-10-23",

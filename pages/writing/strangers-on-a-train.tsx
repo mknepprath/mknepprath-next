@@ -42,18 +42,37 @@ export default function StrangersOnATrain(): ReactNode {
       <h2 id="doubles">Doubles</h2>
       <ul>
         <li>
-          It&apos;s just the two main dudes. We follow their shoes until they
-          accidentally touch.
+          It&apos;s just the two main dudes, Guy Haines and Bruno Anthony. We
+          follow their shoes until they accidentally touch.
+        </li>
+        <li>
+          (In the book, Bruno is described as having an &ldquo;old fashioned
+          foot,&rdquo; which might be why that style of shoe was chosen.)
+        </li>
+        <li>
+          (In the book, Guy feels safe confiding in Bruno as a fellow
+          &ldquo;degenerate&rdquo; in a way, which then is what curdles back on
+          him.)
         </li>
         <li>
           Guy is basically Bruno&apos;s father in this. Kind of. Bruno asks for
-          money from his father like Miriam asks Guy. Carlotta was his
-          father&apos;s redhead like Miriam is to him.
+          money from his father like Miriam asks Guy. Carlotta was Bruno&apos;s
+          father&apos;s redhead like Miriam is to Guy.
+        </li>
+        <li>
+          <Edited>
+            (In the book, Guy is an architect, and Bruno&apos;s father is
+            murdered.)
+          </Edited>
         </li>
         <li>
           Bruno sees Miriam every time he sees Babs, and the music plays. Her
           similar appearance becomes a part of it: the lighter, the reflection
           in her glasses.
+        </li>
+        <li>
+          (In the book, it would certainly be doing more than the Tunnel of
+          Love if not for the Hays Code.)
         </li>
         <li>
           &ldquo;I&apos;ve just been talking to your shadow,&rdquo; Babs says,
@@ -73,25 +92,6 @@ export default function StrangersOnATrain(): ReactNode {
           frightened, grim.
         </li>
       </ul>
-      <h2 id="the-book">The Book</h2>
-      <ul>
-        <li>
-          <Edited>Guy is an architect in the book, and the father is murdered.</Edited>
-        </li>
-        <li>
-          In the book, he feels safe confiding in Bruno as a fellow
-          &ldquo;degenerate&rdquo; in a way, which then is what curdles back on
-          him.
-        </li>
-        <li>
-          Bruno is described as having an &ldquo;old fashioned foot,&rdquo;
-          which might be why that style of shoe was chosen.
-        </li>
-        <li>
-          It would certainly be doing more than the Tunnel of Love if not for
-          the Hays Code. That part is in the book.
-        </li>
-      </ul>
       <h2 id="other-notes">Other Notes</h2>
       <ul>
         <li>
@@ -99,7 +99,7 @@ export default function StrangersOnATrain(): ReactNode {
           Ferris wheel in the background. How??
         </li>
         <li>The strangulation reflected in her glasses. Brilliant shot.</li>
-        <li>Babs: Hitchcock gave a Hitchcock his stand-in role.</li>
+        <li>Babs serves as the audience&apos;s stand-in.</li>
         <li>
           The Challengers shot: heads going back and forth during tennis while
           Bruno stares directly at him.
