@@ -27,7 +27,7 @@ export default function RRR(): ReactNode {
         where you can&apos;t help but cheer for what&apos;s happening in the
         scenes, and behind them. <Added>And yet it pulls it off.</Added> The
         movie is off-the-wall bonkers, which could&apos;ve been enough, but it
-        also feels&hellip; important? Like Everything Everywhere, it does
+        also feels&hellip; important? Like Everything Everywhere, it kinda does
         everything and lets itself get weird but also has depth in what
         it&apos;s communicating and commemorating.
       </p>
@@ -46,10 +46,11 @@ export default function RRR(): ReactNode {
         his wife&apos;s blood dripping down his face, facing Bheem, who has
         spent much of the movie chasing <i>him</i> down (&ldquo;The shepherd has
         come to Delhi to begin his hunt.&rdquo;). The tiger chasing Bheem
-        represents&hellip; he himself. Bheem&apos;s friend Lacchu refers to him
-        as a tiger during the interrogation scene: &ldquo;A dog can never outrun
-        a tiger.&rdquo; Bheem spends a pivotal scene with stripes on his face
-        and stabs Ram with makeshift claws. It&apos;s all there.
+        represents&hellip; he himself. Bheem&apos;s friend Lacchu literally
+        refers to him as a tiger during the interrogation scene: &ldquo;A dog
+        can never outrun a tiger.&rdquo; Bheem spends a pivotal scene with
+        stripes on his face and stabs Ram with makeshift claws. It&apos;s all
+        there.
       </p>
       <blockquote>
         <p>
