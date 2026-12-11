@@ -60,7 +60,7 @@ export default function BramStokersDracula(): ReactNode {
         </li>
         <li>
           Mina has a lot more agency here, which is good, but it also
-          compromises her. Mina gets the final moment.
+          compromises her. In the book, Mina gets the final moment.
         </li>
       </ul>
       <h2 id="other-notes">Other Notes</h2>
