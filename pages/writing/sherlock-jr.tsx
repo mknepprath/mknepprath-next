@@ -61,8 +61,9 @@ export default function SherlockJr(): ReactNode {
       <p>
         <Edited>
           And so many great little gags. He hands his love interest the
-          magnifying glass to inspect her ring. The butler may be the funniest
-          character in this, aside from Buster. All the title cards are bangers:
+          magnifying glass to inspect her ring. The butler may legit be the
+          funniest character in this, aside from Buster. All the title cards are
+          bangers:
         </Edited>
       </p>
       <blockquote>
