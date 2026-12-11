@@ -35,20 +35,17 @@ export default function AceInTheHole(): ReactNode {
         what&apos;s left is trash, signage, and pain.
       </p>
       <p>
-        &ldquo;Ancient Curse Entombs Man&rdquo; can be taken as a critique of
-        humanity, even. The curse is our hunger for sensationalism at any cost,
-        including the exploitation of human suffering. Leo was digging for
-        pottery, so he himself was exploiting the &ldquo;ancient curse,&rdquo;
-        which is not Native American spirits, but what happened to them and by
-        whom. All the Indian curios: the shop is evidence of a previous party
-        generated from a great tragedy.
-      </p>
-      <p>
         At first I thought this was where the story ends, but then I realized
         it&apos;s also where it begins: a curio shop on emptied land,
-        capitalizing on the tragedy that cleared it out. Tatum leaves a gash in
-        New Mexico on top of the one that was already there, the one he framed
-        his story around to begin with.
+        capitalizing on the tragedy that cleared it out. &ldquo;Ancient Curse
+        Entombs Man&rdquo; can be taken as a critique of humanity, even. The
+        curse is our hunger for sensationalism at any cost, including the
+        exploitation of human suffering. Leo was digging for pottery, so he
+        himself was exploiting the &ldquo;ancient curse,&rdquo; which is not
+        Native American spirits, but what happened to them and by whom. All the
+        Indian curios: the shop is evidence of a previous party generated from a
+        great tragedy. Tatum leaves a gash in New Mexico on top of the one that
+        was already there, the one he framed his story around to begin with.
       </p>
       <p>
         Tatum is a real schmuck. <Edited>He adds</Edited> six extra days in the
