@@ -23,9 +23,9 @@ export default function SherlockJr(): ReactNode {
       </header>
       <p>
         <Edited>Buster Keaton&apos;s Sherlock Jr. is</Edited> a film made for
-        film nerds before film nerds existed. The comedy here is literally
-        timeless. The tricks they pull would be considered fun and inventive{" "}
-        <i>today</i>, let alone nearly one hundred years ago.
+        film nerds before film nerds existed. The comedy here is timeless. The
+        tricks they pull would be considered fun and inventive <i>today</i>, let
+        alone nearly one hundred years ago.
       </p>
       <p>
         Keaton defined a language of cinema, and in doing so became a key that
@@ -61,31 +61,31 @@ export default function SherlockJr(): ReactNode {
       <p>
         <Edited>
           And so many great little gags. He hands his love interest the
-          magnifying glass to inspect her ring. The butler may legit be the
-          funniest character in this, aside from Buster. All the title cards are
-          bangers:
+          magnifying glass to inspect her ring. The butler may be the funniest
+          character in this, aside from Buster. All the title cards are bangers:
         </Edited>
       </p>
       <blockquote>
         <p>
-          &ldquo;That&apos;s a detective. When he&apos;s dead I&apos;ll put you in
-          there.&rdquo;
+          &ldquo;That&apos;s a detective. When he&apos;s dead I&apos;ll put you
+          in there.&rdquo;
         </p>
       </blockquote>
       <p>
-        <Edited>The film-nerd stuff goes all the way to</Edited> the posters
-        out front. Part of Sherlock Jr. takes place in front of a movie theater,
-        and I found the movies that have posters there. Sherlock Jr. came out in
-        the first half of &apos;24, so these are likely films that were actually
+        <Edited>The film-nerd stuff goes all the way to</Edited> the posters out
+        front. Part of Sherlock Jr. takes place in front of a movie theater, and
+        I found the movies that have posters there. Sherlock Jr. came out in the
+        first half of &apos;24, so these are likely films that were actually
         playing while they shot it.
       </p>
       <p>
         <Edited>Six posters are identifiable</Edited>: Mud and Sand, The Fog, A
         Wife&apos;s Romance, Strangers of the Night, Rouged Lips and
-        Scaramouche. All <Edited>are</Edited> for Metro Pictures films. This
-        was before the Paramount decision, so Metro Pictures could dictate that
-        this theater only play their films. There is also a signed portrait
-        that reads, &ldquo;Cordially Mary Pickford.&rdquo; <Edited>
+        Scaramouche. All <Edited>are</Edited> for Metro Pictures films. This was
+        before the Paramount decision, so Metro Pictures could dictate that this
+        theater only play their films. There is also a signed portrait that
+        reads, &ldquo;Cordially Mary Pickford.&rdquo;{" "}
+        <Edited>
           Three more posters to the right of the entryway are hard to make out.
         </Edited>{" "}
         I added A Wife&apos;s Romance (1923) to Letterboxd so I could{" "}
@@ -97,9 +97,10 @@ export default function SherlockJr(): ReactNode {
       <p>
         Per the dated receipt at the beginning, the events of Sherlock Jr. take
         place on 10/23/1924, <Edited>so I&apos;ve declared</Edited> October 23
-        to be Buster Keaton Day. <Added>On the first one, its centennial,</Added>{" "}
-        Sherlock Jr. became the film I&apos;ve seen the most times in a single
-        day. Happy 100 years to a legend. Watch some Buster Keaton!
+        to be Buster Keaton Day.{" "}
+        <Added>On the first one, its centennial,</Added> Sherlock Jr. became the
+        film I&apos;ve seen the most times in a single day. Happy 100 years to a
+        legend. Watch some Buster Keaton!
       </p>
       <ProvenanceKey source="my notes, Letterboxd and messages, May 2023 to March 2026" />
     </BlogPage>
