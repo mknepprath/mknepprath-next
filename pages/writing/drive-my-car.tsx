@@ -3,7 +3,7 @@ import { Added, Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
-  published: true,
+  published: false,
   publishedAt: "2024-12-12",
   summary:
     "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
