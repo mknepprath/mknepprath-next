@@ -22,34 +22,17 @@ export default function AceInTheHole(): ReactNode {
         <h1>{meta.title}</h1>
       </header>
       <p>
-        I&apos;ve officially watched a movie so good I&apos;ve been telling a
-        bunch of people about it: Ace in the Hole (1951).
-      </p>
-      <p>
-        After watching countless supernatural horror films, it was this one
-        that taught me the true meaning of a haunting. What lingers isn&apos;t
-        supernatural but silhouette; the hole created by the evidence of life
-        absent life. The most striking moment is when the party stops: the
-        crowds clear out, and what&apos;s left is trash, signage, and pain.
-      </p>
-      <p>
-        At first I thought this was where the story ends, but then I realized
-        it&apos;s also where it begins: a curio shop on emptied land,
-        capitalizing on the tragedy that cleared it out. Tatum leaves a gash in
-        New Mexico on top of the one that was already there, the one he framed
-        his story around to begin with: &ldquo;Ancient Curse Entombs Man.&rdquo;
-      </p>
-      <h2 id="the-curse">The Curse</h2>
-      <p>
         How much is this about place? This area is meaningless but quickly
         becomes the most important area. Now it&apos;s literally haunted.
       </p>
       <p>
-        Tatum is a real schmuck. <Edited>He adds</Edited> six extra days in the
-        hole to make the story better, and he&apos;s incentivizing others to
-        also want that. He gambled with a man&apos;s life thinking he had an
-        out, or at least that it&apos;d be no problem. (Oh my gosh, Ace in the
-        Hole.)
+        I&apos;ve officially watched a movie so good I&apos;ve been telling a
+        bunch of people about it: Ace in the Hole (1951). After watching
+        countless supernatural horror films, it was this one that taught me the
+        true meaning of a haunting. What lingers isn&apos;t supernatural but
+        silhouette; the hole created by the evidence of life absent life. The
+        most striking moment is when the party stops: the crowds clear out, and
+        what&apos;s left is trash, signage, and pain.
       </p>
       <p>
         &ldquo;Ancient Curse Entombs Man&rdquo; can be taken as a critique of
@@ -59,6 +42,20 @@ export default function AceInTheHole(): ReactNode {
         which is not Native American spirits, but what happened to them and by
         whom. All the Indian curios: the shop is evidence of a previous party
         generated from a great tragedy.
+      </p>
+      <p>
+        At first I thought this was where the story ends, but then I realized
+        it&apos;s also where it begins: a curio shop on emptied land,
+        capitalizing on the tragedy that cleared it out. Tatum leaves a gash in
+        New Mexico on top of the one that was already there, the one he framed
+        his story around to begin with.
+      </p>
+      <p>
+        Tatum is a real schmuck. <Edited>He adds</Edited> six extra days in the
+        hole to make the story better, and he&apos;s incentivizing others to
+        also want that. He gambled with a man&apos;s life thinking he had an
+        out, or at least that it&apos;d be no problem. (Oh my gosh, Ace in the
+        Hole.)
       </p>
       <p>
         <Added>Two lines stuck with me:</Added> &ldquo;Tell him we&apos;ll
