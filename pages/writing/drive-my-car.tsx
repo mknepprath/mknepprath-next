@@ -8,7 +8,7 @@ export const meta: Meta = {
   summary:
     "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
   tags: ["film"],
-  title: "Drive My Car Isn't About Grief",
+  title: "Uncle Vanya Is the Key to Drive My Car",
 };
 
 export default function DriveMyCar(): ReactNode {
