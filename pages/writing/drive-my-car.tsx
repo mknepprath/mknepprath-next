@@ -1,5 +1,5 @@
 import BlogPage from "@core/blog-page";
-import { Added, Edited, ProvenanceKey } from "@core/provenance";
+import { Edited, ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
@@ -35,46 +35,37 @@ export default function DriveMyCar(): ReactNode {
         connection and meaning. The setting is significant, but as viewers, we
         shouldn&apos;t stop there.
       </p>
-      <h2 id="its-about-relationships">It&apos;s About Relationships</h2>
       <p>
-        The multilingual aspect of the plays is interesting. You get why
-        it&apos;s unique. Actors learning to work together and be in sync
-        despite their language barriers&hellip; is like being in any
-        relationship. <Edited>That&apos;s</Edited> the point. The actress who
-        performs in sign language plays directly at him. Very visual language.
+        <Edited>
+          Kafuku, the director staging Vanya, casts it as a multilingual play.
+        </Edited>{" "}
+        You get why it&apos;s unique. Actors learning to work together and be
+        in sync despite their language barriers&hellip; is like being in any
+        relationship. <Edited>That&apos;s</Edited> the point.{" "}
+        <Edited>Lee Yoon-a</Edited>, the actress who performs in sign language,
+        plays directly at him. Very visual language.
       </p>
       <p>
-        <Added>The car is where it all happens.</Added> It is his dead wife
-        he&apos;s talking to <Edited>on the tapes</Edited>. And it&apos;s not
-        just a driver, it&apos;s like someone entering a sacred space where he
-        spends a lot of time. <Edited>Later,</Edited> he doesn&apos;t talk to
-        the tape in that part, because it&apos;s her, and he&apos;s still hurt.
+        <Edited>The car is where he rehearses.</Edited> It is his dead wife,
+        Oto, he&apos;s talking to <Edited>on the tapes</Edited> of her reading
+        the lines. <Edited>So Misaki</Edited> isn&apos;t just a driver;
+        it&apos;s like someone entering a sacred space where he spends a lot of
+        time. <Edited>Later,</Edited> he doesn&apos;t talk to the tape in that
+        part, because it&apos;s her, and he&apos;s still hurt. Seeing the
+        vehicle driving around is so reminiscent of Perfect Days.
       </p>
       <p>
-        Story and sex are intertwined for Oto, and him in the role is her
-        cheating once again. Now the director must step in.
+        Story and sex are intertwined for Oto, and{" "}
+        <Edited>Takatsuki, the young actor who was likely her lover,</Edited> in the role
+        of Vanya is her cheating once again. Now the director must step in.
       </p>
       <p>
-        <Added>When the two of them finally break,</Added> she hugs him, not
-        vice versa. <Edited>They&apos;re</Edited> quite the found
-        father-daughter pair.
+        <Edited>When Kafuku and Misaki finally break,</Edited> she hugs him,
+        not vice versa. <Edited>They&apos;re</Edited> quite the found
+        father-daughter pair, <Edited>both</Edited> haunted by deaths they
+        perhaps wrongly feel responsible for, <Edited>like the characters in
+        L&apos;Avventura</Edited>.
       </p>
-      <h2 id="double-features">Double Features</h2>
-      <ul>
-        <li>Paris, Texas (1984). Probably a great double feature.</li>
-        <li>
-          Perfect Days (2023). Seeing the vehicle driving around is so
-          reminiscent of it.
-        </li>
-        <li>
-          L&apos;Avventura (1960). <Edited>Characters</Edited> haunted by deaths
-          they perhaps wrongly feel responsible for.
-        </li>
-        <li>
-          Synecdoche, New York. <Edited>There&apos;s an element of it</Edited>{" "}
-          to this.
-        </li>
-      </ul>
       <p>
         I know nothing about Uncle Vanya, so I&apos;m coming out of this with
         the assumption that there&apos;s a whole layer I&apos;m missing here.
