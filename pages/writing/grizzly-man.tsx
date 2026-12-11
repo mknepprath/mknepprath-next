@@ -1,5 +1,5 @@
 import BlogPage from "@core/blog-page";
-import { Edited, ProvenanceKey } from "@core/provenance";
+import { ProvenanceKey } from "@core/provenance";
 import { ReactNode } from "react";
 
 export const meta: Meta = {
@@ -41,30 +41,14 @@ export default function GrizzlyMan(): ReactNode {
         didn&apos;t believe for an instant that the interviews being shot like a
         man investigating and even admiring wild animals were anything but
         intentional. It&apos;s not a doc that asks you to sympathize with the
-        subject, just to gawk alongside Werner. It was like seeing an alien
-        society at times, for sure.
-      </p>
-      <h2 id="the-void">The Void</h2>
-      <p>
-        <Edited>Herzog has a</Edited> fascination with people who overdose on
-        staring into the void. He might love them, or at least is awed by them.
-        Like someone searching for a cursed tape to get a hit, to safely witness
-        it. Like seeing Medusa&apos;s reflection in the shield.
+        subject, just to gawk alongside Werner.
       </p>
       <p>
         I&apos;ve always known Herzog as being cartoonishly bleak. What he seems
         to confirm for himself here is a discovery of&hellip; nothing.
-        Uncaring, violent nature.
-      </p>
-      <p>
-        It struck me that we will never see Tim&apos;s footage outside of
-        Werner&apos;s powerful reframing of it, in a way that I&apos;m not sure
-        Tim would have appreciated.
-      </p>
-      <p>
-        I&apos;ve been debating watching all of Herzog&apos;s films since I
-        loved Grizzly Man so much. The Fire Within is basically Grizzly Man,
-        except volcanoes instead of bears.
+        Uncaring, violent nature. It struck me that we will never see
+        Tim&apos;s footage outside of Werner&apos;s powerful reframing of it,
+        in a way that I&apos;m not sure Tim would have appreciated.
       </p>
       <ProvenanceKey source="my notes, Letterboxd review and messages, November 2025" />
     </BlogPage>
