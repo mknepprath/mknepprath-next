@@ -3093,5 +3093,81 @@
     ],
     "createdAt": "2026-11-27T15:55:46.410Z",
     "updatedAt": "2026-11-27T15:55:46.410Z"
+  },
+  "carly-rae-jepsen-appreciation": {
+    "title": "Carly Rae Jepsen Appreciation",
+    "slug": "carly-rae-jepsen-appreciation",
+    "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
+    "items": [
+      {
+        "id": "bot117769720661576707",
+        "type": "ROBOT",
+        "title": "carly rae jepsen really said \"i'm gonna make the best pop album twice\"",
+        "date": "2026-12-11T21:08:45.523Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117769720661576707",
+        "summary": "<p>carly rae jepsen really said &quot;i&#39;m gonna make the best pop album twice&quot;</p>",
+        "action": "Computed"
+      },
+      {
+        "id": "m229512",
+        "type": "MUSIC",
+        "title": "Dedicated",
+        "date": "2026-12-11T10:48:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/3a/8a/523a8a4c-e684-4bb4-5438-8702281ad3ab/00602577697807.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/229512",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
+        "id": "m58167443",
+        "type": "MUSIC",
+        "title": "Emotion (10th Anniversary Edition)",
+        "date": "2026-12-11T10:32:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/94/34/779434f6-42f0-b398-82ab-074f3c985c44/25UM1IM16709.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/58167443",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      }
+    ],
+    "createdAt": "2026-12-11T22:43:25.220Z",
+    "updatedAt": "2026-12-11T22:43:25.220Z"
+  },
+  "billy-wilder-appreciation": {
+    "title": "Billy Wilder Appreciation",
+    "slug": "billy-wilder-appreciation",
+    "description": "Michael is engaging with Billy Wilder's films, recognizing Wilder's distinctive approach to character and moral complexity through works like Ace in the Hole.",
+    "items": [
+      {
+        "id": "t117768140980283298",
+        "type": "TOOT",
+        "title": "Ace in the Hole, maybe one of the best movies ever made",
+        "date": "2026-12-11T14:27:01.511Z",
+        "image": "",
+        "url": "https://mastodon.social/@mknepprath/117768140980283298",
+        "summary": "<p>Ace in the Hole, maybe one of the best movies ever made</p>",
+        "action": "Tooted"
+      },
+      {
+        "id": "b9155254749",
+        "type": "BOOK",
+        "title": "Strangers on a Train",
+        "date": "2026-12-06T16:32:03.273Z",
+        "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1604439866l/25622296.jpg",
+        "url": "https://www.goodreads.com/review/show/9155254749",
+        "summary": "",
+        "action": "Read"
+      },
+      {
+        "id": "pstrangers-on-a-train",
+        "type": "POST",
+        "title": "Strangers on a Train, Book and Film",
+        "date": "2026-12-02",
+        "url": "/writing/strangers-on-a-train",
+        "summary": "Hitchcock built a career on the irony of discussing murder with casual indifference."
+      }
+    ],
+    "createdAt": "2026-12-11T22:43:25.220Z",
+    "updatedAt": "2026-12-11T22:43:25.220Z"
   }
 }
