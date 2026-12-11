@@ -58,6 +58,15 @@ const posts: PostListItem[] = [
     "title": "The Sepiafication of Generated Software"
   },
   {
+    "date": "2026-10-31",
+    "id": "the-haunted-house",
+    "summary": "Counterfeit money, counterfeit ghosts, and Keaton being deeply nerdy about film.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Haunted House Is a Precursor to Sherlock Jr."
+  },
+  {
     "date": "2026-10-30",
     "id": "the-friction-of-creation",
     "summary": "There's something to the friction of creation generating beauty.",
@@ -146,6 +155,15 @@ const posts: PostListItem[] = [
     "image": "/assets/2025-in-review-1.jpg",
     "summary": "A look at my accomplishments during the past year.",
     "title": "2025 in Review"
+  },
+  {
+    "date": "2026-05-04",
+    "id": "the-thing",
+    "summary": "Every time I put on The Thing, I realize I don't actually know where it's heading.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Thing Is Infinitely Rewatchable"
   },
   {
     "date": "2026-03-27",
@@ -270,6 +288,33 @@ const posts: PostListItem[] = [
     "title": "2024 in Review"
   },
   {
+    "date": "2024-12-19",
+    "id": "rrr",
+    "summary": "Tigers, wolves, Naatu Naatu, and the scenes in RRR that only hit on a rewatch.",
+    "tags": [
+      "film"
+    ],
+    "title": "RRR Is Way Too Ambitious"
+  },
+  {
+    "date": "2024-12-12",
+    "id": "drive-my-car",
+    "summary": "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
+    "tags": [
+      "film"
+    ],
+    "title": "Drive My Car Isn't About Grief"
+  },
+  {
+    "date": "2024-10-23",
+    "id": "sherlock-jr",
+    "summary": "My favorite film, my most-watched film, and a key to the language of cinema.",
+    "tags": [
+      "film"
+    ],
+    "title": "Sherlock, Jr. at 100"
+  },
+  {
     "date": "2024-10-23",
     "id": "sometown-usa",
     "image": "/assets/sometown-usa-1.jpg",
@@ -278,6 +323,15 @@ const posts: PostListItem[] = [
       "film"
     ],
     "title": "“Life in Sometown, U.S.A.”"
+  },
+  {
+    "date": "2024-10-18",
+    "id": "bram-stokers-dracula",
+    "summary": "A flawed adaptation that doesn't hold back, and a lot of The Lord of the Rings.",
+    "tags": [
+      "film"
+    ],
+    "title": "Bram Stoker's Dracula, From a Reader of the Book"
   },
   {
     "date": "2024-10-05",

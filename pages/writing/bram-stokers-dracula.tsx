@@ -70,17 +70,15 @@ export default function BramStokersDracula(): ReactNode {
           kinda annoying.
         </li>
         <li>The castle looks like a giant man on a throne, no?</li>
-        <li>The movie is way more horny than I&apos;d anticipated.</li>
         <li>Absinthe, zoomed in to SIN.</li>
         <li>
           The old Oldman makeup is actually pretty accurate to how he&apos;s
-          aged in real life. Sorry, Gary.
+          aged in real life.
         </li>
         <li>What is this American accent?? What?? Keanu kinda disappears for too long.</li>
       </ul>
       <p>
-        I think it&apos;s a flawed adaptation that doesn&apos;t hold back and
-        allowed me to see scenes I&apos;d never seen depicted on film.
+        I think it&apos;s a flawed adaptation.
       </p>
       <ProvenanceKey source="my notes and Letterboxd review, October 2024" />
     </BlogPage>
