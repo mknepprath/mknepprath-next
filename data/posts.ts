@@ -334,6 +334,15 @@ const posts: PostListItem[] = [
     "title": "“Life in Sometown, U.S.A.”"
   },
   {
+    "date": "2024-10-18",
+    "id": "bram-stokers-dracula",
+    "summary": "A flawed adaptation that doesn't hold back, and a lot of The Lord of the Rings.",
+    "tags": [
+      "film"
+    ],
+    "title": "Bram Stoker's Dracula, From a Reader of the Book"
+  },
+  {
     "date": "2024-10-05",
     "id": "load-creep",
     "image": "/assets/load-creep.jpg",
