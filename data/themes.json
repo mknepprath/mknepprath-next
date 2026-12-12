@@ -649,6 +649,56 @@
     "description": "Michael is actively training for and completing distance running events, including marathons and long training runs. He tracks his running activities regularly and celebrates milestones like completing his first marathon.",
     "items": [
       {
+        "id": "ru21300672812",
+        "type": "RUN",
+        "title": "Lunch Walk",
+        "date": "2026-12-10T12:02:15.000Z",
+        "image": "",
+        "url": "https://www.strava.com/activities/21300672812",
+        "summary": "Distance: 0.89 mi, Time: 29 min, Elevation: 0 ft",
+        "action": "Walked"
+      },
+      {
+        "id": "ru21275185505",
+        "type": "RUN",
+        "title": "Morning Run",
+        "date": "2026-12-08T10:44:38.000Z",
+        "image": "}nc|FruypN{DEa@FoCA[BWCm@F}@K{@Bc@DwAC{@?_ADi@DsCGk@@WCWB{@?UEe@Fc@C]BsAEoAB_@CiBCsADa@Hc@?s@AmAI{ABEGB_@HOTEr@CzCC^BCB\\Ef@@~CG|BD`@CR?JCHFACXB~DKnA?l@Dl@ATDh@A`AK`@?n@DbCAlABRB`@@VCdBEj@Dt@ChBD`BG",
+        "url": "https://www.strava.com/activities/21275185505",
+        "summary": "Distance: 3.19 mi, Time: 38 min, Elevation: 151 ft",
+        "action": "Ran"
+      },
+      {
+        "id": "ru21264766086",
+        "type": "RUN",
+        "title": "Lunch Walk",
+        "date": "2026-12-06T11:50:27.000Z",
+        "image": "",
+        "url": "https://www.strava.com/activities/21264766086",
+        "summary": "Distance: 1 mi, Time: 27 min, Elevation: 16 ft",
+        "action": "Walked"
+      },
+      {
+        "id": "ru21264766055",
+        "type": "RUN",
+        "title": "Morning Run",
+        "date": "2026-12-06T10:36:11.000Z",
+        "image": "}~a|FrcxpNDy@ImD?uDBiAD]@aAGyAB{BCk@BU?}AGoFBYAyMBs@AqABgAGmAFcAQmG?{C@u@CsE@y@G}AFqAAyEHcBCaABu@CoE@[GWQUc@aAU[Sc@i@qBO_AGw@EyA?HFaBIyEFaBEeBC]YaBc@kB_@mAMSQSOYm@_AYo@e@m@w@u@_Ak@y@_@wAa@kAc@i@Ym@a@o@i@yAwA{@uA]e@QGQQa@y@iAyAUQ_@MYG]?EDAHJ|BIpUBlEExCBlBC|A@~AEtADd@?FGJFAb@Nf@Dz@CrBDj@Dz@?hAFb@E\\@d@E|C@\\DBHAf@GPQFeAN]Eo@H[?_@Ey@Aw@@y@CS@o@AQCiAC_ACk@B{@EC@AFCzFCpBB~ACv@@d@EnE@b@EtABlEC`EBNG^?X?xC@n@ErHOxFGzDGfACxBI|BAdAGpA@h@IbAWjMIdB]rE_@jDwAhKa@dC]bDa@nCSjBe@vCOvAQz@KhAMt@[rC]tB[nCBFL@t@a@\\Gr@Yr@Kp@AbAML@t@Th@^",
+        "url": "https://www.strava.com/activities/21264766055",
+        "summary": "Distance: 5.79 mi, Time: 68 min, Elevation: 203 ft",
+        "action": "Ran"
+      },
+      {
+        "id": "ru21227263346",
+        "type": "RUN",
+        "title": "Morning Run",
+        "date": "2026-12-04T10:18:13.000Z",
+        "image": "",
+        "url": "https://www.strava.com/activities/21227263346",
+        "summary": "Distance: 0.6 mi, Time: 6 min, Elevation: 16 ft",
+        "action": "Ran"
+      },
+      {
         "id": "ru21209925505",
         "type": "RUN",
         "title": "Evening Walk",
@@ -1700,7 +1750,7 @@
       }
     ],
     "createdAt": "2026-05-06T00:41:14.219Z",
-    "updatedAt": "2026-12-03T05:59:52.035Z"
+    "updatedAt": "2026-12-12T21:23:35.128Z"
   },
   "classic-cinema-study": {
     "title": "Classic Cinema Study",
@@ -3100,6 +3150,26 @@
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
       {
+        "id": "m1938200",
+        "type": "MUSIC",
+        "title": "Party For One",
+        "date": "2026-12-12T19:39:00.000Z",
+        "image": "https://i.scdn.co/image/ab67616d0000b2735d462d46076a7895b1505d09",
+        "url": "https://stats.fm/album/1938200",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
+        "id": "m68214526",
+        "type": "MUSIC",
+        "title": "Day and Night",
+        "date": "2026-12-12T19:18:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/a4/3c/7fa43c1b-3ffe-098f-aee0-73f02b6015c7/26UMGIM74142.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/68214526",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
         "id": "bot117769720661576707",
         "type": "ROBOT",
         "title": "carly rae jepsen really said \"i'm gonna make the best pop album twice\"",
@@ -3131,7 +3201,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-11T22:43:25.220Z"
+    "updatedAt": "2026-12-12T21:23:35.128Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
