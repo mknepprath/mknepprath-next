@@ -18,7 +18,7 @@ export default function CreatingLiltPart5(): React.ReactNode {
         <a href="http://twitter.com/familiarlilt">
           lilt: A Twitter Text Adventure
         </a>
-        . Join the adventure by tweeting ‘start’ at the lilt Twitter account,
+        . Join the adventure by tweeting ‘start’ at the lilt Twitter account,{" "}
         <a href="http://twitter.com/familiarlilt">@FamiliarLilt</a>!
       </p>
 
