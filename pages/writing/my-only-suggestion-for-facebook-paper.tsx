@@ -53,7 +53,7 @@ export default function FacebookPaper(): React.ReactNode {
           list.
         </li>
         <li>
-          You can
+          You can{" "}
           <a href="http://www.mknepprath.com/wp-content/uploads/2014/02/Screen-Shot-2014-02-12-at-8.47.19-AM.png">
             {" "}
             save lists to your favorites section

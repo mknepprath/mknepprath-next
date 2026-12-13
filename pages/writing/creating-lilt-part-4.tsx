@@ -18,7 +18,7 @@ export default function CreatingLiltPart4(): React.ReactNode {
         As you may have seen in the addendum to{" "}
         <a href="http://mknepprath.com/writing/creating-lilt-part-3">Part 3</a>,
         I had quite the wrench thrown into this project. One of the main tools I
-        had become heavily invested in, <a href="http://parse.com/">Parse</a>,
+        had become heavily invested in, <a href="http://parse.com/">Parse</a>,{" "}
         <a href="http://blog.parse.com/announcements/moving-on">
           {" "}
           announced that they’d be shutting down

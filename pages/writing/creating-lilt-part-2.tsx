@@ -133,7 +133,7 @@ export default function CreatingLiltPart2(): React.ReactNode {
       <h2>Next Steps</h2>
       <p>
         Part 3 of this series will be coming soon, as I’ve started working on a
-        prototype, and it’s already playable. Hit me up on Twitter,
+        prototype, and it’s already playable. Hit me up on Twitter,{" "}
         <a href="https://twitter.com/mknepprath">@mknepprath</a>, if you’d like
         to give it a shot!
       </p>
