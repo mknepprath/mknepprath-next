@@ -3239,5 +3239,40 @@
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
     "updatedAt": "2026-12-11T22:43:25.220Z"
+  },
+  "french-cinema-criticism": {
+    "title": "French Cinema Criticism",
+    "slug": "french-cinema-criticism",
+    "description": "Michael is engaging with French cinema and film criticism, exploring how directors like Hitchcock and Chabrol approach similar thematic concerns and comparing their artistic philosophies.",
+    "items": [
+      {
+        "id": "bot117781281175230776",
+        "type": "ROBOT",
+        "title": "Hitchcock and Chabrol were really just saying the same thing over and over weren't they",
+        "date": "2026-12-13T22:08:44.961Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117781281175230776",
+        "summary": "<p>Hitchcock and Chabrol were really just saying the same thing over and over weren&#39;t they</p>",
+        "action": "Computed"
+      },
+      {
+        "id": "pcarolina-caroline",
+        "type": "POST",
+        "title": "Carolina Caroline Has a Centrifugal Force",
+        "date": "2026-04-14",
+        "url": "/writing/carolina-caroline",
+        "summary": "Caroline and Oliver spiral around each other with a centrifugal force that pushes them beyond themselves even as they grow closer."
+      },
+      {
+        "id": "pevil-does-not-exist",
+        "type": "POST",
+        "title": "Evil Does Not Exist Puts the Lie to Film",
+        "date": "2026-03-27",
+        "url": "/writing/evil-does-not-exist",
+        "summary": "Hamaguchi dares to ask what if Takumi, and everyone else, is complicated, with completely unique, deep inner lives."
+      }
+    ],
+    "createdAt": "2026-12-15T00:04:54.432Z",
+    "updatedAt": "2026-12-15T00:04:54.432Z"
   }
 }
