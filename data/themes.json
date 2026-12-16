@@ -3150,6 +3150,26 @@
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
       {
+        "id": "m1406375",
+        "type": "MUSIC",
+        "title": "Emotion (Deluxe Expanded Edition)",
+        "date": "2026-12-16T00:31:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d0/1f/ff/d01fffe0-7bd5-448b-d89e-1d695f8b030f/00602547418265.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/1406375",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
+        "id": "m10203775",
+        "type": "MUSIC",
+        "title": "The Loneliest Time",
+        "date": "2026-12-16T00:17:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/54/2e/ec542ea8-81ef-d952-3b24-31c52897e7ff/22UMGIM79369.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/10203775",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
         "id": "m1938200",
         "type": "MUSIC",
         "title": "Party For One",
@@ -3201,7 +3221,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-12T21:23:35.128Z"
+    "updatedAt": "2026-12-16T01:47:35.222Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
