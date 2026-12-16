@@ -86,7 +86,7 @@
     "psn-api": "^2.18.1",
     "socket.io": "^4.8.4",
     "ts-node": "^10.9.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   },
   "overrides": {
