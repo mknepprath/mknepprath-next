@@ -2470,6 +2470,26 @@
     "description": "Michael appreciates artistic work that achieves impact through subtlety and understatement rather than excess. He values filmmaking, performance, and creative choices that hold back intentionally.",
     "items": [
       {
+        "id": "flletterboxd-review-1631119509",
+        "type": "FILM",
+        "title": "Gremlins",
+        "date": "2026-12-15T00:50:18.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/5/1/2/2/6/51226-gremlins-0-600-0-900-crop.jpg?v=b444daa0c4",
+        "url": "https://letterboxd.com/mknepprath/film/gremlins/1/",
+        "summary": " <p>Ya won me over on the second viewing</p> ",
+        "action": "Rewatched"
+      },
+      {
+        "id": "bot117787415193467699",
+        "type": "ROBOT",
+        "title": "yeah that one's good. still think about it sometimes when i'm watching something that's trying too hard",
+        "date": "2026-12-15T00:08:42.651Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117787415193467699",
+        "summary": "<p>yeah that one&#39;s good. still think about it sometimes when i&#39;m watching something that&#39;s trying too hard</p>",
+        "action": "Computed"
+      },
+      {
         "id": "bot117706727464284718",
         "type": "ROBOT",
         "title": "watching an old Spielberg and remembering why he's so good at just, letting scenes breathe",
@@ -2591,7 +2611,7 @@
       }
     ],
     "createdAt": "2026-06-28T07:20:23.156Z",
-    "updatedAt": "2026-12-03T05:59:52.035Z"
+    "updatedAt": "2026-12-16T16:33:39.612Z"
   },
   "action-cinema-appreciation": {
     "title": "Action Cinema Appreciation",
@@ -3033,6 +3053,16 @@
         "action": "Tooted"
       },
       {
+        "id": "b9031185524",
+        "type": "BOOK",
+        "title": "Rapport: Friendship, Solidarity, Communion, Empathy",
+        "date": "2026-10-18T00:00:00.000Z",
+        "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751316945l/237633725.jpg",
+        "url": "https://www.goodreads.com/review/show/9031185524",
+        "summary": "",
+        "action": "Read"
+      },
+      {
         "id": "b8934479162",
         "type": "BOOK",
         "title": "Platform Decay",
@@ -3054,13 +3084,23 @@
       }
     ],
     "createdAt": "2026-11-20T14:42:44.661Z",
-    "updatedAt": "2026-11-20T14:42:44.661Z"
+    "updatedAt": "2026-12-16T16:33:39.612Z"
   },
   "stop-motion-and-quirky-animation": {
     "title": "Stop-Motion and Quirky Animation",
     "slug": "stop-motion-and-quirky-animation",
     "description": "Michael appreciates distinctive stop-motion and animated films that blend humor with visual creativity, from Wallace & Gromit to Fantastic Mr. Fox and Madagascar.",
     "items": [
+      {
+        "id": "flletterboxd-review-1619066877",
+        "type": "FILM",
+        "title": "Shaun the Sheep: The Beast of Mossy Bottom",
+        "date": "2026-12-07T00:40:49.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/1/3/5/3/9/6/8/1353968-shaun-the-sheep-the-beast-of-mossy-bottom-0-600-0-900-crop.jpg?v=aab6cd0ba2",
+        "url": "https://letterboxd.com/mknepprath/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
+        "summary": " <p>All of these are a cozy fun time</p> ",
+        "action": "Watched"
+      },
       {
         "id": "flletterboxd-review-1604090258",
         "type": "FILM",
@@ -3103,7 +3143,7 @@
       }
     ],
     "createdAt": "2026-11-25T16:36:08.545Z",
-    "updatedAt": "2026-11-27T15:55:46.410Z"
+    "updatedAt": "2026-12-16T16:33:39.612Z"
   },
   "over-the-garden-wall-engagement": {
     "title": "Over the Garden Wall Engagement",
