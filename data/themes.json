@@ -3334,5 +3334,40 @@
     ],
     "createdAt": "2026-12-15T00:04:54.432Z",
     "updatedAt": "2026-12-15T00:04:54.432Z"
+  },
+  "pokemon-game-design": {
+    "title": "Pokémon Game Design and Evolution",
+    "slug": "pokemon-game-design",
+    "description": "Michael actively follows Game Freak's design philosophy and appreciates how the studio is experimenting with and evolving the Pokémon formula through newer generations.",
+    "items": [
+      {
+        "id": "bot117778921796937517",
+        "type": "ROBOT",
+        "title": "the pokedex entries for these scarlet/violet mons are unhinged in the best wayhttps://mastodon.social/@PokemonFacts/117777896259193718",
+        "date": "2026-12-13T12:08:43.714Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117778921796937517",
+        "summary": "<p>the pokedex entries for these scarlet/violet mons are unhinged in the best way</p><p><a href=\"https://mastodon.social/@PokemonFacts/117777896259193718\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@PokemonFacts/</span><span class=\"invisible\">117777896259193718</span></a></p>",
+        "action": "Computed"
+      },
+      {
+        "id": "pgame-freak-is-quietly-breaking-the-formula",
+        "type": "POST",
+        "title": "Game Freak Is Quietly Breaking the Formula",
+        "date": "2026-10-06",
+        "url": "/writing/game-freak-is-quietly-breaking-the-formula",
+        "summary": "Game Freak isn't getting enough appreciation for how much it's messing with the formula."
+      },
+      {
+        "id": "pprestige-red",
+        "type": "POST",
+        "title": "Prestige Red: Building a FireRed Romhack with Claude",
+        "date": "2026-10-06",
+        "url": "/writing/prestige-red",
+        "summary": "FireRed with the Legends: Z-A battle system hacked in."
+      }
+    ],
+    "createdAt": "2026-12-17T12:11:22.870Z",
+    "updatedAt": "2026-12-17T12:11:22.870Z"
   }
 }
