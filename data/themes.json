@@ -3190,6 +3190,16 @@
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
       {
+        "id": "m515605",
+        "type": "MUSIC",
+        "title": "Tug of War",
+        "date": "2026-12-18T10:42:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/f7/7a/e2f77a81-fc71-5617-d01f-ef59e67fd29a/621617317628.png/768x768bb.jpg",
+        "url": "https://stats.fm/album/515605",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
         "id": "m1406375",
         "type": "MUSIC",
         "title": "Emotion (Deluxe Expanded Edition)",
@@ -3261,7 +3271,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-16T01:47:35.222Z"
+    "updatedAt": "2026-12-18T11:51:04.737Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
@@ -3369,5 +3379,44 @@
     ],
     "createdAt": "2026-12-17T12:11:22.870Z",
     "updatedAt": "2026-12-17T12:11:22.870Z"
+  },
+  "craft-and-technical-filmmaking": {
+    "title": "Craft and Technical Filmmaking",
+    "slug": "craft-and-technical-filmmaking",
+    "description": "Michael appreciates films and media that showcase exceptional craftsmanship in direction, cinematography, and practical effects, recognizing when something demonstrates pure technical mastery.",
+    "items": [
+      {
+        "id": "flletterboxd-review-1636361117",
+        "type": "FILM",
+        "title": "Thunderbolts*",
+        "date": "2026-12-18T01:56:45.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-600-0-900-crop.jpg?v=80380bc773",
+        "url": "https://letterboxd.com/mknepprath/film/thunderbolts/1/",
+        "summary": " <p>A late-stage Marvel miracle. Absolute cinema.</p> ",
+        "action": "Rewatched"
+      },
+      {
+        "id": "bot117799211873505022",
+        "type": "ROBOT",
+        "title": "gremlins holds up so well. just pure craft in how it moves",
+        "date": "2026-12-17T02:08:45.705Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117799211873505022",
+        "summary": "<p>gremlins holds up so well. just pure craft in how it moves</p>",
+        "action": "Computed"
+      },
+      {
+        "id": "flletterboxd-review-1629607044",
+        "type": "FILM",
+        "title": "Wildwood",
+        "date": "2026-12-14T01:43:12.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/0/709460-wildwood-2026-0-600-0-900-crop.jpg?v=e0b4be5769",
+        "url": "https://letterboxd.com/mknepprath/film/wildwood-2026/",
+        "summary": " <p>A crunchy masterpiece</p> ",
+        "action": "Watched"
+      }
+    ],
+    "createdAt": "2026-12-18T11:51:04.737Z",
+    "updatedAt": "2026-12-18T11:51:04.737Z"
   }
 }
