@@ -3190,6 +3190,16 @@
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
       {
+        "id": "m70051402",
+        "type": "MUSIC",
+        "title": "Day and Night (Continued)",
+        "date": "2026-12-19T01:52:00.000Z",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/3c/11/0e3c11b4-21f9-6d93-59ca-dc8cece0b379/26UM1IM19913.rgb.jpg/768x768bb.jpg",
+        "url": "https://stats.fm/album/70051402",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
         "id": "m515605",
         "type": "MUSIC",
         "title": "Tug of War",
@@ -3271,7 +3281,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-18T11:51:04.737Z"
+    "updatedAt": "2026-12-19T11:19:09.680Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
