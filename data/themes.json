@@ -5,6 +5,16 @@
     "description": "Michael has been actively rewatching and studying Buster Keaton's films, deeply appreciating his physical comedy and filmmaking craft across multiple viewings.",
     "items": [
       {
+        "id": "flletterboxd-review-1640701564",
+        "type": "FILM",
+        "title": "The Frozen North",
+        "date": "2026-12-20T02:19:18.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/1/4/4/4/6/14446-the-frozen-north-0-600-0-900-crop.jpg?v=e645cc3380",
+        "url": "https://letterboxd.com/mknepprath/film/the-frozen-north/2/",
+        "summary": " <p>An outlier in that Buster never goes this dark with his humor again for the rest of his filmography, making this a bit of a hidden gem</p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1601799165",
         "type": "FILM",
         "title": "Madagascar: Escape 2 Africa",
@@ -174,7 +184,7 @@
       }
     ],
     "createdAt": "2026-03-31T21:25:02.835Z",
-    "updatedAt": "2026-11-25T16:36:08.545Z"
+    "updatedAt": "2026-12-20T11:27:43.232Z"
   },
   "photay-appreciation": {
     "title": "Photay Appreciation",
@@ -3190,6 +3200,16 @@
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
       {
+        "id": "m6432674",
+        "type": "MUSIC",
+        "title": "Western Wind",
+        "date": "2026-12-20T01:41:00.000Z",
+        "image": "https://i.scdn.co/image/ab6742d3000053b737166fb585d9cbc854f258f7",
+        "url": "https://stats.fm/album/6432674",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
+      {
         "id": "m70051402",
         "type": "MUSIC",
         "title": "Day and Night (Continued)",
@@ -3281,7 +3301,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-19T11:19:09.680Z"
+    "updatedAt": "2026-12-20T11:27:43.232Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
