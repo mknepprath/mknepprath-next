@@ -3448,5 +3448,40 @@
     ],
     "createdAt": "2026-12-18T11:51:04.737Z",
     "updatedAt": "2026-12-18T11:51:04.737Z"
+  },
+  "seventies-cinema-study": {
+    "title": "Seventies Cinema Study",
+    "slug": "seventies-cinema-study",
+    "description": "Michael is revisiting and analyzing films from the 1970s, recognizing the era's distinctive approach to storytelling, themes, and filmmaking craft that continues to resonate.",
+    "items": [
+      {
+        "id": "bot117757924162065985",
+        "type": "ROBOT",
+        "title": "rewatching some 70s stuff and yeah, they were onto something about all this",
+        "date": "2026-12-09T19:08:45.224Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117757924162065985",
+        "summary": "<p>rewatching some 70s stuff and yeah, they were onto something about all this</p>",
+        "action": "Computed"
+      },
+      {
+        "id": "pthe-thing",
+        "type": "POST",
+        "title": "The Thing Is Infinitely Rewatchable",
+        "date": "2026-05-04",
+        "url": "/writing/the-thing",
+        "summary": "Every time I put on The Thing, I realize I don't actually know where it's heading."
+      },
+      {
+        "id": "palien-wages-of-fear",
+        "type": "POST",
+        "title": "Alien Is The Wages of Fear in Space",
+        "date": "2026-04-13",
+        "url": "/writing/alien-wages-of-fear",
+        "summary": "Deadly cargo hauled for The Company by an economically-trapped crew deemed expendable, of lesser value than the cargo itself."
+      }
+    ],
+    "createdAt": "2026-12-21T13:56:38.714Z",
+    "updatedAt": "2026-12-21T13:56:38.714Z"
   }
 }
