@@ -1,5 +1,25 @@
 [
   {
+    "id": "tNPWR31777_00-2",
+    "title": "My Preferred Piece",
+    "summary": "Upgrade a weapon.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR31777_00/66ad03d3-a736-40b9-99d1-c629f3006fb0.png",
+    "date": "2026-12-20T15:10:11Z",
+    "game": "Resident Evil 4",
+    "type": "bronze",
+    "rarity": "73.1"
+  },
+  {
+    "id": "tNPWR31777_00-1",
+    "title": "Knife Basics",
+    "summary": "Parry an enemy with a knife.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR31777_00/0c6ffa26-1207-4cb2-a100-ba7e5f107159.png",
+    "date": "2026-12-20T14:58:22Z",
+    "game": "Resident Evil 4",
+    "type": "bronze",
+    "rarity": "78.3"
+  },
+  {
     "id": "tNPWR30405_00-49",
     "title": "Calling in some favors",
     "summary": "Destroy the Revelator",
@@ -277,7 +297,7 @@
     "date": "2024-11-10T16:22:34Z",
     "game": "Ratchet & Clank: Rift Apart",
     "type": "bronze",
-    "rarity": "58.8"
+    "rarity": "58.7"
   },
   {
     "id": "tNPWR20842_00-37",
@@ -377,26 +397,6 @@
     "date": "2024-10-10T23:33:39Z",
     "game": "Star Wars Outlaws",
     "type": "silver",
-    "rarity": "26.7"
-  },
-  {
-    "id": "tNPWR30405_00-41",
-    "title": "Tip the scales",
-    "summary": "Complete all main quests on Toshara",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR30405_00/fa4ad99b-168d-4d86-a462-74aac9e044b7.png",
-    "date": "2024-09-24T22:16:34Z",
-    "game": "Star Wars Outlaws",
-    "type": "bronze",
-    "rarity": "34.2"
-  },
-  {
-    "id": "tNPWR30405_00-7",
-    "title": "Good listener",
-    "summary": "Listen to the longest sob story in the galaxy",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR30405_00/d0260444-b43b-46a2-8080-985c73d7b49f.png",
-    "date": "2024-09-21T23:43:18Z",
-    "game": "Star Wars Outlaws",
-    "type": "bronze",
-    "rarity": "22.6"
+    "rarity": "26.6"
   }
 ]
