@@ -2074,6 +2074,16 @@
     "description": "Michael is fascinated by filmmakers' artistic choices and directorial approach, exploring how personal vision shapes film and the tension between creative integrity and commercial adaptation.",
     "items": [
       {
+        "id": "flletterboxd-review-1647659166",
+        "type": "FILM",
+        "title": "Dune: Part Three",
+        "date": "2026-12-23T02:52:50.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+        "url": "https://letterboxd.com/mknepprath/film/dune-part-three/",
+        "summary": " <p>Not a huge fan of the franchise, and yet I can’t help but appreciate the uncompromised vision, maybe especially in this one. Anyway, I’m reading the first Dune now (and loving it). Certainly helped me follow the threads here a bit more easily. We&#039;ll see if it impacts future viewings.</p> ",
+        "action": "Watched"
+      },
+      {
         "id": "flletterboxd-review-1605947590",
         "type": "FILM",
         "title": "Cunk on Cinema",
@@ -2215,7 +2225,7 @@
       }
     ],
     "createdAt": "2026-06-03T07:39:57.318Z",
-    "updatedAt": "2026-12-03T05:59:52.035Z"
+    "updatedAt": "2026-12-24T13:01:41.199Z"
   },
   "ambient-and-experimental-music": {
     "title": "Ambient and Experimental Music",
@@ -3102,6 +3112,16 @@
     "description": "Michael appreciates distinctive stop-motion and animated films that blend humor with visual creativity, from Wallace & Gromit to Fantastic Mr. Fox and Madagascar.",
     "items": [
       {
+        "id": "flletterboxd-review-1645381072",
+        "type": "FILM",
+        "title": "The Nightmare Before Christmas",
+        "date": "2026-12-22T02:15:32.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/4/7/1/1/9/47119-the-nightmare-before-christmas-0-600-0-900-crop.jpg?v=cc72c8b470",
+        "url": "https://letterboxd.com/mknepprath/film/the-nightmare-before-christmas/1/",
+        "summary": " <p>I swear this film puts me in a literal trance</p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1619066877",
         "type": "FILM",
         "title": "Shaun the Sheep: The Beast of Mossy Bottom",
@@ -3153,7 +3173,7 @@
       }
     ],
     "createdAt": "2026-11-25T16:36:08.545Z",
-    "updatedAt": "2026-12-16T16:33:39.612Z"
+    "updatedAt": "2026-12-24T13:01:41.199Z"
   },
   "over-the-garden-wall-engagement": {
     "title": "Over the Garden Wall Engagement",
@@ -3199,6 +3219,16 @@
     "slug": "carly-rae-jepsen-appreciation",
     "description": "Michael is actively engaging with Carly Rae Jepsen's pop music across multiple albums, appreciating her work as among the best pop music ever made.",
     "items": [
+      {
+        "id": "m1928820",
+        "type": "MUSIC",
+        "title": "I Really Like You",
+        "date": "2026-12-24T09:52:00.000Z",
+        "image": "https://i.scdn.co/image/ab67616d0000b273e43e466eeba0eccd27e81eef",
+        "url": "https://stats.fm/album/1928820",
+        "summary": "Carly Rae Jepsen",
+        "action": "Listened to"
+      },
       {
         "id": "m6432674",
         "type": "MUSIC",
@@ -3301,7 +3331,7 @@
       }
     ],
     "createdAt": "2026-12-11T22:43:25.220Z",
-    "updatedAt": "2026-12-20T11:27:43.232Z"
+    "updatedAt": "2026-12-24T13:01:41.199Z"
   },
   "billy-wilder-appreciation": {
     "title": "Billy Wilder Appreciation",
