@@ -3513,5 +3513,42 @@
     ],
     "createdAt": "2026-12-21T13:56:38.714Z",
     "updatedAt": "2026-12-21T13:56:38.714Z"
+  },
+  "real-stunt-work-and-practical-effects": {
+    "title": "Real Stunt Work and Practical Effects",
+    "slug": "real-stunt-work-and-practical-effects",
+    "description": "Michael is fascinated by films that showcase genuine, unfiltered practical stunt work and real physical danger, appreciating the commitment and craft of performers willing to execute dangerous feats on camera.",
+    "items": [
+      {
+        "id": "flletterboxd-review-1654204643",
+        "type": "FILM",
+        "title": "Police Story",
+        "date": "2026-12-25T21:54:07.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/4/7/3/8/8/47388-police-story-0-600-0-900-crop.jpg?v=a82a2d381f",
+        "url": "https://letterboxd.com/mknepprath/film/police-story/1/",
+        "summary": " <p>Watching a body drop from a full story up, then realizing it’s a real body, never gets old</p> ",
+        "action": "Rewatched"
+      },
+      {
+        "id": "tNPWR31777_00-2",
+        "type": "TROPHY",
+        "title": "My Preferred Piece",
+        "date": "2026-12-20T15:10:11Z",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR31777_00/66ad03d3-a736-40b9-99d1-c629f3006fb0.png",
+        "summary": "Upgrade a weapon. · Game: Resident Evil 4 · Tier: bronze · Rarity: 73.1",
+        "action": "Earned"
+      },
+      {
+        "id": "tNPWR31777_00-1",
+        "type": "TROPHY",
+        "title": "Knife Basics",
+        "date": "2026-12-20T14:58:22Z",
+        "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR31777_00/0c6ffa26-1207-4cb2-a100-ba7e5f107159.png",
+        "summary": "Parry an enemy with a knife. · Game: Resident Evil 4 · Tier: bronze · Rarity: 78.2",
+        "action": "Earned"
+      }
+    ],
+    "createdAt": "2026-12-26T12:13:53.130Z",
+    "updatedAt": "2026-12-26T12:13:53.130Z"
   }
 }
