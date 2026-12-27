@@ -1,5 +1,15 @@
 [
   {
+    "id": "tNPWR21085_00-1",
+    "title": "Just Like Paradise",
+    "summary": "Complete Gone Fishing.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/54be3243-2d20-4b5c-8c26-f4208c365aee.png",
+    "date": "2026-12-26T14:35:16Z",
+    "game": "Grand Theft Auto VI",
+    "type": "bronze",
+    "rarity": "95.1"
+  },
+  {
     "id": "tNPWR31777_00-2",
     "title": "My Preferred Piece",
     "summary": "Upgrade a weapon.",
@@ -307,7 +317,7 @@
     "date": "2024-11-10T16:12:07Z",
     "game": "Ratchet & Clank: Rift Apart",
     "type": "bronze",
-    "rarity": "50.7"
+    "rarity": "50.6"
   },
   {
     "id": "tNPWR20842_00-20",
@@ -387,16 +397,6 @@
     "date": "2024-10-11T00:11:58Z",
     "game": "Star Wars Outlaws",
     "type": "bronze",
-    "rarity": "26.2"
-  },
-  {
-    "id": "tNPWR30405_00-36",
-    "title": "Into the main frame",
-    "summary": "Slice 10 advanced terminals",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR30405_00/9642232f-bcfb-49b6-8198-3b77597c47c3.png",
-    "date": "2024-10-10T23:33:39Z",
-    "game": "Star Wars Outlaws",
-    "type": "silver",
-    "rarity": "26.6"
+    "rarity": "26.1"
   }
 ]
