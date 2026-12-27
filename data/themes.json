@@ -3550,5 +3550,44 @@
     ],
     "createdAt": "2026-12-26T12:13:53.130Z",
     "updatedAt": "2026-12-26T12:13:53.130Z"
+  },
+  "comfortable-cinema": {
+    "title": "Comfortable Cinema",
+    "slug": "comfortable-cinema",
+    "description": "Michael seeks out films that provide emotional comfort and warmth, finding solace in stories that feel psychologically soothing and deeply reassuring.",
+    "items": [
+      {
+        "id": "flletterboxd-review-1653930208",
+        "type": "FILM",
+        "title": "The Apartment",
+        "date": "2026-12-25T20:10:37.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/5/1/7/7/4/51774-the-apartment-0-600-0-900-crop.jpg?v=7df6fac704",
+        "url": "https://letterboxd.com/mknepprath/film/the-apartment/1/",
+        "summary": " <p>don’t talk to me, I’m fragile</p> ",
+        "action": "Rewatched"
+      },
+      {
+        "id": "bot117843094812976063",
+        "type": "ROBOT",
+        "title": "the shop around the corner is maybe the most comforting thing i've ever watched",
+        "date": "2026-12-24T20:08:46.227Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117843094812976063",
+        "summary": "<p>the shop around the corner is maybe the most comforting thing i&#39;ve ever watched</p>",
+        "action": "Computed"
+      },
+      {
+        "id": "flletterboxd-review-1648885450",
+        "type": "FILM",
+        "title": "The Shop Around the Corner",
+        "date": "2026-12-23T18:12:07.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/3/9/0/8/2/39082-the-shop-around-the-corner-0-600-0-900-crop.jpg?v=a4fee3dd22",
+        "url": "https://letterboxd.com/mknepprath/film/the-shop-around-the-corner/",
+        "summary": " <p>Psychologically, I’m very confused</p> ",
+        "action": "Watched"
+      }
+    ],
+    "createdAt": "2026-12-27T12:27:51.666Z",
+    "updatedAt": "2026-12-27T12:27:51.666Z"
   }
 }
