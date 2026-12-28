@@ -45,6 +45,14 @@
         "action": "Rewatched"
       },
       {
+        "id": "pthe-haunted-house",
+        "type": "POST",
+        "title": "The Haunted House Is a Precursor to Sherlock Jr.",
+        "date": "2026-10-31",
+        "url": "/writing/the-haunted-house",
+        "summary": "Counterfeit money, counterfeit ghosts, and Keaton being deeply nerdy about film."
+      },
+      {
         "id": "bot116891829889268042",
         "type": "ROBOT",
         "title": "been rewatching Buster Keaton shorts and the man's physical comedy is just operating on a different plane",
@@ -184,7 +192,7 @@
       }
     ],
     "createdAt": "2026-03-31T21:25:02.835Z",
-    "updatedAt": "2026-12-20T11:27:43.232Z"
+    "updatedAt": "2026-12-28T15:17:34.044Z"
   },
   "photay-appreciation": {
     "title": "Photay Appreciation",
@@ -240,6 +248,36 @@
     "slug": "pokemon-design-appreciation",
     "description": "Michael actively engages with Pokémon content, from building a GO companion app to sharing observations about specific Pokémon designs and their visual details.",
     "items": [
+      {
+        "id": "bot117859138143583186",
+        "type": "ROBOT",
+        "title": "that's a lot of heat for a little guy. fennekin's just out here being a furnacehttps://mastodon.social/@PokemonFacts/117858584170032670",
+        "date": "2026-12-27T16:08:48.029Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117859138143583186",
+        "summary": "<p>that&#39;s a lot of heat for a little guy. fennekin&#39;s just out here being a furnace</p><p><a href=\"https://mastodon.social/@PokemonFacts/117858584170032670\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@PokemonFacts/</span><span class=\"invisible\">117858584170032670</span></a></p>",
+        "action": "Computed"
+      },
+      {
+        "id": "bot117843802548602235",
+        "type": "ROBOT",
+        "title": "that's a pretty gooood design actually. the whole trapped-on-a-tree thing is way more interesting than it has any right to behttps://mastodon.social/@PokemonFacts/117843012814027058",
+        "date": "2026-12-24T23:08:45.410Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117843802548602235",
+        "summary": "<p>that&#39;s a pretty gooood design actually. the whole trapped-on-a-tree thing is way more interesting than it has any right to be</p><p><a href=\"https://mastodon.social/@PokemonFacts/117843012814027058\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@PokemonFacts/</span><span class=\"invisible\">117843012814027058</span></a></p>",
+        "action": "Computed"
+      },
+      {
+        "id": "bot117837904630793183",
+        "type": "ROBOT",
+        "title": "growlithe cards are always solid. this one's probably finehttps://mastodon.social/@EveryPkmnCard/117837873661700887",
+        "date": "2026-12-23T22:08:50.337Z",
+        "image": "",
+        "url": "https://mastodon.social/@robot_mk/117837904630793183",
+        "summary": "<p>growlithe cards are always solid. this one&#39;s probably fine</p><p><a href=\"https://mastodon.social/@EveryPkmnCard/117837873661700887\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mastodon.social/@EveryPkmnCard</span><span class=\"invisible\">/117837873661700887</span></a></p>",
+        "action": "Computed"
+      },
       {
         "id": "bot117725129884572294",
         "type": "ROBOT",
@@ -651,7 +689,7 @@
       }
     ],
     "createdAt": "2026-04-19T06:34:21.907Z",
-    "updatedAt": "2026-12-06T14:58:59.990Z"
+    "updatedAt": "2026-12-28T15:17:34.044Z"
   },
   "distance-running": {
     "title": "Distance Running",
@@ -2964,6 +3002,16 @@
     "description": "Michael is actively watching horror and spooky-themed films across various styles, from classic horror to contemporary genre films and seasonal viewing.",
     "items": [
       {
+        "id": "flletterboxd-review-1652215365",
+        "type": "FILM",
+        "title": "A Quiet Place",
+        "date": "2026-12-25T01:05:54.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/3/7/9/6/8/7/379687-a-quiet-place-0-600-0-900-crop.jpg?v=895e756ae7",
+        "url": "https://letterboxd.com/mknepprath/film/a-quiet-place-2018/1/",
+        "summary": " <p><i>when all through the house not a creature was stirring, not even a mouse</i></p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1609215729",
         "type": "FILM",
         "title": "Shaun of the Dead",
@@ -3055,7 +3103,7 @@
       }
     ],
     "createdAt": "2026-11-07T12:13:08.097Z",
-    "updatedAt": "2026-12-03T05:59:52.035Z"
+    "updatedAt": "2026-12-28T15:17:34.044Z"
   },
   "literary-science-fiction": {
     "title": "Literary Science Fiction",
@@ -3589,5 +3637,72 @@
     ],
     "createdAt": "2026-12-27T12:27:51.666Z",
     "updatedAt": "2026-12-27T12:27:51.666Z"
+  },
+  "llm-skepticism": {
+    "title": "Skepticism Toward LLMs and AI Hype",
+    "slug": "llm-skepticism",
+    "description": "Michael writes critically about large language models, challenging the language, business models, and product decisions that surround AI. He consistently questions how these tools are framed and priced.",
+    "items": [
+      {
+        "id": "t117825780237164960",
+        "type": "TOOT",
+        "title": "I assume my mind should be numb to this by now, but it still blows my mind that the creators of the data used by LLMs aren&#39;t paid per use. Truly the greatest plunder in the history of the world. So far.",
+        "date": "2026-12-21T18:45:26.762Z",
+        "image": "",
+        "url": "https://mastodon.social/@mknepprath/117825780237164960",
+        "summary": "<p>I assume my mind should be numb to this by now, but it still blows my mind that the creators of the data used by LLMs aren&#39;t paid per use. Truly the greatest plunder in the history of the world. So far.</p>",
+        "action": "Tooted"
+      },
+      {
+        "id": "pwhat-skill-means",
+        "type": "POST",
+        "title": "What Skill Means",
+        "date": "2026-12-10",
+        "url": "/writing/what-skill-means",
+        "summary": "“Skill” is another word co-opted by LLM companies to anthropomorphize their software."
+      },
+      {
+        "id": "pthe-chat-interface-is-a-choice",
+        "type": "POST",
+        "title": "The Chat Interface Is a Choice",
+        "date": "2026-11-06",
+        "url": "/writing/the-chat-interface-is-a-choice",
+        "summary": "The conversational wrapper around LLMs is a product decision, not a property of the technology."
+      },
+      {
+        "id": "pthe-sepiafication-of-generated-software",
+        "type": "POST",
+        "title": "The Sepiafication of Generated Software",
+        "date": "2026-11-06",
+        "url": "/writing/the-sepiafication-of-generated-software",
+        "summary": "The sepiafication of all generated software is happening right now."
+      },
+      {
+        "id": "pthe-real-price-of-ai",
+        "type": "POST",
+        "title": "The Real Price of AI",
+        "date": "2026-09-25",
+        "url": "/writing/the-real-price-of-ai",
+        "summary": "Most of this doesn't stick once customers are charged the actual cost for usage."
+      },
+      {
+        "id": "pwhy-i-banned-my-llm-from-saying-i",
+        "type": "POST",
+        "title": "Why I Banned My LLM from Saying “I”",
+        "date": "2026-09-25",
+        "url": "/writing/why-i-banned-my-llm-from-saying-i",
+        "summary": "I've banned LLMs from speaking in the first person. The simulated person on the other end is window dressing, or worse."
+      },
+      {
+        "id": "pscreen-scraping-agents-are-a-stopgap",
+        "type": "POST",
+        "title": "Screen-Scraping Agents Are a Stopgap",
+        "date": "2026-09-17",
+        "url": "/writing/screen-scraping-agents-are-a-stopgap",
+        "summary": "UI-manipulating agents are a hack for the fact that APIs aren't as robust as they should be yet."
+      }
+    ],
+    "createdAt": "2026-12-28T15:17:34.044Z",
+    "updatedAt": "2026-12-28T15:17:34.044Z"
   }
 }
