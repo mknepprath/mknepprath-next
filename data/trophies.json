@@ -1,5 +1,35 @@
 [
   {
+    "id": "tNPWR21085_00-3",
+    "title": "T**s Ass Drug Money",
+    "summary": "Complete Chapter 2.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/8a7c5bc6-16e0-46b9-97b8-873fb4663540.png",
+    "date": "2026-12-28T07:39:01Z",
+    "game": "Grand Theft Auto VI",
+    "type": "bronze",
+    "rarity": "57.7"
+  },
+  {
+    "id": "tNPWR21085_00-7",
+    "title": "Trust",
+    "summary": "Complete Breakfast Run.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/c66389f7-9630-4b18-853a-05a51b28d9a0.png",
+    "date": "2026-12-28T04:20:44Z",
+    "game": "Grand Theft Auto VI",
+    "type": "bronze",
+    "rarity": "61.7"
+  },
+  {
+    "id": "tNPWR21085_00-2",
+    "title": "Paradise Lost",
+    "summary": "Complete Chapter 1.",
+    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21085_00/99df9de1-dd5c-4110-95da-7e1cba86f23a.png",
+    "date": "2026-12-27T16:28:14Z",
+    "game": "Grand Theft Auto VI",
+    "type": "bronze",
+    "rarity": "65.3"
+  },
+  {
     "id": "tNPWR21085_00-1",
     "title": "Just Like Paradise",
     "summary": "Complete Gone Fishing.",
@@ -7,7 +37,7 @@
     "date": "2026-12-26T14:35:16Z",
     "game": "Grand Theft Auto VI",
     "type": "bronze",
-    "rarity": "95.1"
+    "rarity": "95.0"
   },
   {
     "id": "tNPWR31777_00-2",
@@ -167,7 +197,7 @@
     "date": "2025-01-09T04:04:16Z",
     "game": "Star Wars Outlaws",
     "type": "bronze",
-    "rarity": "29.4"
+    "rarity": "29.3"
   },
   {
     "id": "tNPWR34927_00-10",
@@ -368,35 +398,5 @@
     "game": "Ratchet & Clank: Rift Apart",
     "type": "silver",
     "rarity": "56.9"
-  },
-  {
-    "id": "tNPWR20842_00-1",
-    "title": "Rift Apart",
-    "summary": "Get Separated in Nefarious City",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR20842_00/ddb63b52-620d-46b2-8378-67ae87ffebc0.png",
-    "date": "2024-11-07T22:20:34Z",
-    "game": "Ratchet & Clank: Rift Apart",
-    "type": "bronze",
-    "rarity": "74.5"
-  },
-  {
-    "id": "tNPWR30405_00-44",
-    "title": "Rare friends",
-    "summary": "Complete all main quests on Tatooine",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR30405_00/c5e705b2-b610-4636-812b-924d77d9b7d4.png",
-    "date": "2024-10-27T22:56:04Z",
-    "game": "Star Wars Outlaws",
-    "type": "bronze",
-    "rarity": "25.5"
-  },
-  {
-    "id": "tNPWR30405_00-43",
-    "title": "Making friends",
-    "summary": "Escape from Jabba's palace",
-    "image": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR30405_00/48a61287-86e2-44e5-8157-991a983af77d.png",
-    "date": "2024-10-11T00:11:58Z",
-    "game": "Star Wars Outlaws",
-    "type": "bronze",
-    "rarity": "26.1"
   }
 ]
