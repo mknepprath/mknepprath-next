@@ -95,8 +95,9 @@ async function callClaude(system: string, prompt: string): Promise<string> {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-haiku-4-5-20251001",
-        max_tokens: 4096,
+        model: "claude-haiku-5-5",
+        max_tokens: 16000,
+        output_config: { effort: "medium" },
         system,
         messages: [{ role: "user", content: prompt }],
       }),
@@ -112,7 +113,11 @@ async function callClaude(system: string, prompt: string): Promise<string> {
     }
 
     const data = await res.json();
-    return { ok: true as const, value: (data.content?.[0]?.text || "") as string };
+    const text = ((data.content ?? []) as { type: string; text?: string }[])
+      .filter((block) => block.type === "text")
+      .map((block) => block.text)
+      .join("");
+    return { ok: true as const, value: text };
   });
 }
 

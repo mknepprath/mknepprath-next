@@ -175,6 +175,33 @@ const posts: PostListItem[] = [
     "title": "The Thing Is Infinitely Rewatchable"
   },
   {
+    "date": "2026-04-14",
+    "id": "carolina-caroline",
+    "summary": "Caroline and Oliver spiral around each other with a centrifugal force that pushes them beyond themselves even as they grow closer.",
+    "tags": [
+      "film"
+    ],
+    "title": "Carolina Caroline Has a Centrifugal Force"
+  },
+  {
+    "date": "2026-04-13",
+    "id": "alien-wages-of-fear",
+    "summary": "Deadly cargo hauled for The Company by an economically-trapped crew deemed expendable, of lesser value than the cargo itself.",
+    "tags": [
+      "film"
+    ],
+    "title": "Alien Is The Wages of Fear in Space"
+  },
+  {
+    "date": "2026-03-27",
+    "id": "evil-does-not-exist",
+    "summary": "Hamaguchi dares to ask what if Takumi, and everyone else, is complicated, with completely unique, deep inner lives.",
+    "tags": [
+      "film"
+    ],
+    "title": "Evil Does Not Exist Puts the Lie to Film"
+  },
+  {
     "date": "2026-03-27",
     "id": "my-notes-as-a-city",
     "summary": "I built a 3D city out of my Obsidian vault.",
@@ -206,6 +233,15 @@ const posts: PostListItem[] = [
     "title": "Is It a Christmas Movie?"
   },
   {
+    "date": "2025-11-15",
+    "id": "grizzly-man",
+    "summary": "Herzog lets us study, or at least gawk at, a man who overdosed on peering into the void.",
+    "tags": [
+      "film"
+    ],
+    "title": "Grizzly Man Is the Shield of Perseus"
+  },
+  {
     "date": "2025-10-22",
     "id": "godzilla-minus-one-black-and-white",
     "summary": "Minus One was meant to be seen in black and white.",
@@ -233,6 +269,15 @@ const posts: PostListItem[] = [
     "title": "Nolan Is Closer to Cameron"
   },
   {
+    "date": "2025-09-05",
+    "id": "ace-in-the-hole",
+    "summary": "What lingers isn't supernatural but silhouette.",
+    "tags": [
+      "film"
+    ],
+    "title": "Ace in the Hole Taught Me What a Haunting Is"
+  },
+  {
     "date": "2025-07-16",
     "id": "it-all-comes-down-to-clowning",
     "summary": "I think I'm nearing a core truth of a certain type of entertainment.",
@@ -240,6 +285,33 @@ const posts: PostListItem[] = [
       "film"
     ],
     "title": "It All Comes Down to Clowning"
+  },
+  {
+    "date": "2025-07-14",
+    "id": "captain-america-civil-war",
+    "summary": "Captain America: Civil War is an Avengers 2.5 that takes away from Cap, who needed a stripped-down, character-focused third movie.",
+    "tags": [
+      "film"
+    ],
+    "title": "Civil War Should Have Been an Avengers Movie"
+  },
+  {
+    "date": "2025-07-04",
+    "id": "world-on-a-wire",
+    "summary": "A 1973 German sci-fi film that accurately predicted the dehumanizing effect of social media.",
+    "tags": [
+      "film"
+    ],
+    "title": "World on a Wire Hit Like a Ton of Bricks"
+  },
+  {
+    "date": "2025-06-13",
+    "id": "manjummel-boys",
+    "summary": "Why focus on the heroics of the rescue rather than the forces that led a group of grown men to court disaster to begin with?",
+    "tags": [
+      "film"
+    ],
+    "title": "Manjummel Boys Thinks It's About a Rescue"
   },
   {
     "date": "2025-05-15",
@@ -284,10 +356,64 @@ const posts: PostListItem[] = [
     "title": "Put the Tax on the Shelf Tag"
   },
   {
+    "date": "2025-04-18",
+    "id": "sinners",
+    "summary": "Sinners is about the ancestral power of music, and about the forces at play when Coogler makes his art.",
+    "tags": [
+      "film"
+    ],
+    "title": "Sammie Is Coogler in Sinners"
+  },
+  {
     "date": "2025-03-31",
     "id": "the-paperclip-maximizer-is-already-here",
     "summary": "Past a certain size, a corporation is a machine turning all matter into money.",
     "title": "The Paperclip Maximizer Is Already Here"
+  },
+  {
+    "date": "2025-03-23",
+    "id": "the-man-who-laughs",
+    "summary": "A king made him a clown, a queen made him a lord, but first, God made him a man.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Man Who Laughs and the Frozen Smile"
+  },
+  {
+    "date": "2025-03-13",
+    "id": "thief",
+    "summary": "Frank's ideal life in Thief is a collage, a diamond, and a house of cards whose last card is cash.",
+    "tags": [
+      "film"
+    ],
+    "title": "Thief Is a House of Cards"
+  },
+  {
+    "date": "2025-03-08",
+    "id": "the-conversation",
+    "summary": "Harry Caul is an agent of paranoia who can't keep up with how paranoid he should be.",
+    "tags": [
+      "film"
+    ],
+    "title": "Harry Caul Is a Frog Boiling in Its Own Water"
+  },
+  {
+    "date": "2025-03-06",
+    "id": "the-green-knight",
+    "summary": "The Green Knight's chapter headings complete the title card, so the last one reads The Green Knight and… the Green Knight.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Green Knight and… the Green Knight"
+  },
+  {
+    "date": "2025-02-26",
+    "id": "the-brutalist",
+    "summary": "Guy Pearce plays Van Buren as the extraterrestrial that wealth inevitably turns all moneyed individuals into.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Brutalist Wants to Be Important"
   },
   {
     "date": "2025-01-12",
@@ -306,13 +432,49 @@ const posts: PostListItem[] = [
     "title": "RRR Is Way Too Ambitious"
   },
   {
-    "date": "2024-12-12",
-    "id": "drive-my-car",
-    "summary": "Grief is the setting of Drive My Car, like Hiroshima. Uncle Vanya is the key.",
+    "date": "2024-12-04",
+    "id": "things-to-come",
+    "summary": "In Things to Come, Cabal and Wings Over the World stand in as well-meaning versions of Tarkin and the Empire.",
     "tags": [
       "film"
     ],
-    "title": "Drive My Car Isn't About Grief"
+    "title": "Things to Come Is Bizarro Star Wars"
+  },
+  {
+    "date": "2024-11-21",
+    "id": "pigs-and-battleships",
+    "summary": "Kinta's story is one of fate: a series of self-sustaining chain reactions that lead to an explosive, fractal collapse.",
+    "tags": [
+      "film"
+    ],
+    "title": "Pigs and Battleships Is Of the Time and Out of Time"
+  },
+  {
+    "date": "2024-11-09",
+    "id": "the-great-dictator",
+    "summary": "The Great Dictator was made and released at the beginning of the war, before anyone knew the horrors that were yet to come.",
+    "tags": [
+      "film"
+    ],
+    "title": "Chaplin Imagined an End That Hadn't Happened"
+  },
+  {
+    "date": "2024-10-31",
+    "id": "slither-proto-mcu",
+    "summary": "Working through the horror films on my watchlist unexpectedly turned into an archaeological study of the MCU's origins.",
+    "tags": [
+      "film"
+    ],
+    "title": "Slither Is Proto-MCU"
+  },
+  {
+    "date": "2024-10-24",
+    "id": "bhoot",
+    "summary": "One of Bhoot's horror scenes takes place during an IMAX screening of Spider-Man, a film about possession.",
+    "tags": [
+      "film"
+    ],
+    "title": "Bhoot Has Spider-Man in the Background"
   },
   {
     "date": "2024-10-23",
@@ -350,11 +512,56 @@ const posts: PostListItem[] = [
     "title": "Load Creep"
   },
   {
+    "date": "2024-10-04",
+    "id": "peeping-tom",
+    "summary": "Powell made The Red Shoes, then turned the camera on himself.",
+    "tags": [
+      "film"
+    ],
+    "title": "Peeping Tom Is a Darker Red Shoes"
+  },
+  {
+    "date": "2024-09-29",
+    "id": "twelve-angry-men",
+    "summary": "Every decision Lumet made in 12 Angry Men was in service of the story being told.",
+    "tags": [
+      "film"
+    ],
+    "title": "Sidney Lumet May Be the Most Humble Director"
+  },
+  {
+    "date": "2024-09-27",
+    "id": "hard-to-be-a-god",
+    "summary": "A sci-fi film that never looks like one: equal parts beautiful and repulsive, sometimes hard to look at, but more often, hard to look away.",
+    "tags": [
+      "film"
+    ],
+    "title": "Hard to Be a God Puts You Too Close"
+  },
+  {
     "date": "2024-09-23",
     "id": "vanilla-layer",
     "image": "/assets/vanilla-layer.jpeg",
     "summary": "A proposal for a two-tiered design system.",
     "title": "The Vanilla Layer"
+  },
+  {
+    "date": "2024-08-26",
+    "id": "the-last-jedi",
+    "summary": "Not content with rehashing old Star Wars lore, The Last Jedi digs into the real cost of war.",
+    "tags": [
+      "film"
+    ],
+    "title": "The Last Jedi Grapples With Star Wars"
+  },
+  {
+    "date": "2024-07-02",
+    "id": "only-yesterday",
+    "summary": "Only Yesterday's watercolor backdrops, and why animation isn't a genre.",
+    "tags": [
+      "film"
+    ],
+    "title": "Live Action Is Automated Animation"
   },
   {
     "date": "2024-06-07",
@@ -373,6 +580,24 @@ const posts: PostListItem[] = [
     "title": "Rewatches Matter More"
   },
   {
+    "date": "2024-05-12",
+    "id": "yojimbo",
+    "summary": "Watching Yojimbo play the gangs off of each other, knowing exactly which threads to pull at any particular moment.",
+    "tags": [
+      "film"
+    ],
+    "title": "Yojimbo Has Trickster God Energy"
+  },
+  {
+    "date": "2024-05-03",
+    "id": "zulu",
+    "summary": "There is a story in Zulu, but it does not belong to the British.",
+    "tags": [
+      "film"
+    ],
+    "title": "Zulu Isn't the British Story"
+  },
+  {
     "date": "2024-03-07",
     "id": "the-grand-budapest-hotel",
     "image": "/assets/the-grand-budapest-hotel.jpeg",
@@ -381,6 +606,15 @@ const posts: PostListItem[] = [
       "film"
     ],
     "title": "My Review of The Grand Budapest Hotel (2014)"
+  },
+  {
+    "date": "2024-02-04",
+    "id": "hundreds-of-beavers",
+    "summary": "A parable about learning, trial and error, and the myths we tell about things we don't understand. Also, beavers.",
+    "tags": [
+      "film"
+    ],
+    "title": "Hundreds of Beavers Has a Surprising Amount to Say"
   },
   {
     "date": "2024-01-12",
@@ -417,6 +651,33 @@ const posts: PostListItem[] = [
     "id": "large-language-mayhem",
     "summary": "LLMs are breaking the internet.",
     "title": "It’s Not AI, and It Wasn’t Built to Be Accurate"
+  },
+  {
+    "date": "2023-11-06",
+    "id": "leviathan",
+    "summary": "Whatever romanticization of fishermen still exists, Leviathan strips it away.",
+    "tags": [
+      "film"
+    ],
+    "title": "Leviathan Is Shot Like a Serial Killer Is at the Reins"
+  },
+  {
+    "date": "2023-10-24",
+    "id": "blade-ruined-film",
+    "summary": "Blade feels like it defined, and possibly ruined, cinema for at least a decade to come.",
+    "tags": [
+      "film"
+    ],
+    "title": "Blade Ruined Film for a Decade"
+  },
+  {
+    "date": "2023-10-08",
+    "id": "hungry-wives",
+    "summary": "George A. Romero's witch movie is closer to A Serious Man than to a horror film.",
+    "tags": [
+      "film"
+    ],
+    "title": "Hungry Wives Isn't Horror"
   },
   {
     "date": "2023-07-28",
