@@ -3002,6 +3002,16 @@
     "description": "Michael is actively watching horror and spooky-themed films across various styles, from classic horror to contemporary genre films and seasonal viewing.",
     "items": [
       {
+        "id": "flletterboxd-review-1662818020",
+        "type": "FILM",
+        "title": "The Thing",
+        "date": "2026-12-29T01:03:00.000Z",
+        "image": "https://a.ltrbxd.com/resized/sm/upload/t3/qn/vs/p5/s5fH3GqFcHbi2F0NSBSh4KRNTc0-0-600-0-900-crop.jpg?v=01880125bb",
+        "url": "https://letterboxd.com/mknepprath/film/the-thing/6/",
+        "summary": " <blockquote><p><i>When you believe in Things<br />That you don&#039;t understand<br />Then you suffer<br />Superstition ain&#039;t the way</i></p></blockquote><p>At the end, they decide to burn it all down. This is the Thing’s logic turned against it. Just one part of the Thing must survive for it to continue. To sacrifice themselves so that others can survive, this crew must see itself as part of the whole of humanity. “We’re not getting out of here alive. But neither is that Thing.”</p> ",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1652215365",
         "type": "FILM",
         "title": "A Quiet Place",
@@ -3103,7 +3113,7 @@
       }
     ],
     "createdAt": "2026-11-07T12:13:08.097Z",
-    "updatedAt": "2026-12-28T15:17:34.044Z"
+    "updatedAt": "2026-12-29T14:21:02.162Z"
   },
   "literary-science-fiction": {
     "title": "Literary Science Fiction",
