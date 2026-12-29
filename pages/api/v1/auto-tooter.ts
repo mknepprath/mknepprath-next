@@ -7,7 +7,7 @@ const ACTIVITY_API = `https://mknepprath.com/api/v1/activity?max_results=3`;
 
 // Create a social media status generator based on the type of post
 function genStatus(post: PostListItem): string | null {
-  const { action, id, summary = "", title, type, url } = post;
+  const { action, id, summary = "", summary_with_links, title, type, url } = post;
   const link = url + "?i=" + id;
   switch (type) {
     case "BOOK":
@@ -15,7 +15,7 @@ function genStatus(post: PostListItem): string | null {
     case "HIGHLIGHT":
       return `"${title}"\n\n${summary} ${link}`;
     case "FILM":
-      return `${action} ${title}. ${summary} ${link}`;
+      return `${action} ${title}. ${summary_with_links || summary} ${link}`;
     case "RUN":
       return `${summary} ${link}`;
     case "REPO":

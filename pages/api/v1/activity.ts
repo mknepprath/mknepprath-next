@@ -36,6 +36,7 @@ const formatPost = ({
   id,
   title,
   summary,
+  summary_with_links,
   type,
   image = "",
   url = "",
@@ -45,6 +46,7 @@ const formatPost = ({
   id: id || "",
   title: title || "Untitled",
   summary: summary || "",
+  summary_with_links,
   type: type || "POST",
   image,
   url,
@@ -80,6 +82,7 @@ const formatFilmData = (films: Film[]): Partial<PostListItem>[] =>
     id: `f${film.id}`,
     title: film.title,
     summary: film.review,
+    summary_with_links: film.review_with_links,
     image: film.image_url,
     url: film.link,
   }));

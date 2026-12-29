@@ -8,6 +8,8 @@ interface PostListItem {
   id: string;
   image?: string;
   summary?: string;
+  /** The summary with link URLs spelled out, when it has links. */
+  summary_with_links?: string;
   tags?: string[];
   title: string;
   type?:
@@ -70,6 +72,7 @@ interface Film {
   published_at: string;
   rating: string;
   review: string;
+  review_with_links?: string;
   rewatched: boolean;
   title: string;
   year: string;
