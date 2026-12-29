@@ -199,6 +199,7 @@
   line-height: 1.5;
   margin: 0 0 10px;
   opacity: 0.85;
+  white-space: pre-line;
 }
 
 .ticketDate {

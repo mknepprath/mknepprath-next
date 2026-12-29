@@ -7,7 +7,7 @@ import Image from "@core/img";
 import Link from "next/link";
 import useSWR from "swr";
 import { fetcher } from "@lib/fetcher";
-import { getFilmColors, hashString, stripHtml } from "@lib/utils";
+import { getFilmColors, hashString } from "@lib/utils";
 import { formatUTC } from "@lib/date";
 
 import styles from "./films.module.css";
@@ -50,7 +50,7 @@ export default function Films(): React.ReactNode {
     const stubs: MergedItem[] = [];
 
     for (const film of films) {
-      const plainReview = stripHtml(film.review || "");
+      const plainReview = film.review || "";
       const item: MergedItem = {
         kind: plainReview.length >= REVIEW_THRESHOLD ? "review" : "stub",
         date: film.published_at,

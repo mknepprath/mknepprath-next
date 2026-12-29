@@ -1,4 +1,3 @@
-import { convert } from "html-to-text";
 import { NextApiRequest, NextApiResponse } from "next";
 
 // activity endpoint returns a list of recent activity as posts. only post new
@@ -16,10 +15,7 @@ function genStatus(post: PostListItem): string | null {
     case "HIGHLIGHT":
       return `"${title}"\n\n${summary} ${link}`;
     case "FILM":
-      return `${action} ${title}. ${convert(summary, {
-        preserveNewlines: true,
-        wordwrap: false,
-      })} ${link}`;
+      return `${action} ${title}. ${summary} ${link}`;
     case "RUN":
       return `${summary} ${link}`;
     case "REPO":

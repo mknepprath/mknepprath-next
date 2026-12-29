@@ -214,6 +214,10 @@ a.cell:focus-visible {
   opacity: 0.8;
 }
 
+.review {
+  white-space: pre-line;
+}
+
 .sub {
   display: block;
   margin-top: 6px;

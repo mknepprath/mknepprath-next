@@ -173,9 +173,7 @@
   font-size: 13px;
   line-height: 1.4;
   opacity: 0.85;
-}
-.ticketReview > * {
-  margin: 0.25em 0;
+  white-space: pre-line;
 }
 
 /* Date + action footer */
@@ -684,6 +682,7 @@
   font-size: 14px;
   color: light-dark(#5a4a30, #a09878);
   line-height: 1.4;
+  white-space: pre-line;
 }
 
 /* Catalog rod hole — small punched circle */

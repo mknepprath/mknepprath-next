@@ -1,6 +1,7 @@
 import fetch from "isomorphic-unfetch";
 import { NextApiRequest, NextApiResponse } from "next";
 import { setCacheControl } from "@lib/api";
+import { htmlToPlainText } from "@lib/html-text";
 import xml2js from "xml2js";
 
 const LETTERBOXD_RSS = `https://letterboxd.com/mknepprath/rss/`;
@@ -26,7 +27,7 @@ export default async (
             link: filmList[i].link[0],
             published_at: filmList[i].pubDate[0],
             rating: filmList[i]["letterboxd:memberRating"]?.[0],
-            review: review.join(`</p>`),
+            review: htmlToPlainText(review.join(`</p>`)),
             rewatched: filmList[i]["letterboxd:rewatch"]?.[0] === "Yes",
             title: filmList[i]["letterboxd:filmTitle"]?.[0],
             year: filmList[i]["letterboxd:filmYear"]?.[0],

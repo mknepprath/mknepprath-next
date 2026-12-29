@@ -3,6 +3,7 @@ import trophies from "@data/trophies.json";
 import { parseISO } from "date-fns";
 import { NextApiRequest, NextApiResponse } from "next";
 import { setCacheControl } from "@lib/api";
+import { htmlToPlainText } from "@lib/html-text";
 
 const BASE_URL =
   process.env.NODE_ENV === "production"
@@ -23,6 +24,10 @@ const fetchData = async (endpoint: string) => {
     clearTimeout(timeout);
   }
 };
+
+// Post content is HTML; a title is one line of plain text.
+const toTitle = (html: string): string =>
+  htmlToPlainText(html).replace(/\s+/g, " ");
 
 // Function to standardize the data into the common Post structure
 const formatPost = ({
@@ -183,16 +188,6 @@ const formatBlueskyData = (skeets: Skeet[]): Partial<PostListItem>[] =>
       url: skeet.url,
     }));
 
-const decodeEntities = (str: string): string =>
-  str
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/&#x27;/g, "'")
-    .replace(/&apos;/g, "'");
-
 const formatRobotData = (toots: Toot[]): Partial<PostListItem>[] => {
   const filtered = toots.filter((toot) => {
     if (!(toot.content || toot.media_attachments[0]?.url)) return false;
@@ -218,7 +213,7 @@ const formatRobotData = (toots: Toot[]): Partial<PostListItem>[] => {
       action: "Computed",
       date: toot.created_at,
       id: `bot${toot.id}`,
-      title: decodeEntities(toot.content.replace(/<[^>]+>/g, "")),
+      title: toTitle(toot.content),
       summary: toot.content,
       url: toot.url,
     }));
@@ -236,7 +231,7 @@ const formatTootData = (toots: Toot[]): Partial<PostListItem>[] =>
       action: "Tooted",
       date: toot.created_at,
       id: `t${toot.id}`,
-      title: toot.content.replace(/<[^>]+>/g, ""), // Stripping HTML tags from Mastodon content
+      title: toTitle(toot.content),
       summary: toot.content,
       image:
         toot.media_attachments.length > 0 ? toot.media_attachments[0].url : "",
@@ -255,7 +250,7 @@ const formatPhotoData = (photos: Toot[]): Partial<PostListItem>[] =>
       action: "Captured",
       date: photo.created_at,
       id: `ph${photo.id}`,
-      title: photo.content.replace(/<[^>]+>/g, ""),
+      title: toTitle(photo.content),
       summary: photo.content,
       image:
         photo.media_attachments.length > 0

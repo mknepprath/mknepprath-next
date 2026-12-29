@@ -62,11 +62,12 @@ const fits = (text = "", max = 110) => text.length > 0 && text.length <= max;
 
 // Ends on a full sentence so the copy reads as finished, never cut off.
 // A review that is one long sentence keeps its whole text if it fits the box.
-const toSentence = (html = "", max = 190) => {
-  const text = stripTags(html);
+const toSentence = (review = "", max = 190) => {
+  const text = stripUrls(review);
   if (text.length <= max) return text;
   const cut = text.slice(0, max);
-  const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("? "));
+  // A sentence may end at a line break as well as at a space.
+  const end = Math.max(...Array.from(cut.matchAll(/[.!?](?=\s)/g), (m) => m.index), -1);
   return end > 40 ? cut.slice(0, end + 1) : "";
 };
 
@@ -86,6 +87,10 @@ const decode = (text: string) =>
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
     .replace(/&nbsp;/g, " ");
+
+// Film and book reviews arrive from the API as plain text with line breaks.
+const stripUrls = (text: string) =>
+  text.replace(/(https?:\/\/|www\.)\S+/g, "").replace(/[ \t]+/g, " ").trim();
 
 const stripTags = (html = "") =>
   decode(html.replace(/<[^>]+>/g, " "))
@@ -1037,7 +1042,7 @@ function ActivityTile({ i, item, post }: { i: number; item?: number; post: PostL
               </h3>
               {series ? <span className={cx(styles.mono, styles.series)}>{series}</span> : null}
               {!series && toSentence(summary) ? (
-                <p className={styles.summary}>{toSentence(summary)}</p>
+                <p className={cx(styles.summary, styles.review)}>{toSentence(summary)}</p>
               ) : null}
             </div>
           </div>
@@ -1348,7 +1353,9 @@ function Closeup({
     theme?.description ||
     (post?.type === "TOOT" || post?.type === "ROBOT"
       ? htmlToText(post.summary || post.title)
-      : post
+      : post?.type === "FILM" || post?.type === "BOOK"
+        ? stripUrls(post.summary || "")
+        : post
         ? stripTags(post.summary)
         : "") ||
     (photo ? stripTags(photo.content) : "");

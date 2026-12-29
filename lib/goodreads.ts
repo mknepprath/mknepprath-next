@@ -16,19 +16,13 @@
  */
 
 import fetch from "isomorphic-unfetch";
+import { htmlToPlainText } from "./html-text";
 
 const WIDGET_BASE = "https://www.goodreads.com/review";
 
-const decodeEntities = (value: string): string =>
-  value
-    .replace(/&quot;/g, '"')
-    .replace(/&#(\d+);/g, (_match, code) => String.fromCharCode(+code))
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&amp;/g, "&");
-
-const toText = (html: string): string =>
-  decodeEntities(html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+// Titles and authors are single lines; reviews keep their breaks.
+const toLine = (html: string): string =>
+  htmlToPlainText(html).replace(/\s+/g, " ");
 
 // The widget response is `var widget_code = '<html>'`, escaped for JavaScript.
 const unwrap = (body: string): string =>
@@ -89,12 +83,12 @@ export async function fetchRecentlyRead(userId: string): Promise<Book[]> {
         block.match(new RegExp(`class="gr_custom_${name}_\\w*"[^>]*>([\\s\\S]*?)</div>`))?.[1] ??
         "";
       const href = block.match(/href="([^"]*review\/show\/\d+[^"]*)"/)?.[1] ?? "";
-      const review = toText(field("review"));
-      const author = toText(field("author")).replace(/^by\s+/, "");
+      const review = htmlToPlainText(field("review"));
+      const author = toLine(field("author")).replace(/^by\s+/, "");
 
       return toBook({
         id: reviewId(href),
-        title: toText(field("title")),
+        title: toLine(field("title")),
         link: `https://www.goodreads.com/review/show/${reviewId(href)}`,
         cover: block.match(/<img[^>]+src="([^"]+)"/)?.[1] ?? "",
         author: author || undefined,
@@ -126,7 +120,7 @@ export async function fetchShelf(
         id: reviewId(href),
         // The anchor title carries the full name, series and all; the image alt
         // is truncated.
-        title: decodeEntities(block.match(/title="([^"]+)"/)?.[1] ?? ""),
+        title: toLine(block.match(/title="([^"]+)"/)?.[1] ?? ""),
         link: `https://www.goodreads.com/review/show/${reviewId(href)}`,
         cover: block.match(/<img[^>]+src="([^"]+)"/)?.[1] ?? "",
       });

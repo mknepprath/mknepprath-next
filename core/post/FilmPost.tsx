@@ -1,5 +1,5 @@
 import ActivityCard from "@core/activity-card";
-import { getFilmColors, hashString, stripHtml } from "@lib/utils";
+import { getFilmColors, hashString } from "@lib/utils";
 import Image from "@core/img";
 import { formatUTC } from "@lib/date";
 
@@ -63,7 +63,7 @@ const FilmPost = ({
               className={styles.ticketReview}
               style={{ color: colors.text }}
             >
-              {stripHtml(summary)}
+              {summary}
             </p>
           ) : null}
 
