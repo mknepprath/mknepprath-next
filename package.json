@@ -72,7 +72,7 @@
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.76.0",
     "colors": "^1.4.0",
-    "cypress": "^16.6.0",
+    "cypress": "^16.7.0",
     "diff": "^9.0.0",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
