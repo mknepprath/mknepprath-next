@@ -3180,6 +3180,16 @@
     "description": "Michael appreciates distinctive stop-motion and animated films that blend humor with visual creativity, from Wallace & Gromit to Fantastic Mr. Fox and Madagascar.",
     "items": [
       {
+        "id": "flletterboxd-review-1665416591",
+        "type": "FILM",
+        "title": "Coyote vs. Acme",
+        "date": "2026-12-30T01:18:49.000Z",
+        "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/9/0/8/8/1089088-coyote-vs-acme-0-600-0-900-crop.jpg?v=735eb10cc7",
+        "url": "https://letterboxd.com/mknepprath/film/coyote-vs-acme/1/",
+        "summary": "Senator Fudd",
+        "action": "Rewatched"
+      },
+      {
         "id": "flletterboxd-review-1645381072",
         "type": "FILM",
         "title": "The Nightmare Before Christmas",
@@ -3241,7 +3251,7 @@
       }
     ],
     "createdAt": "2026-11-25T16:36:08.545Z",
-    "updatedAt": "2026-12-24T13:01:41.199Z"
+    "updatedAt": "2026-12-31T13:45:05.849Z"
   },
   "over-the-garden-wall-engagement": {
     "title": "Over the Garden Wall Engagement",
